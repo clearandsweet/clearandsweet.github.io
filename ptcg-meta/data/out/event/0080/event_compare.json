@@ -1,0 +1,61 @@
+{
+ "focus": "0080",
+ "event": "Buenos Aires",
+ "window": "S27",
+ "family": "dragapult-ex",
+ "family_name": "Dragapult",
+ "players": 553,
+ "rounds": 16,
+ "fam": {
+  "tid": "0080",
+  "event": "Buenos Aires",
+  "players": 553,
+  "fam_players": 178,
+  "field_share": 0.321880650994575,
+  "day2_share": 0.3229166666666667,
+  "day2_rate": 0.17415730337078653,
+  "field_day2_rate": 0.1735985533453888,
+  "top64": 20,
+  "top64_expected": 20.6003616636528,
+  "top64_share": 0.3125,
+  "top64_p": 1.0,
+  "top16": 7,
+  "top8": 3,
+  "wr_nonmirror": 0.4800268546492112,
+  "games_nonmirror": 993,
+  "winner_deck": "Dragapult",
+  "focus": 1,
+  "format": "S27"
+ },
+ "rest_top64": 252,
+ "rest_top64_expected": 197.20099375229304,
+ "rest_top64_oe": 1.277884026875345,
+ "focus_top64_oe": 0.9708567415730338,
+ "focus_top64_if_rest_conversion": 26.324873117837125,
+ "matchups": {
+  "actual_focus": 0.4748622589531681,
+  "expected_focus_from_rest": 0.49183327819775313,
+  "actual_rest": 0.50214506395172,
+  "games_focus": 968,
+  "games_rest": 41646
+ },
+ "by_day": {
+  "focus_day1": {
+   "wr": 0.48226164079822614,
+   "games": 902
+  },
+  "focus_day2": {
+   "wr": 0.44569288389513106,
+   "games": 89
+  },
+  "rest_day1": {
+   "wr": 0.5043218565035369,
+   "games": 36944
+  },
+  "rest_day2": {
+   "wr": 0.48458916023098864,
+   "games": 4791
+  }
+ },
+ "top64_ratio_p": 0.2988618567229979
+}

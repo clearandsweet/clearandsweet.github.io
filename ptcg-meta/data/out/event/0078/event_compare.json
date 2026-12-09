@@ -1,0 +1,61 @@
+{
+ "focus": "0078",
+ "event": "Puebla",
+ "window": "S27",
+ "family": "dragapult-ex",
+ "family_name": "Dragapult",
+ "players": 2234,
+ "rounds": 17,
+ "fam": {
+  "tid": "0078",
+  "event": "Puebla",
+  "players": 2234,
+  "fam_players": 678,
+  "field_share": 0.3034914950760967,
+  "day2_share": 0.339572192513369,
+  "day2_rate": 0.1873156342182891,
+  "field_day2_rate": 0.1674127126230976,
+  "top64": 29,
+  "top64_expected": 19.423455684870188,
+  "top64_share": 0.453125,
+  "top64_p": 0.013627880434173718,
+  "top16": 8,
+  "top8": 6,
+  "wr_nonmirror": 0.48512491781722555,
+  "games_nonmirror": 4056,
+  "winner_deck": "Dragapult",
+  "focus": 1,
+  "format": "S27"
+ },
+ "rest_top64": 243,
+ "rest_top64_expected": 198.37789973107564,
+ "rest_top64_oe": 1.224934835631463,
+ "focus_top64_oe": 1.493040191740413,
+ "focus_top64_if_rest_conversion": 23.79246749674147,
+ "matchups": {
+  "actual_focus": 0.4857000746083064,
+  "expected_focus_from_rest": 0.5044128112028053,
+  "actual_rest": 0.5031741507527272,
+  "games_focus": 4021,
+  "games_rest": 38593
+ },
+ "by_day": {
+  "focus_day1": {
+   "wr": 0.48475637837339963,
+   "games": 3619
+  },
+  "focus_day2": {
+   "wr": 0.4869431643625192,
+   "games": 434
+  },
+  "rest_day1": {
+   "wr": 0.5058092539028641,
+   "games": 34227
+  },
+  "rest_day2": {
+   "wr": 0.4835807467386415,
+   "games": 4446
+  }
+ },
+ "top64_ratio_p": 0.2886942043197947
+}

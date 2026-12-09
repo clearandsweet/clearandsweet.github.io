@@ -1,7 +1,34 @@
 {
  "windows": {
   "CUR": {
-   "label": "Current format: 2027-season Regionals",
+   "label": "Current format: Delta Reign legal",
+   "events": [
+    {
+     "tid": "0081",
+     "city": "S\u00e3o Paulo",
+     "date": "November 20\u201322, 2026",
+     "players": 2646
+    },
+    {
+     "tid": "0082",
+     "city": "Stuttgart",
+     "date": "November 28\u201329, 2026",
+     "players": 2698
+    },
+    {
+     "tid": "0083",
+     "city": "Las Vegas",
+     "date": "December 4\u20136, 2026",
+     "players": 2876
+    }
+   ],
+   "players": 8220,
+   "day2": 1493,
+   "topcut": 44,
+   "archetypes": 114
+  },
+  "S27": {
+   "label": "2027 season before Delta Reign",
    "events": [
     {
      "tid": "0072",
@@ -38,12 +65,30 @@
      "city": "Nice",
      "date": "October 17\u201318, 2026",
      "players": 2336
+    },
+    {
+     "tid": "0078",
+     "city": "Puebla",
+     "date": "October 24\u201325, 2026",
+     "players": 2234
+    },
+    {
+     "tid": "0079",
+     "city": "Gda\u0144sk",
+     "date": "October 31\u2013November 1, 2026",
+     "players": 1739
+    },
+    {
+     "tid": "0080",
+     "city": "Buenos Aires",
+     "date": "November 14\u201315, 2026",
+     "players": 553
     }
    ],
-   "players": 13069,
-   "day2": 2387,
-   "topcut": 65,
-   "archetypes": 114
+   "players": 17595,
+   "day2": 3180,
+   "topcut": 100,
+   "archetypes": 120
   },
   "WORLDS": {
    "label": "World Championship 2026",
@@ -133,5 +178,5 @@
    "archetypes": 99
   }
  },
- "field_rotating_copies_avg": 20.341814837522993
+ "field_rotating_copies_avg": 19.94149261023574
 }

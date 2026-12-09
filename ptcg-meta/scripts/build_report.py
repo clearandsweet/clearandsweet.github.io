@@ -32,6 +32,8 @@ P["archetypes"] = recs(arch, ["rank", "deck_id", "name", "players", "share", "da
                               "namesake", "namesake_rotating", "core_rotating_cards"], n=100)
 P["archetypes_worlds"] = recs(rd("archetypes_WORLDS.csv"), ["deck_id", "name", "players", "share", "day2", "day2_rate", "day2_lift", "topcut", "wr_nonmirror"], n=40)
 P["superarchetypes"] = recs(rd("superarchetypes_CUR.csv"), ["sup_id", "name", "players", "share", "day2_rate", "day2_lift", "wr_nonmirror"], n=40)
+P["archetypes_s27"] = recs(rd("archetypes_S27.csv"), ["deck_id", "name", "players", "share", "day2", "day2_rate", "day2_lift", "topcut", "wr_nonmirror"], n=60)
+P["archetypes_season"] = recs(rd("archetypes_season_2027.csv"), ["deck_id", "name", "players", "share", "day2", "day2_rate", "day2_lift", "topcut", "wr_nonmirror"], n=60)
 P["archetypes_post_g_all"] = recs(rd("archetypes_post_G_rotation_all.csv"), ["deck_id", "name", "players", "share", "day2_lift", "wr_nonmirror"], n=60)
 inv = rd("card_inventory_CUR.csv")
 _top = inv.sort_values("lists", ascending=False).drop_duplicates("name").set_index("name")["marks"].to_dict()
@@ -128,7 +130,8 @@ if ec:
     P["event_cmp_all"] = {}
     ed = os.path.join(O, "event")
     for t in sorted(os.listdir(ed)) if os.path.isdir(ed) else []:
-        if t in set(ev.loc[ev["window"] == ec["summary"]["window"], "tid"]):
+        w0 = ec["summary"]["window"]
+        if t in set(ev.loc[ev["window"].isin(["S27", "CUR"] if w0 in ("S27", "CUR") else [w0]), "tid"]):
             x = load_event(os.path.join(ed, t))
             if x: P["event_cmp_all"][t] = x
 jp = os.path.join(O, "jp_summary.json")

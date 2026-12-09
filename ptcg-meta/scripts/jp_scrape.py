@@ -15,15 +15,20 @@ def get(path):
     return ""
 def text(s):
     return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
-CARD_RE = re.compile(r'<div class="decklist-card" data-set="([^"]*)" data-number="([^"]*)" data-lang="([^"]*)".*?<span class="card-count">([^<]*)</span>\s*<span class="card-name">([^<]*)</span>', re.S)
+# Limitless reorders / adds attributes on decklist cards from time to time: read them by name
+CARD_RE = re.compile(r'<div class="decklist-card"([^>]*)>.*?<span class="card-count">([^<]*)</span>\s*<span class="card-name">([^<]*)</span>', re.S)
+def _attr(a, k):
+    m = re.search(k + r'="([^"]*)"', a)
+    return m.group(1) if m else ""
 def parse_list_block(block):
     cards = []
     cols = re.split(r'<div class="decklist-column-heading">', block)
     for col in cols[1:]:
         heading = text(col.split("</div>", 1)[0])
         cat = "pokemon" if heading.startswith("Pok") else ("energy" if heading.startswith("Energy") else "trainer")
-        for st, num, lang, cnt, name in CARD_RE.findall(col):
-            cards.append({"count": int(cnt), "name": html.unescape(name), "set": st, "number": num, "lang": lang, "cat": cat})
+        for attrs, cnt, name in CARD_RE.findall(col):
+            cards.append({"count": int(cnt), "name": html.unescape(name), "set": _attr(attrs, "data-set"),
+                          "number": _attr(attrs, "data-number"), "lang": _attr(attrs, "data-lang"), "cat": cat})
     m = re.search(r'<div class="decklist-title">\s*(.*?)\s*<', block, re.S)
     return (text(m.group(1)) if m else None), cards
 def save(p, o):

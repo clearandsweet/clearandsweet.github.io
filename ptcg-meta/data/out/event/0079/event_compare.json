@@ -1,0 +1,61 @@
+{
+ "focus": "0079",
+ "event": "Gda\u0144sk",
+ "window": "S27",
+ "family": "dragapult-ex",
+ "family_name": "Dragapult",
+ "players": 1739,
+ "rounds": 17,
+ "fam": {
+  "tid": "0079",
+  "event": "Gda\u0144sk",
+  "players": 1739,
+  "fam_players": 505,
+  "field_share": 0.2903967797584819,
+  "day2_share": 0.33126934984520123,
+  "day2_rate": 0.21188118811881188,
+  "field_day2_rate": 0.18573893041978148,
+  "top64": 22,
+  "top64_expected": 18.58539390454284,
+  "top64_share": 0.34375,
+  "top64_p": 0.33811090598211063,
+  "top16": 7,
+  "top8": 4,
+  "wr_nonmirror": 0.5025062656641603,
+  "games_nonmirror": 2926,
+  "winner_deck": "Slowking",
+  "focus": 1,
+  "format": "S27"
+ },
+ "rest_top64": 250,
+ "rest_top64_expected": 199.21596151140298,
+ "rest_top64_oe": 1.2549195260425465,
+ "focus_top64_oe": 1.1837252475247524,
+ "focus_top64_if_rest_conversion": 23.323173710002933,
+ "matchups": {
+  "actual_focus": 0.5023956194387406,
+  "expected_focus_from_rest": 0.4918444264483785,
+  "actual_rest": 0.5014612516376096,
+  "games_focus": 2922,
+  "games_rest": 39692
+ },
+ "by_day": {
+  "focus_day1": {
+   "wr": 0.5028462998102466,
+   "games": 2635
+  },
+  "focus_day2": {
+   "wr": 0.5046296296296297,
+   "games": 288
+  },
+  "rest_day1": {
+   "wr": 0.5038671627237701,
+   "games": 35211
+  },
+  "rest_day2": {
+   "wr": 0.48257839721254353,
+   "games": 4592
+  }
+ },
+ "top64_ratio_p": 0.9134650102589221
+}

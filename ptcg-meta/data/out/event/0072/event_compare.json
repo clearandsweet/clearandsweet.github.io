@@ -1,7 +1,7 @@
 {
  "focus": "0072",
  "event": "Baltimore",
- "window": "CUR",
+ "window": "S27",
  "family": "dragapult-ex",
  "family_name": "Dragapult",
  "players": 3122,
@@ -24,19 +24,20 @@
   "wr_nonmirror": 0.50480109739369,
   "games_nonmirror": 5346,
   "winner_deck": "Basic Box",
-  "focus": 1
+  "focus": 1,
+  "format": "S27"
  },
- "rest_top64": 122,
- "rest_top64_expected": 89.95703175636417,
- "rest_top64_oe": 1.3562030406963588,
+ "rest_top64": 252,
+ "rest_top64_expected": 198.24466098929625,
+ "rest_top64_oe": 1.271156553434779,
  "focus_top64_oe": 1.0226677148846959,
- "focus_top64_if_rest_conversion": 26.5228484473917,
+ "focus_top64_if_rest_conversion": 24.85962028395704,
  "matchups": {
   "actual_focus": 0.5048064918851436,
-  "expected_focus_from_rest": 0.49697170850672756,
-  "actual_rest": 0.5073096754625417,
+  "expected_focus_from_rest": 0.49186341899534,
+  "actual_rest": 0.5010552485199692,
   "games_focus": 5340,
-  "games_rest": 16485
+  "games_rest": 37274
  },
  "by_day": {
   "focus_day1": {
@@ -48,13 +49,13 @@
    "games": 625
   },
   "rest_day1": {
-   "wr": 0.5089973121953442,
-   "games": 14634
+   "wr": 0.5027771069789906,
+   "games": 33128
   },
   "rest_day2": {
-   "wr": 0.4939329050678087,
-   "games": 1868
+   "wr": 0.48750489620054843,
+   "games": 4255
   }
  },
- "top64_ratio_p": 0.27357797601943484
+ "top64_ratio_p": 0.3965582633649508
 }

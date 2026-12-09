@@ -13,7 +13,7 @@ CP = pd.read_csv(os.path.join(O, "power_cards_all.csv.gz"))
 DL = pd.read_csv(os.path.join(O, "power_lists.csv.gz")).set_index("uid")
 WS = ["hand", "fitted", "data"]
 names = pd.read_csv(os.path.join(O, f"archetypes_{WIN}.csv")).set_index("deck_id")["name"].to_dict()
-for w in ("CRI", "POR", "WORLDS"):
+for w in ("S27", "CRI", "POR", "WORLDS"):
     p = os.path.join(O, f"archetypes_{w}.csv")
     if os.path.exists(p):
         for k, v in pd.read_csv(p).set_index("deck_id")["name"].items(): names.setdefault(k, v)

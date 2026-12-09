@@ -14,13 +14,23 @@ jc["jp_only"] = ~jc["set"].isin(en_codes)
 jc["legal_post"] = jc["card_key"].map(cm["legal_post"]).fillna(1).astype(int)
 BASIC_E = {"Grass Energy", "Fire Energy", "Water Energy", "Lightning Energy", "Psychic Energy", "Fighting Energy", "Darkness Energy", "Metal Energy", "Fairy Energy"}
 jc.loc[jc["name"].isin(BASIC_E), "legal_post"] = 1
-out = {}
-for kind in ("cityleague", "major"):
-    L = jl[jl["kind"] == kind]
+# City Leagues: only the most recent three weeks of results (Japan's newest set changes the format often);
+# majors: all of them, plus the most recent one on its own.
+cl_dates = pd.to_datetime(jl.loc[jl["kind"] == "cityleague", "date"], errors="coerce")
+CL_FROM = (cl_dates.max() - pd.Timedelta(days=21)).date().isoformat() if cl_dates.notna().any() else "0000"
+jl["kind2"] = jl["kind"]
+jl.loc[(jl["kind"] == "cityleague") & (jl["date"].fillna("") < CL_FROM), "kind2"] = "cityleague_earlier"
+maj_order = [e for e in jl.loc[jl["kind"] == "major"].drop_duplicates("uid")["uid"].str.extract(r"major(\d+)-")[0].dropna().astype(int).sort_values().unique()]
+latest_major = f"major{maj_order[-1]}-" if maj_order else None
+sel = jl.loc[(jl["kind"] == "cityleague") & (jl["date"].fillna("") >= CL_FROM), "date"]
+out = {"cityleague_from": sel.min() if len(sel) else None, "cityleague_to": sel.max() if len(sel) else None}
+jl["kind3"] = np.where(jl["uid"].str.startswith(latest_major) if latest_major else False, "major_latest", "")
+for kind in ("cityleague", "major", "major_latest"):
+    L = jl[jl["kind3"] == "major_latest"] if kind == "major_latest" else jl[jl["kind2"] == kind] if kind == "cityleague" else jl[jl["kind"] == kind]
     if L.empty: continue
     n = L["uid"].nunique()
     arch = L["deck"].fillna("?").value_counts()
-    out[kind] = {"lists": int(n), "events": int(L["event"].nunique()),
+    out[kind] = {"lists": int(n), "events": int(L["event"].nunique()), "event_names": sorted(L["event"].dropna().unique().tolist())[:5],
                  "archetypes": {k: {"lists": int(v), "share": v / n} for k, v in arch.head(25).items()}}
     C = jc[jc["uid"].isin(L["uid"])]
     inc = C.groupby("name").agg(lists=("uid", "nunique"), copies=("count", "sum"))
@@ -41,6 +51,7 @@ for kind in ("cityleague", "major"):
     out[kind]["budew_inclusion"] = float(inc["inclusion"].get("Budew", 0))
 json.dump(out, open(os.path.join(O, "jp_summary.json"), "w"), indent=1, ensure_ascii=False, default=float)
 for k, v in out.items():
+    if not isinstance(v, dict): continue
     print(k, v["lists"], "lists /", v["events"], "events; avg rotating cards", round(v["avg_rotating_cards_per_list"], 1), "budew", round(v["budew_inclusion"], 3))
     print("  archetypes:", list(v["archetypes"].items())[:12])
     print("  new JP-only cards:", [(r["name"], r["set"], round(r["inclusion"], 3)) for r in v["new_jp_only_cards_top"][:12]])

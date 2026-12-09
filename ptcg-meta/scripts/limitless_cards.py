@@ -1,5 +1,7 @@
 """Fetch Limitless card pages for every (set, number) seen in scraped lists; cache prints + mark.
-Usage: python3 -I limitless_cards.py DATADIR
+Usage: python3 -I limitless_cards.py DATADIR [CARDS_CSV]
+With CARDS_CSV (a processed cards.csv), the cached pages of every card it marks as rotating are fetched again,
+so reprints released since the last run (which can make a card legal after rotation) are picked up.
 """
 import json, os, re, sys, time, html, glob, urllib.request
 D = sys.argv[1]
@@ -64,6 +66,12 @@ def seen_cards():
 EN_CODES = set(json.load(open(os.path.join(D, "cards", "en_codes.json"))))
 keys = sorted(("en" if st in EN_CODES else "jp", st, num) for _, st, num in seen_cards())
 todo = [k for k in keys if "|".join(k) not in cache]
+if len(sys.argv) > 2:
+    import csv
+    rot = [r for r in csv.DictReader(open(sys.argv[2])) if r["legal_post"] == "0"]
+    again = {("en" if r["set"] in EN_CODES else "jp", r["set"], r["number"]) for r in rot}
+    todo = sorted(set(todo) | again)
+    print(len(again), "rotating cards to re-check for new reprints", flush=True)
 print(len(keys), "cards seen;", len(todo), "to fetch", flush=True)
 import threading
 from concurrent.futures import ThreadPoolExecutor

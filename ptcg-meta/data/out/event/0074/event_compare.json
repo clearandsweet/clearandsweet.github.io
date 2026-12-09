@@ -1,7 +1,7 @@
 {
  "focus": "0074",
  "event": "Frankfurt",
- "window": "CUR",
+ "window": "S27",
  "family": "dragapult-ex",
  "family_name": "Dragapult",
  "players": 2793,
@@ -24,19 +24,20 @@
   "wr_nonmirror": 0.4921643371452774,
   "games_nonmirror": 4722,
   "winner_deck": "Alakazam Dusknoir",
-  "focus": 1
+  "focus": 1,
+  "format": "S27"
  },
- "rest_top64": 127,
- "rest_top64_expected": 92.1675034834076,
- "rest_top64_oe": 1.3779260064569623,
+ "rest_top64": 257,
+ "rest_top64_expected": 200.45513271633965,
+ "rest_top64_oe": 1.282082411746852,
  "focus_top64_oe": 0.8647415785997358,
- "focus_top64_if_rest_conversion": 23.90181137158142,
+ "focus_top64_if_rest_conversion": 22.239287033409052,
  "matchups": {
   "actual_focus": 0.4921643371452774,
-  "expected_focus_from_rest": 0.5107210476100013,
-  "actual_rest": 0.5107096220935898,
+  "expected_focus_from_rest": 0.5037240403584416,
+  "actual_rest": 0.5026918610788557,
   "games_focus": 4722,
-  "games_rest": 17103
+  "games_rest": 37892
  },
  "by_day": {
   "focus_day1": {
@@ -48,13 +49,13 @@
    "games": 513
   },
   "rest_day1": {
-   "wr": 0.5130608921458595,
-   "games": 15147
+   "wr": 0.5047016041932959,
+   "games": 33641
   },
   "rest_day2": {
-   "wr": 0.4922558922558922,
-   "games": 1980
+   "wr": 0.4869093962292955,
+   "games": 4367
   }
  },
- "top64_ratio_p": 0.10628091810157397
+ "top64_ratio_p": 0.14587866075678063
 }

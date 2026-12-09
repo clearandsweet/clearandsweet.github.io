@@ -181,7 +181,7 @@ footer { color: var(--ink-3); font-size: var(--step--1); border-top: 1px solid v
       <div class="figs" id="figs"></div>
       <div class="callout warn">
         <h3>What "rotation" means here</h3>
-        <p>Every card whose <em>only</em> legal printings carry the <span class="mk h">H</span> mark leaves Standard. Cards with an <span class="mk">I</span> or <span class="mk">J</span> print stay. <span class="mk k">K</span> cards have not been revealed beyond three Aura Seeker (M7) cards: Mega Lucario Z ex, Sigilyph ex and Riolu. No date is announced; the pattern points to late January 2027 in Japan and roughly April 2027 internationally. I checked all <span id="nJpRe">289</span> Japanese Mega-era reprints of rotating cards, including the "Battle Collection" starter reprints. Every one is still <span class="mk h">H</span>, so nothing that rotates has an I/J lifeline yet.</p>
+        <p>Every card whose <em>only</em> legal printings carry the <span class="mk h">H</span> mark leaves Standard. Cards with an <span class="mk">I</span> or <span class="mk">J</span> print stay. No <span class="mk k">K</span> card has been revealed yet: Japan's newest set, Aura Seeker (M7), and the newest English set, Delta Reign (6 Nov 2026), both carry the <span class="mk">J</span> mark. No rotation date is announced; the pattern points to late January 2027 in Japan and roughly April 2027 internationally. I checked all <span id="nJpRe">289</span> Japanese Mega-era reprints of rotating cards, including the "Battle Collection" starter reprints. Every one is still <span class="mk h">H</span>, so nothing that rotates has an I/J lifeline yet.</p>
       </div>
     </section>
 
@@ -190,7 +190,7 @@ footer { color: var(--ink-3); font-size: var(--step--1); border-top: 1px solid v
       <h2>Who is playing what, and who converts</h2>
       <p class="muted">The current window is the <span id="curEvents"></span>. Day 2 lift is an archetype's Day 2 rate divided by the field's. The shrunk lift pulls small samples toward 1.0 (30 pseudo-players), so a 9-player deck can't top the chart on luck. Win rate counts ties as ⅓ of a win and excludes mirrors.</p>
       <div class="chart" id="metaChart"></div>
-      <div class="tbar"><input id="archQ" type="search" placeholder="Filter archetypes" aria-label="Filter archetypes"><select id="archWin" aria-label="Window"><option value="cur">Current format (top 100)</option><option value="worlds">Worlds 2026</option><option value="sup">Current, grouped by core Pokémon</option><option value="all">All events since the G rotation</option></select><span class="count" id="archCount"></span></div>
+      <div class="tbar"><input id="archQ" type="search" placeholder="Filter archetypes" aria-label="Filter archetypes"><select id="archWin" aria-label="Window"><option value="cur">Current format: Delta Reign legal (top 100)</option><option value="season">Whole 2027 season</option><option value="s27">2027 season before Delta Reign</option><option value="worlds">Worlds 2026</option><option value="sup">Current, grouped by core Pokémon</option><option value="all">All events since the G rotation</option></select><span class="count" id="archCount"></span></div>
       <div class="tscroll" id="archTable"></div>
     </section>
 
@@ -354,9 +354,11 @@ footer { color: var(--ink-3); font-size: var(--step--1); border-top: 1px solid v
 
     <section id="japan">
       <div class="eyebrow">11 · Japan preview</div>
-      <h2>Storm Emeralda is already legal in Japan</h2>
-      <p class="muted">Japan has Standard sets through M6 (Storm Emeralda), whose English release is pending. City League top-16 lists from the current Japanese season show which incoming cards matter. Japan's rotation (expected late January 2027) will be the first real post-H data, about three months before international.</p>
+      <h2>Aura Seeker is already legal in Japan</h2>
+      <p class="muted">Japan has Standard sets through M7 (Aura Seeker), which has no English release yet; Storm Emeralda reached English as Delta Reign in November. The City League numbers use only the latest three weeks of results, so they show the format with Aura Seeker legal. Champions League Chiba (22 Nov) is the latest major. Japan's rotation (expected late January 2027) will be the first real post-H data, about three months before international.</p>
       <div class="cols"><div><h3>Most-played cards not yet in English</h3><div class="tscroll" id="jpNew" style="max-height:420px"></div></div><div><h3>City League archetypes</h3><div class="tscroll" id="jpArch" style="max-height:420px"></div></div></div>
+      <h3 id="jpMajorH">Latest Champions League: top lists</h3>
+      <div class="tscroll" id="jpMajor" style="max-height:360px"></div>
       <p class="small muted" id="jpNote"></p>
     </section>
 
@@ -379,7 +381,7 @@ footer { color: var(--ink-3); font-size: var(--step--1); border-top: 1px solid v
         <div><h3>Card-level effects within an archetype</h3><p class="small">Inside one archetype, regress Day 2 on card counts (2 Budew vs 1, Latias vs none). Classify cards as core (≥90% inclusion, stable count), flex, or tech, and report each tech's lift with intervals. This turns "list optimization" into numbers.</p></div>
         <div><h3>Calibrate play-down with real logs</h3><p class="small">TCG Live battle logs (your own, or exports like Trainer Hill's battle journal) record which Pokémon were benched on which turn. A few hundred logs would replace my dig-rate and desire guesses with measured rates per archetype and matchup.</p></div>
         <div><h3>Recency, region and Day 2 weighting</h3><p class="small">Weight events with a half-life (newer counts more), split NA / EU / LATAM / OCE, and offer a "quality share" weighted to Day 2. These views differ a lot here: Japan's City League field is already a different shape from the international one.</p></div>
-        <div><h3>K-block drop-in</h3><p class="small">Card text is the only input the replacement finder and Advantage model need. As Aura Seeker and later K cards are revealed, add their JSON and they get scored against today's staples automatically, e.g. Mega Lucario Z ex's Supporter search vs Meowth ex.</p></div>
+        <div><h3>K-block drop-in</h3><p class="small">Card text is the only input the replacement finder and Advantage model need. As K cards are revealed (Aura Seeker turned out to be J, and its English release is still to come), add their JSON and they get scored against today's staples automatically, e.g. Mega Lucario Z ex's Supporter search vs Meowth ex.</p></div>
         <div><h3>Arrangement: deck pages and card pages</h3><p class="small">Every number here can be pivoted two ways: one page per archetype (share trend, conversion, matchups, rotation loss, key cards, replacements) and one page per card (usage trend, by archetype, Day 2 lift, legality, CE). That is how this turns into a dashboard you keep using.</p></div>
         <div><h3>Uncertainty everywhere</h3><p class="small">Shares and conversions carry Wilson intervals, win rates carry standard errors, and the simulations can bootstrap lists. Showing a band on every number keeps a 9-player deck with a 3/9 Day 2 rate from reading like a top-tier result.</p></div>
       </div>
@@ -494,9 +496,9 @@ document.addEventListener("scroll", () => { tip.hidden = true; }, { passive: tru
   $("#nJpRe").textContent = int(D.jp_reprints_H);
   const lastEv = (cur.events || [])[cur.events.length - 1] || {};
   $("#thru").textContent = `Pokémon TCG Standard · data through Regional ${lastEv.city || ""}, ${lastEv.date || ""}`;
-  $("#curEvents").textContent = `${cur.events.length} 2027-season Regionals (${cur.events.map(e => e.city).join(", ")})`;
+  $("#curEvents").textContent = `${cur.events.length} events since Delta Reign became legal (${cur.events.map(e => e.city).join(", ")}); the earlier 2027-season events are in the selector below`;
   document.querySelectorAll(".nEv").forEach(e => e.textContent = D.events.length);
-  $("#scope").innerHTML = `Current format: ${int(cur.players)} players across ${cur.events.map(e => esc(e.city)).join(", ")}, with ${int(cur.day2)} Day 2 runs and ${cur.archetypes} labeled archetypes. Context: Worlds 2026 (${int((W.WORLDS || {}).players)}) and ${int(((W.POR || {}).players || 0) + ((W.CRI || {}).players || 0))} players from the earlier post-G-rotation Regionals, plus ${int(((D.jp.cityleague || {}).lists || 0) + ((D.jp.major || {}).lists || 0))} Japanese lists. Every list is checked card by card against every international print for rotation.`;
+  $("#scope").innerHTML = `Current format (Delta Reign legal): ${int(cur.players)} players across ${cur.events.map(e => esc(e.city)).join(", ")}, with ${int(cur.day2)} Day 2 runs and ${cur.archetypes} labeled archetypes. Context: ${int((W.S27 || {}).players)} players from the earlier 2027-season events, Worlds 2026 (${int((W.WORLDS || {}).players)}) and ${int(((W.POR || {}).players || 0) + ((W.CRI || {}).players || 0))} players from the 2026-season Regionals after the G rotation, plus ${int(((D.jp.cityleague || {}).lists || 0) + ((D.jp.major || {}).lists || 0))} Japanese lists. Every list is checked card by card against every international print for rotation.`;
   const tiers = Object.fromEntries((D.tiers || []).map(t => [t.tier, t]));
   const dies = (tiers.Dies || {}).share || 0, loses = (tiers.Loses || {}).share || 0;
   const bud = (D.budew_CUR || {}), bm = bud.model || {};
@@ -560,7 +562,7 @@ document.addEventListener("scroll", () => { tip.hidden = true; }, { passive: tru
   $("#archQ").addEventListener("input", e => { archQ = e.target.value.toLowerCase(); archT.render(); });
   $("#archWin").addEventListener("change", e => {
     const v = e.target.value;
-    archT = v === "cur" ? makeArch(D.archetypes, archCols) : makeArch(v === "worlds" ? D.archetypes_worlds : v === "sup" ? D.superarchetypes : D.archetypes_post_g_all, simpleCols);
+    archT = v === "cur" ? makeArch(D.archetypes, archCols) : makeArch(v === "worlds" ? D.archetypes_worlds : v === "sup" ? D.superarchetypes : v === "s27" ? D.archetypes_s27 : v === "season" ? D.archetypes_season : D.archetypes_post_g_all, simpleCols);
   });
 
   // ---- tiers stack
@@ -957,7 +959,7 @@ document.addEventListener("scroll", () => { tip.hidden = true; }, { passive: tru
     const F = S.fam, fam = S.family_name, ev = S.event, M = S.matchups || {};
     const sgn = (v, d = 1) => v == null ? "–" : `${v >= 0 ? "+" : "−"}${Math.abs(v).toFixed(d)}`;
     const FE = E.fam_by_event || [], others = FE.filter(r => !r.focus);
-    $("#evH").textContent = `${ev} against the other ${S.window === "CUR" ? "2027-season Regionals" : "events in its format"}`;
+    $("#evH").textContent = `${ev} against the other ${["CUR", "S27"].includes(S.window) ? "2027-season events" : "events in its format"}`;
     $("#evIntro").innerHTML = `${int(S.players)} players and ${S.rounds} rounds including top cut. "${esc(fam)}" means the whole family: every archetype built on ${esc(fam)} ex (the plain build plus the Dusknoir, Blaziken and Dudunsparce variants). Top 64 is by final placement. Pick another event above to compare it the same way.`;
     const rng = k => `${pct(Math.min(...others.map(r => r[k])), 0)}–${pct(Math.max(...others.map(r => r[k])), 0)}`;
     $("#evFigs").innerHTML = [
@@ -1034,9 +1036,10 @@ document.addEventListener("scroll", () => { tip.hidden = true; }, { passive: tru
       (t64p.length || t64n.length) ? `Top-64 ${esc(fam)} lists against the rest at ${esc(ev)} (${int((LCh[0] || {}).n_focus_top64)} lists, so read loosely): ${[t64p.length ? "more " + t64p.map(t64s).join(", ") : "", t64n.length ? "fewer " + t64n.map(t64s).join(", ") : ""].filter(Boolean).join("; ")}.` : "",
     ].filter(Boolean).map(x => `<li>${x}</li>`).join("");
 
-    $("#evFamH").textContent = `${fam} at every current-format event`;
+    $("#evFamH").textContent = `${fam} at every 2027-season event`;
     table($("#evFamTable"), FE, [
       { k: "event", l: "Event", nm: 1, f: (v, r) => r.focus ? `<b>${esc(v)}</b>` : esc(v) },
+      { k: "format", l: "Format", f: v => v === "CUR" ? "Delta Reign" : v === "S27" ? "before Delta Reign" : esc(v || "") },
       { k: "players", l: "Players", n: 1, f: int },
       { k: "field_share", l: "Field share", n: 1, f: v => pct(v) },
       { k: "day2_share", l: "Day 2 share", n: 1, f: v => pct(v) },
@@ -1110,7 +1113,14 @@ document.addEventListener("scroll", () => { tip.hidden = true; }, { passive: tru
   table($("#jpArch"), Object.entries(cl.archetypes || {}).map(([k, v]) => ({ deck: k, ...v })), [
     { k: "deck", l: "Archetype (by icons)" }, { k: "lists", l: "Lists", n: 1, f: int }, { k: "share", l: "Share", bar: 1, f: (v, r, m) => barCell(v, m) },
   ], { sort: "lists" });
-  $("#jpNote").textContent = `${int(cl.lists)} City League top lists from ${int(cl.events)} events (top 16 each); Budew is in ${pct(cl.budew_inclusion, 0)} of them, and the average Japanese list has ${fx(cl.avg_rotating_cards_per_list, 1)} rotating cards. Champions League Yokohama, JCS 2026 and CL Aichi top lists are included in the data folder.`;
+  const mj = (D.jp.major_latest || {});
+  if (mj.lists) {
+    $("#jpMajorH").textContent = `${(mj.event_names || ["Latest Champions League"])[0]}: top ${mj.lists} lists`;
+    table($("#jpMajor"), Object.entries(mj.archetypes || {}).map(([k, v]) => ({ deck: k, ...v })), [
+      { k: "deck", l: "Archetype" }, { k: "lists", l: "Lists", n: 1, f: int }, { k: "share", l: "Share", bar: 1, f: (v, r, m) => barCell(v, m) },
+    ], { sort: "lists" });
+  } else { $("#jpMajorH").hidden = true; }
+  $("#jpNote").textContent = `${int(cl.lists)} City League top lists from ${int(cl.events)} events between ${D.jp.cityleague_from || ""} and ${D.jp.cityleague_to || ""} (top 16 each); Budew is in ${pct(cl.budew_inclusion, 0)} of them, and the average Japanese list has ${fx(cl.avg_rotating_cards_per_list, 1)} rotating cards. Earlier majors (CL Aichi, JCS 2026, CL Yokohama) and the late-September City Leagues are in the data folder.`;
 
   // ---- cards
   $("#nCards").textContent = int(D.n_cards_seen);

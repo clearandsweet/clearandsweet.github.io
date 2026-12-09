@@ -1,5 +1,8 @@
 """Normalize scraped Labs + JP data into tidy CSV tables.
-Usage: python3 -I build_dataset.py DATADIR
+Usage: python3 -I build_dataset.py DATADIR [BASE_PROCESSED_DIR]
+With BASE_PROCESSED_DIR (an earlier processed/ folder), events and Japanese lists that are not in DATADIR's raw
+downloads are carried over from it, and every card in them is re-keyed and re-checked for legality against the
+current card data, so new reprints change old rows too.
 Outputs DATADIR/processed/{events,players,list_cards,matches,jp_lists,jp_list_cards,cards}.csv
 """
 import csv, json, os, sys, glob, re
@@ -78,6 +81,31 @@ for tdir in sorted(glob.glob(os.path.join(D, "labs", "0*"))):
                             "p1_deck": m.get("p1_deck"), "p2_deck": m.get("p2_deck"), "result": res,
                             "p1_record": m.get("player1_record"), "p2_record": m.get("player2_record")})
 
+BASE = sys.argv[2] if len(sys.argv) > 2 else None
+def _base(name):
+    p = os.path.join(BASE, name)
+    if not os.path.exists(p): return []
+    with open(p, newline="") as f:
+        return list(csv.DictReader(f))
+if BASE:
+    have = {e["tid"] for e in events}
+    old_ev = [e for e in _base("events.csv") if e["tid"].zfill(4) not in have]
+    keep = {e["tid"].zfill(4) for e in old_ev}
+    for e in old_ev: e["tid"] = e["tid"].zfill(4)
+    events = sorted(events + old_ev, key=lambda e: e["tid"])
+    for r in _base("players.csv"):
+        r["tid"] = r["tid"].zfill(4)
+        if r["tid"] in keep: players.append(r)
+    for r in _base("list_cards.csv"):
+        r["tid"] = r["tid"].zfill(4)
+        if r["tid"] in keep:
+            r["card_key"] = note_card(r["cat"], r["name"], r["set"], r["number"])
+            lcards.append(r)
+    for r in _base("matches.csv"):
+        r["tid"] = r["tid"].zfill(4)
+        if r["tid"] in keep: matches.append(r)
+    print("carried over", len(keep), "events from", BASE, flush=True)
+
 def wcsv(name, rows):
     if not rows: return
     with open(os.path.join(P, name), "w", newline="") as f:
@@ -113,6 +141,16 @@ for eid, ev in cl.items():
             key = note_card(c["cat"], c["name"], c["set"], c["number"], c["lang"])
             jc.append({"uid": uid, "cat": c["cat"], "card_key": key, "name": c["name"], "set": c["set"], "number": c["number"],
                        "lang": c["lang"], "count": c["count"]})
+if BASE:
+    have = {r["uid"] for r in jl}
+    old_l = [r for r in _base("jp_lists.csv") if r["uid"] not in have]
+    keep = {r["uid"] for r in old_l}
+    jl += old_l
+    for r in _base("jp_list_cards.csv"):
+        if r["uid"] in keep:
+            r["card_key"] = note_card(r["cat"], r["name"], r["set"], r["number"], r["lang"])
+            jc.append(r)
+    print("carried over", len(keep), "Japanese lists", flush=True)
 wcsv("jp_lists.csv", jl); wcsv("jp_list_cards.csv", jc)
 wcsv("cards.csv", sorted(card_meta.values(), key=lambda r: r["card_key"]))
 print("events", len(events), "players", len(players), "list cards", len(lcards), "matches", len(matches),

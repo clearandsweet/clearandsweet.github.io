@@ -1,60 +1,61 @@
 {
- "focus": "0077",
- "event": "Nice",
+ "focus": "0083",
+ "event": "Las Vegas",
  "window": "CUR",
  "family": "dragapult-ex",
  "family_name": "Dragapult",
- "players": 2336,
+ "players": 2876,
  "rounds": 18,
  "fam": {
-  "tid": "0077",
-  "event": "Nice",
-  "players": 2336,
-  "fam_players": 679,
-  "field_share": 0.2906678082191781,
-  "day2_share": 0.35664335664335667,
-  "day2_rate": 0.22533136966126657,
-  "field_day2_rate": 0.1836472602739726,
-  "top64": 29,
-  "top64_expected": 18.602739726027398,
-  "top64_share": 0.453125,
-  "top64_p": 0.005701592229856851,
-  "top16": 4,
-  "top8": 2,
-  "wr_nonmirror": 0.5088020961270777,
-  "games_nonmirror": 4071,
+  "tid": "0083",
+  "event": "Las Vegas",
+  "players": 2876,
+  "fam_players": 778,
+  "field_share": 0.2705146036161335,
+  "day2_share": 0.30694980694980695,
+  "day2_rate": 0.2043701799485861,
+  "field_day2_rate": 0.18011126564673158,
+  "top64": 16,
+  "top64_expected": 17.312934631432544,
+  "top64_share": 0.25,
+  "top64_p": 0.7798141348681482,
+  "top16": 2,
+  "top8": 1,
+  "wr_nonmirror": 0.4925417220499188,
+  "games_nonmirror": 4514,
   "winner_deck": "Basic Box",
-  "focus": 1
+  "focus": 1,
+  "format": "CUR"
  },
- "rest_top64": 113,
- "rest_top64_expected": 90.91098645698636,
- "rest_top64_oe": 1.2429740827140274,
- "focus_top64_oe": 1.5589101620029455,
- "focus_top64_if_rest_conversion": 23.1227233469267,
+ "rest_top64": 256,
+ "rest_top64_expected": 200.4884207845133,
+ "rest_top64_oe": 1.276881722137714,
+ "focus_top64_oe": 0.9241645244215939,
+ "focus_top64_if_rest_conversion": 22.106569787441256,
  "matchups": {
-  "actual_focus": 0.509035649745359,
-  "expected_focus_from_rest": 0.5007831313506925,
-  "actual_rest": 0.5061631113862779,
-  "games_focus": 4058,
-  "games_rest": 17767
+  "actual_focus": 0.49353832442067735,
+  "expected_focus_from_rest": 0.5041140085371288,
+  "actual_rest": 0.5024655091014006,
+  "games_focus": 4488,
+  "games_rest": 38126
  },
  "by_day": {
   "focus_day1": {
-   "wr": 0.5090266145542527,
-   "games": 3582
+   "wr": 0.49689961454667336,
+   "games": 3978
   },
   "focus_day2": {
-   "wr": 0.5092402464065708,
-   "games": 487
+   "wr": 0.46105919003115264,
+   "games": 535
   },
   "rest_day1": {
-   "wr": 0.509575142675967,
-   "games": 15770
+   "wr": 0.5046061178693753,
+   "games": 33868
   },
   "rest_day2": {
-   "wr": 0.4793951478896643,
-   "games": 2006
+   "wr": 0.4866896816263904,
+   "games": 4345
   }
  },
- "top64_ratio_p": 0.2648913521537495
+ "top64_ratio_p": 0.2608134591787279
 }

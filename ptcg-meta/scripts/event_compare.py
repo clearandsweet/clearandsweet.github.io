@@ -16,7 +16,8 @@ OUTD = O
 if FOCUS == "all":
     import subprocess
     w = ev.loc[ev["tid"] == ev["tid"].max(), "window"].iloc[0]
-    for t in ev.loc[ev["window"] == w, "tid"]:
+    ws = ["S27", "CUR"] if w in ("S27", "CUR") else [w]
+    for t in ev.loc[ev["window"].isin(ws), "tid"]:
         subprocess.run([sys.executable, "-I", os.path.abspath(__file__), D, t, FAM, "per-event"], check=True, stdout=subprocess.DEVNULL)
     FOCUS = "latest"
 if len(sys.argv) > 4 and sys.argv[4] == "per-event":
@@ -25,7 +26,10 @@ if len(sys.argv) > 4 and sys.argv[4] == "per-event":
 if FOCUS == "latest":
     FOCUS = ev["tid"].max()
 WIN = ev.loc[ev["tid"] == FOCUS, "window"].iloc[0]
-TIDS = ev.loc[ev["window"] == WIN, "tid"].tolist()
+SEASON = ["S27", "CUR"]            # compare within the whole 2027 season, across the Delta Reign release
+WINS_CMP = SEASON if WIN in SEASON else [WIN]
+TIDS = ev.loc[ev["window"].isin(WINS_CMP), "tid"].tolist()
+fmt = dict(zip(ev["tid"], ev["window"]))
 city = dict(zip(ev["tid"], ev["city"]))
 pl = pd.read_csv(os.path.join(P, "players.csv"), dtype={"tid": str})
 pl["window"] = pl["tid"].map(dict(zip(ev["tid"], ev["window"])))
@@ -66,7 +70,7 @@ for tid, g in W.groupby("tid"):
                      "top64": k64, "top64_expected": fs * 64, "top64_share": k64 / 64, "top64_p": binomtest(k64, 64, fs).pvalue,
                      "top16": int(g.loc[g["placement"] <= 16, "fam"].sum()), "top8": int(g.loc[g["placement"] <= 8, "fam"].sum()),
                      "wr_nonmirror": (gw["w"] + gw["t"] / 3) / gw.sum() if gw.sum() else np.nan, "games_nonmirror": int(gw.sum()),
-                     "winner_deck": names.get(win["deck_id"], win["deck_id"]), "focus": int(tid == FOCUS)})
+                     "winner_deck": names.get(win["deck_id"], win["deck_id"]), "focus": int(tid == FOCUS), "format": fmt.get(tid)})
 FB = pd.DataFrame(fam_rows)
 r = FB[FB["focus"] == 0]
 rest = {"top64": int(r["top64"].sum()), "top64_expected": float(r["top64_expected"].sum())}

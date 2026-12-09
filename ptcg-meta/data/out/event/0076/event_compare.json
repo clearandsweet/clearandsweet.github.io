@@ -1,7 +1,7 @@
 {
  "focus": "0076",
  "event": "Louisville",
- "window": "CUR",
+ "window": "S27",
  "family": "dragapult-ex",
  "family_name": "Dragapult",
  "players": 2927,
@@ -24,19 +24,20 @@
   "wr_nonmirror": 0.5145261617270398,
   "games_nonmirror": 4555,
   "winner_deck": "Dragapult",
-  "focus": 1
+  "focus": 1,
+  "format": "S27"
  },
- "rest_top64": 110,
- "rest_top64_expected": 92.34939410238513,
- "rest_top64_oe": 1.1911285511851453,
+ "rest_top64": 240,
+ "rest_top64_expected": 200.6370233353172,
+ "rest_top64_oe": 1.1961899952976123,
  "focus_top64_oe": 1.864331210191083,
- "focus_top64_if_rest_conversion": 20.444926003259887,
+ "focus_top64_if_rest_conversion": 20.531802310813816,
  "matchups": {
   "actual_focus": 0.5146173057147054,
-  "expected_focus_from_rest": 0.4975188972738167,
-  "actual_rest": 0.5046181138042074,
+  "expected_focus_from_rest": 0.49277863890997087,
+  "actual_rest": 0.4999649823160697,
   "games_focus": 4538,
-  "games_rest": 17287
+  "games_rest": 38076
  },
  "by_day": {
   "focus_day1": {
@@ -48,13 +49,13 @@
    "games": 591
   },
   "rest_day1": {
-   "wr": 0.5076230076230076,
-   "games": 15392
+   "wr": 0.5022919986621811,
+   "games": 33886
   },
   "rest_day2": {
-   "wr": 0.4810725552050473,
-   "games": 1902
+   "wr": 0.4818528017408875,
+   "games": 4289
   }
  },
- "top64_ratio_p": 0.028275921749071224
+ "top64_ratio_p": 0.02363665222962036
 }

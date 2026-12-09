@@ -1,43 +1,42 @@
 rotating_card,type,inclusion_now,avg_copies,day2_inclusion,function_tags,legal_alternatives
-Night Stretcher,Item,0.8705548743102391,2.123074214279426,0.8893545683151718,recover,Sacred Ash (12% now); Energy Recycler (5% now); Energy Retrieval (2% now); Great Haul Net (0% now)
-Buddy-Buddy Poffin,Item,0.6839362354383813,3.627297176154191,0.680637049455155,"bench_from_deck,search_pokemon",Ultra Ball (85% now); Poké Pad (82% now); Hop's Bag (1% now); Poké Ball (0% now)
-Crispin,Supporter,0.3923973022685469,2.36015625,0.4467728415758591,"accel_deck,search_energy",Misty's Vitality (0% now); Hilda (22% now); Ethan's Adventure (1% now); Firebreather (0% now)
-Unfair Stamp,"ACE SPEC,Item",0.3776824034334764,1.0,0.4362950544844928,"draw,hand_disruption",No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
-Ciphermaniac's Codebreaking,"Future,Supporter",0.1748927038626609,1.9824715162138475,0.2070410729253981,,none found in I/J pool
-Secret Box,"ACE SPEC,Item",0.173743102391171,1.0,0.1986588432523051,search_trainer,No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
-Cyrano,Supporter,0.1452329858982219,1.9519788918205805,0.1827326068734283,search_pokemon,Hilda (22% now); Dawn (22% now); Brock's Scouting (5% now); Canari (0% now)
-Lana's Aid,Supporter,0.1376456161863887,1.0350779510022272,0.1102263202011735,recover,Tarragon (1% now)
-Hero's Cape,"ACE SPEC,Pokémon Tool",0.1123543838136112,1.0,0.1010058675607711,hp_boost,No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
-Xerosic's Machinations,Supporter,0.107832618025751,1.1727078891257996,0.0947191953059513,hand_disruption,Judge (41% now); Team Rocket's Archer (3% now); Harlequin (0% now); Emma (0% now)
-Jamming Tower,Stadium,0.1059932556713672,1.1323210412147506,0.0943000838222967,,none found in I/J pool
-Area Zero Underdepths,Stadium,0.0978694052728387,3.0352388410336726,0.1123218776194467,,none found in I/J pool
-Kieran,Supporter,0.0924279583077866,1.0621890547263682,0.0792120704107292,"damage_boost,switch",Gladion's Final Battle (4% now); AZ's Tranquility (1% now)
-Enriching Energy,"ACE SPEC,Special",0.0891324340895156,1.0,0.067476948868399,draw,No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
-Prime Catcher,"ACE SPEC,Item",0.0830778663396689,1.0,0.0972338642078793,"gust,switch",No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
-Mist Energy,Special,0.0808553034947884,3.492890995260664,0.0796311818943839,,none found in I/J pool
-Bug Catching Set,Item,0.0803954629061925,3.3164918970448047,0.0733445096395641,,none found in I/J pool
-Black Belt's Training,Supporter,0.078632740649908,1.1101364522417154,0.0930427493713327,damage_boost,Gladion's Final Battle (4% now)
-Binding Mochi,Pokémon Tool,0.0782495401594114,2.0176297747306564,0.0905280804694048,damage_boost,Brave Bangle (9% now); Hop's Choice Band (1% now); Light Ball (0% now)
-Eri,Supporter,0.0780196198651134,1.5559921414538311,0.0712489522212908,hand_disruption,Judge (41% now); Team Rocket's Archer (3% now); Harlequin (0% now); Emma (0% now)
-Gravity Mountain,Stadium,0.0754138565297363,1.4695121951219512,0.0557418273260687,,none found in I/J pool
-Glass Trumpet,Item,0.0636112814224402,1.2903614457831325,0.0716680637049455,accel_discard,Wondrous Patch (10% now); N's PP Up (6% now)
-Academy at Night,Stadium,0.0631514408338442,3.951456310679612,0.0762782900251466,,none found in I/J pool
-Handheld Fan,Pokémon Tool,0.0624616799509503,1.4404907975460122,0.0502933780385582,,none found in I/J pool
-Festival Grounds,Stadium,0.0595493562231759,2.9472329472329477,0.0691533948030176,,none found in I/J pool
-Lucky Helmet,Pokémon Tool,0.0564837522992029,1.2564450474898237,0.0641240569991617,draw,Adversity Policy (0% now)
-Boomerang Energy,Special,0.0561005518087063,1.894808743169399,0.0695725062866722,,none found in I/J pool
-Enhanced Hammer,Item,0.0534181483752299,1.6556671449067433,0.027661357921207,energy_removal,Crushing Hammer (20% now); Super Potion (0% now)
-Legacy Energy,"ACE SPEC,Special",0.0416922133660331,1.0,0.0301760268231349,,No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
-Briar,Supporter,0.0363274064990803,1.0,0.0393964794635373,,none found in I/J pool
-Janine's Secret Art,Supporter,0.0344114040465971,1.178173719376392,0.0393964794635373,"accel_deck,search_energy",Misty's Vitality (0% now); Hilda (22% now); Ethan's Adventure (1% now); Firebreather (0% now)
-Surfer,Supporter,0.0302728387492336,1.0075949367088608,0.0343671416596814,"draw,switch",Lillie's Determination (81% now); Gwynn (7% now); Team Rocket's Ariana (3% now); Team Rocket's Archer (3% now)
-Neo Upper Energy,"ACE SPEC,Special",0.0233752299202942,1.0,0.0125733445096395,,No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
-Precious Trolley,"ACE SPEC,Item",0.0232985898221949,1.0,0.0142497904442581,bench_from_deck,No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
-Explorer's Guidance,"Ancient,Supporter",0.0230686695278969,2.6777408637873754,0.0196982397317686,,none found in I/J pool
-Miracle Headset,"ACE SPEC,Item",0.0186235438381361,1.0,0.0184409052808046,recover,No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
-Roto-Stick,Item,0.0183936235438381,3.6375,0.0184409052808046,,none found in I/J pool
-Bianca's Devotion,Supporter,0.0175505824647455,1.0087336244541485,0.0222129086336965,heal,Wally's Compassion (7% now); Pokémon Center Lady (3% now); AZ's Tranquility (1% now); Jacinthe (0% now)
-Maximum Belt,"ACE SPEC,Pokémon Tool",0.0175505824647455,1.0,0.007124895222129,damage_boost,No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
-Salvatore,Supporter,0.0151747394236664,1.2272727272727273,0.0067057837384744,,none found in I/J pool
-Colress's Tenacity,Supporter,0.0135652973635806,1.576271186440678,0.0058675607711651,"search_energy,search_trainer",Hilda (22% now); Team Rocket's Petrel (20% now); Ethan's Adventure (1% now); Misty's Vitality (0% now)
-Brilliant Blender,"ACE SPEC,Item",0.0106529736358062,1.0,0.0050293378038558,,No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
+Night Stretcher,Item,0.8287529009405155,2.155490051584377,0.8131720430107527,recover,Sacred Ash (10% now); Energy Recycler (5% now); Energy Retrieval (3% now); Great Haul Net (0% now)
+Buddy-Buddy Poffin,Item,0.6209844876022963,3.5792682926829267,0.6518817204301075,"bench_from_deck,search_pokemon",Ultra Ball (88% now); Poké Pad (74% now); Hop's Bag (0% now); Poké Ball (0% now)
+Unfair Stamp,"ACE SPEC,Item",0.4395993648467082,1.0,0.4737903225806452,"draw,hand_disruption",No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
+Crispin,Supporter,0.4248198363258825,2.4669350201265097,0.4731182795698925,"accel_deck,search_energy",Misty's Vitality (0% now); Hilda (18% now); Ethan's Adventure (2% now); Firebreather (0% now)
+Cyrano,Supporter,0.2188835959447905,2.037388392857143,0.2244623655913978,search_pokemon,Dawn (19% now); Hilda (18% now); Brock's Scouting (5% now); Canari (0% now)
+Ciphermaniac's Codebreaking,"Future,Supporter",0.200561866373519,1.8568818514007308,0.2278225806451612,,none found in I/J pool
+Secret Box,"ACE SPEC,Item",0.1548796873091486,1.0,0.1606182795698924,search_trainer,No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
+Gravity Mountain,Stadium,0.1339929155978991,1.2643573381950777,0.1290322580645161,,none found in I/J pool
+Hero's Cape,"ACE SPEC,Pokémon Tool",0.1210455600342005,1.0,0.1451612903225806,hp_boost,No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
+Lana's Aid,Supporter,0.1177476487113716,1.0217842323651452,0.1061827956989247,recover,Tarragon (1% now)
+Area Zero Underdepths,Stadium,0.1098082325638206,2.78642936596218,0.1323924731182795,,none found in I/J pool
+Black Belt's Training,Supporter,0.1032124099181629,1.275739644970414,0.0927419354838709,damage_boost,Gladion's Final Battle (3% now)
+Mist Energy,Special,0.0978380359105899,2.774032459425718,0.1115591397849462,,none found in I/J pool
+Bug Catching Set,Item,0.0889214608525711,3.7005494505494503,0.0907258064516129,,none found in I/J pool
+Glass Trumpet,Item,0.0846463906192744,1.1904761904761905,0.0974462365591397,accel_discard,Wondrous Patch (11% now); N's PP Up (7% now)
+Jamming Tower,Stadium,0.0839135214364236,1.1411935953420669,0.0779569892473118,,none found in I/J pool
+Binding Mochi,Pokémon Tool,0.081470624160254,2.124437781109445,0.0853494623655913,damage_boost,Brave Bangle (7% now); Hop's Choice Band (0% now); Light Ball (0% now)
+Kieran,Supporter,0.0765848296079149,1.0334928229665072,0.073252688172043,"damage_boost,switch",Gladion's Final Battle (3% now); AZ's Tranquility (1% now); Zinnia's Trust (1% now)
+Academy at Night,Stadium,0.0629046048613655,3.9747572815533982,0.0685483870967741,,none found in I/J pool
+Briar,Supporter,0.0609502870404299,1.0,0.064516129032258,,none found in I/J pool
+Lucky Helmet,Pokémon Tool,0.0577745205814095,1.181818181818182,0.0557795698924731,draw,Adversity Policy (0% now)
+Enriching Energy,"ACE SPEC,Special",0.0572859411261756,1.0,0.0443548387096774,draw,No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
+Prime Catcher,"ACE SPEC,Item",0.0561866373518993,1.0,0.053763440860215,"gust,switch",No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
+Boomerang Energy,Special,0.0561866373518993,1.8565217391304347,0.0631720430107526,,none found in I/J pool
+Xerosic's Machinations,Supporter,0.0560644924880908,1.0479302832244008,0.0571236559139784,hand_disruption,Judge (61% now); Team Rocket's Archer (3% now); Harlequin (0% now); Emma (0% now)
+Festival Grounds,Stadium,0.0515451325271772,2.590047393364929,0.0651881720430107,,none found in I/J pool
+Legacy Energy,"ACE SPEC,Special",0.0418956882863075,1.0,0.0255376344086021,,No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
+Janine's Secret Art,Supporter,0.0415292536948821,1.2647058823529411,0.0396505376344086,"accel_deck,search_energy",Misty's Vitality (0% now); Hilda (18% now); Ethan's Adventure (2% now); Firebreather (0% now)
+Eri,Supporter,0.0412849639672651,1.6775147928994083,0.0530913978494623,hand_disruption,Judge (61% now); Team Rocket's Archer (3% now); Harlequin (0% now); Emma (0% now)
+Precious Trolley,"ACE SPEC,Item",0.0385977769634786,1.0,0.0456989247311828,bench_from_deck,No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
+Neo Upper Energy,"ACE SPEC,Special",0.0277268840845242,1.0,0.0141129032258064,,No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
+Explorer's Guidance,"Ancient,Supporter",0.025894711127397,2.650943396226415,0.0174731182795698,,none found in I/J pool
+Handheld Fan,Pokémon Tool,0.0257725662635886,1.2985781990521328,0.0282258064516129,,none found in I/J pool
+Surfer,Supporter,0.021008916575058,1.0290697674418603,0.0221774193548387,"draw,switch",Lillie's Determination (79% now); Gwynn (5% now); Team Rocket's Ariana (3% now); Team Rocket's Archer (3% now)
+Dusk Ball,Item,0.0208867717112495,3.3391812865497075,0.0181451612903225,,none found in I/J pool
+Roto-Stick,Item,0.0201539025283986,3.648484848484848,0.012768817204301,,none found in I/J pool
+Miracle Headset,"ACE SPEC,Item",0.0200317576645902,1.0,0.012768817204301,recover,No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
+Enhanced Hammer,Item,0.0199096128007817,1.588957055214724,0.0100806451612903,energy_removal,Crushing Hammer (19% now); Super Potion (0% now)
+Colress's Tenacity,Supporter,0.0172224257969952,1.574468085106383,0.010752688172043,"search_energy,search_trainer",Team Rocket's Petrel (19% now); Hilda (18% now); Ethan's Adventure (2% now); Firebreather (0% now)
+Maximum Belt,"ACE SPEC,Pokémon Tool",0.0124587761084646,1.0,0.002016129032258,damage_boost,No ACE SPEC has an I/J print: the ACE SPEC slot disappears unless K adds new ones
+Salvatore,Supporter,0.0109930377427629,1.6666666666666667,0.0073924731182795,,none found in I/J pool

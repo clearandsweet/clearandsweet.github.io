@@ -3,7 +3,8 @@
 set -euo pipefail
 D=${1:-data}; TPL=${2:-report/template.html}; OUT=${3:-index.html}
 S=$(dirname "$0")
-python3 -I "$S/build_dataset.py" "$D"
+BASE=""; [ -d "$D/base" ] && BASE="$D/base"        # earlier processed tables to carry over (see build_dataset.py)
+python3 -I "$S/build_dataset.py" "$D" $BASE
 python3 -I "$S/meta_analysis.py" "$D" > /dev/null
 python3 -I "$S/features.py" "$D" 300 > "$D/out/features.log"          # per-list resource vectors (all events)
 python3 -I "$S/dimret.py" "$D" 40 500 > "$D/out/dimret.log"           # simulated uses at 1-4 copies

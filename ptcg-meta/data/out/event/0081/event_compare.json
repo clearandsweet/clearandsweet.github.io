@@ -1,0 +1,61 @@
+{
+ "focus": "0081",
+ "event": "S\u00e3o Paulo",
+ "window": "CUR",
+ "family": "dragapult-ex",
+ "family_name": "Dragapult",
+ "players": 2646,
+ "rounds": 18,
+ "fam": {
+  "tid": "0081",
+  "event": "S\u00e3o Paulo",
+  "players": 2646,
+  "fam_players": 784,
+  "field_share": 0.2962962962962963,
+  "day2_share": 0.3206751054852321,
+  "day2_rate": 0.19387755102040816,
+  "field_day2_rate": 0.17913832199546487,
+  "top64": 20,
+  "top64_expected": 18.962962962962962,
+  "top64_share": 0.3125,
+  "top64_p": 0.7848551205130696,
+  "top16": 6,
+  "top8": 5,
+  "wr_nonmirror": 0.4883259911894273,
+  "games_nonmirror": 4540,
+  "winner_deck": "N's Zoroark",
+  "focus": 1,
+  "format": "CUR"
+ },
+ "rest_top64": 252,
+ "rest_top64_expected": 198.83839245298287,
+ "rest_top64_oe": 1.2673608798139306,
+ "focus_top64_oe": 1.0546875,
+ "focus_top64_if_rest_conversion": 24.032917424619722,
+ "matchups": {
+  "actual_focus": 0.48844228504122494,
+  "expected_focus_from_rest": 0.48904541812953606,
+  "actual_rest": 0.5030807470811671,
+  "games_focus": 4528,
+  "games_rest": 38086
+ },
+ "by_day": {
+  "focus_day1": {
+   "wr": 0.4907684630738523,
+   "games": 4008
+  },
+  "focus_day2": {
+   "wr": 0.47248576850094876,
+   "games": 527
+  },
+  "rest_day1": {
+   "wr": 0.5053391650412752,
+   "games": 33838
+  },
+  "rest_day2": {
+   "wr": 0.4852592082088981,
+   "games": 4353
+  }
+ },
+ "top64_ratio_p": 0.5179976539777924
+}

@@ -17,8 +17,8 @@ Open `index.html` for the report. Everything in it is generated from the data an
 
 ## Data sources
 
-* **Limitless Labs** (`labs.limitlesstcg.com`, via its JSON API at `mew.limitlesstcg.com/labs/data/tcg/…`): standings, Day 2 / top-cut flags, pairings for every round, and the full decklist of every player at each Regional, International, Special Event and Worlds from Prague (Apr 2026) to Nice (Oct 2026).
-* **Limitless TCG** (`limitlesstcg.com`): card pages with every international and Japanese print (used for regulation marks and reprint legality); Champions League Yokohama, Japan Championships 2026 and Champions League Aichi top lists; current-season Japanese City League top-16 lists.
+* **Limitless Labs** (`labs.limitlesstcg.com`, via its JSON API at `mew.limitlesstcg.com/labs/data/tcg/…`): standings, Day 2 / top-cut flags, pairings for every round, and the full decklist of every player at each Regional, International, Special Event and Worlds from Prague (Apr 2026) to Las Vegas (Dec 2026).
+* **Limitless TCG** (`limitlesstcg.com`): card pages with every international and Japanese print (used for regulation marks and reprint legality); Champions League Aichi, Japan Championships 2026, Champions League Yokohama and Champions League Chiba top lists; Japanese City League top-16 lists (late Sep to early Oct 2026, and 5–9 Dec 2026 with Aura Seeker legal; the Japan section uses the latest three weeks).
 * **pokemon-tcg-data** (GitHub): structured card text (HP, types, attacks, abilities, Weakness, retreat) through 30th Celebration.
 * **Trainer Hill**: archetype counts across in-person and online events, used as a cross-check.
 
@@ -26,7 +26,8 @@ Open `index.html` for the report. Everything in it is generated from the data an
 
 | Window | Events |
 |---|---|
-| `CUR` (current format) | Baltimore, Brisbane, Frankfurt, Recife, Louisville, Nice (2027 season; Pitch Black legal, 30th Celebration from Brisbane) |
+| `CUR` (current format) | São Paulo (LAIC), Stuttgart, Las Vegas: Delta Reign legal (an event joins once 15%+ of its lists play the newest set) |
+| `S27` | Baltimore, Brisbane, Frankfurt, Recife, Louisville, Nice, Puebla, Gdańsk, Buenos Aires (2027 season before Delta Reign) |
 | `WORLDS` | World Championship 2026, San Francisco |
 | `CRI` | Turin, NAIC 2026 |
 | `POR` | Prague → Indianapolis (first events after the G rotation) |
@@ -36,16 +37,16 @@ Open `index.html` for the report. Everything in it is generated from the data an
 A card rotates if **none** of its functional prints (Limitless groups identical-text reprints) has an I, J or K mark.
 Basic Energy never rotates. Every Japanese Mega-era reprint of a rotating card was checked as well. All of them,
 including the December 2025 "Starter Decks 100 Battle Collection" reprints, are H, so there is no reprint lifeline in
-either region as of 8 Oct 2026. Only three K-block candidates (Aura Seeker, M7) have been revealed.
+either region as of 9 Dec 2026. No K-mark card has been revealed yet: Japan's newest set, Aura Seeker (M7), and English Delta Reign (Storm Emeralda) are both J. Re-checked 9 Dec 2026: Delta Reign reprints no rotating card.
 
 ## Rebuilding
 
 ```bash
 python3 -I scripts/labs_scrape.py data/labs 0075 0074 ...     # Labs standings, pairings, decklists (resumable)
 python3 -I scripts/jp_scrape.py data/jp 2026-08-01 569,568,549  # JP majors + City Leagues
-python3 -I scripts/limitless_cards.py data                      # card pages / prints for every card seen
+python3 -I scripts/limitless_cards.py data [OLD_CARDS_CSV]      # card pages for every card seen (+ re-check rotating cards for new reprints)
 python3 -I scripts/jp_reprint_marks.py data                     # marks of JP reprints of rotating cards
-python3 -I scripts/build_dataset.py data                        # -> data/processed
+python3 -I scripts/build_dataset.py data [BASE_PROCESSED]       # -> data/processed (BASE: carry over events whose raw downloads you no longer have)
 python3 -I scripts/meta_analysis.py data                        # archetypes, matchups, inventory, rotation counts
 python3 -I scripts/models.py data CUR 250 all                   # play-down, Budew, engines, trainers
 python3 -I scripts/models.py data CUR 250 day2                  # same on the Day 2 field

@@ -17,13 +17,16 @@ BASIC_E = {"Grass Energy", "Fire Energy", "Water Energy", "Lightning Energy", "P
            "Darkness Energy", "Metal Energy", "Fairy Energy"}
 
 # ---------- format windows (newest set with real presence) ----------
-SET_ORDER = ["POR", "CRI", "PBL", "30C"]
+SET_ORDER = ["POR", "CRI", "PBL", "30C", "DLR"]
 lists_per_event = lc.groupby("tid")["tp_id"].nunique()
 pres = lc.drop_duplicates(["tid", "tp_id", "set"]).groupby(["tid", "set"]).size().unstack(fill_value=0)
 pres = pres.div(lists_per_event, axis=0)
+NEW_SET, NEW_SET_PRESENCE = "DLR", 0.15   # the newest legal set; an event is in the current format once 15%+ of lists play it
 def window(tid):
     t = int(tid)
-    if t >= 72: return "CUR"        # 2027-season Regionals (Pitch Black on; 30th Celebration from Brisbane)
+    if t >= 72 and NEW_SET in pres.columns and pres.loc[tid, NEW_SET] >= NEW_SET_PRESENCE:
+        return "CUR"                # current format: Delta Reign legal
+    if t >= 72: return "S27"        # 2027-season events before Delta Reign (Pitch Black; 30th Celebration from Brisbane)
     if t == 71: return "WORLDS"     # World Championship 2026
     if t >= 69: return "CRI"        # Chaos Rising legal (Turin, NAIC)
     return "POR"                    # Perfect Order format after the G rotation (Prague -> Indianapolis)
@@ -31,7 +34,7 @@ events["window"] = events["tid"].map(window)
 events["set_presence"] = events["tid"].map(lambda t: {s: round(float(pres.loc[t, s]), 3) for s in SET_ORDER if s in pres.columns})
 players = players.merge(events[["tid", "window"]], on="tid")
 lc = lc.merge(events[["tid", "window"]], on="tid")
-WIN_LABEL = {"CUR": "Current format: 2027-season Regionals", "WORLDS": "World Championship 2026", "CRI": "Chaos Rising (Turin, NAIC)", "POR": "Perfect Order (post-G rotation)"}
+WIN_LABEL = {"CUR": "Current format: Delta Reign legal", "S27": "2027 season before Delta Reign", "WORLDS": "World Championship 2026", "CRI": "Chaos Rising (Turin, NAIC)", "POR": "Perfect Order (post-G rotation)"}
 events.to_csv(os.path.join(O, "events_windows.csv"), index=False)
 
 # ---------- archetype table ----------
@@ -91,7 +94,8 @@ def arche_table(pl, gm, key="deck_id", name="deck_name"):
     return g
 
 summary = {"windows": {}}
-for win in ["CUR", "WORLDS", "CRI", "POR"]:
+WINS = ["CUR", "S27", "WORLDS", "CRI", "POR"]
+for win in WINS:
     pl = players[players["window"] == win]
     if pl.empty:
         continue
@@ -103,15 +107,18 @@ for win in ["CUR", "WORLDS", "CRI", "POR"]:
                                "players": int(len(pl)), "day2": int(pl["day2"].sum()), "topcut": int(pl["topcut"].sum()),
                                "archetypes": int(pl["deck_id"].nunique())}
 
-pl_all = players[players["window"].isin(["POR", "CRI", "WORLDS", "CUR"])]
-arche_table(pl_all, games[games["window"].isin(["POR", "CRI", "WORLDS", "CUR"])]).to_csv(os.path.join(O, "archetypes_post_G_rotation_all.csv"))
+pl_all = players[players["window"].isin(WINS)]
+arche_table(pl_all, games[games["window"].isin(WINS)]).to_csv(os.path.join(O, "archetypes_post_G_rotation_all.csv"))
+# whole 2027 season (before and after Delta Reign)
+pl_s = players[players["window"].isin(["S27", "CUR"])]
+arche_table(pl_s, games[games["window"].isin(["S27", "CUR"])]).to_csv(os.path.join(O, "archetypes_season_2027.csv"))
 # per-event share for trend lines
 trend = players.groupby(["tid", "deck_id"]).size().unstack(fill_value=0)
 trend = trend.div(trend.sum(axis=1), axis=0)
 trend.T.to_csv(os.path.join(O, "archetype_share_by_event.csv"))
 
 # ---------- matchup matrix (current window, top archetypes) ----------
-for win in ["CUR", "WORLDS"]:
+for win in ["CUR", "S27", "WORLDS"]:
     gm = games[(games["window"] == win)]
     top = players[players["window"] == win]["deck_id"].value_counts().head(30).index
     mm = gm[gm["deck"].isin(top) & gm["opp_deck"].isin(top)].groupby(["deck", "opp_deck"])[["w", "l", "t"]].sum()
@@ -135,7 +142,7 @@ def inventory(df, nlists, nday2, ntop):
     g["day2_lift"] = g["inclusion_day2"] / g["inclusion"]
     g = g.join(cm[["name", "cat", "set", "number", "marks", "legal_post", "subtypes", "jp_prints"]])
     return g.sort_values("lists", ascending=False)
-for win in ["CUR", "WORLDS", "CRI", "POR"]:
+for win in WINS:
     sub = lc[lc["window"] == win]
     if sub.empty: continue
     pls = players[(players["window"] == win) & (players["has_list"] == 1)]
