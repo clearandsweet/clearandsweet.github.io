@@ -1,12 +1,13 @@
 """Resumable, throttled scraper for Limitless Labs tournament data.
-Usage: python3 -I labs_scrape.py OUTDIR TID [TID ...]
-Writes OUTDIR/<tid>/{standings,decks,pairings,decklists}.json
+Usage: python3 -I labs_scrape.py OUTDIR [--tables] TID [TID ...]
+Writes OUTDIR/<tid>/{standings,decks,pairings,decklists}.json; with --tables everything except the lists
 """
 import json, os, sys, time, threading, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 API = "https://mew.limitlesstcg.com/labs/data/tcg/"
 OUT = sys.argv[1]
-TIDS = sys.argv[2:]
+TABLES = "--tables" in sys.argv
+TIDS = [a for a in sys.argv[2:] if a != "--tables"]
 lock = threading.Lock()
 
 def get(path, tries=5):
@@ -52,6 +53,9 @@ for tid in TIDS:
             rounds[rnd] = m
             time.sleep(0.15)
         save(pp, rounds)
+    if TABLES:
+        print(f"{tid}: {len(standings)} players, tables only", flush=True)
+        continue
     lp = os.path.join(d, "decklists.json")
     lists = json.load(open(lp)) if os.path.exists(lp) else {}
     todo = [p for p in standings if p.get("decklist") and not lists.get(str(p["tp_id"]))]     # also the ones that failed last time

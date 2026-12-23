@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Deckbuilding lab</title>
+<meta name="claude:search" content="What 22 large Pokémon TCG tournaments say about building a 60-card deck, with charts on slots, copies, tech cards, deck choice and skill. Includes a list clinic that grades a pasted decklist and suggests swaps, a match simulator report, locked predictions for the next events and a plan of longer-term projects. Also known as a deckbuilding study or decklist grader.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Semi+Condensed:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+:root{--paper:#f4f5f2;--sheet:#fbfbf9;--ink:#16191d;--ink-2:#4a5058;--ink-3:#686f77;--rule:#d8dbd4;--rule-2:#e7e9e3;--accent:#2b5f91;--soft:#dfe9f3;--pos:#2a78d6;--two:#eb6834;--neg:#c4513f;--good:#2c7656;--warn:#96610f;--d:"Saira Semi Condensed","Arial Narrow","Roboto Condensed",sans-serif;--b:"Source Sans 3","Segoe UI",system-ui,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#121417;--sheet:#181b1f;--ink:#e8eae5;--ink-2:#b4bab3;--ink-3:#949ba2;--rule:#2c3137;--rule-2:#23282d;--accent:#78a9db;--soft:#1f2e3d;--pos:#3987e5;--two:#d95926;--neg:#d4624e;--good:#63c08f;--warn:#d9a54a;color-scheme:dark}}
+:root[data-theme=dark]{--paper:#121417;--sheet:#181b1f;--ink:#e8eae5;--ink-2:#b4bab3;--ink-3:#949ba2;--rule:#2c3137;--rule-2:#23282d;--accent:#78a9db;--soft:#1f2e3d;--pos:#3987e5;--two:#d95926;--neg:#d4624e;--good:#63c08f;--warn:#d9a54a;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.55 var(--b);overflow-x:clip}
+.wrap{max-width:1240px;margin:0 auto;padding:28px 20px 80px;display:grid;grid-template-columns:190px minmax(0,1fr);gap:44px}
+h1,h2,h3{font-family:var(--d);font-weight:700;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,4.6vw,3.1rem)}h2{font-size:clamp(1.65rem,3vw,2.1rem)}h3{font-size:1.3rem;font-weight:600;line-height:1.2}
+p{margin:0;max-width:68ch}a{color:var(--accent)}
+:is(a,button,select,textarea,summary,[tabindex]):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+nav{position:sticky;top:20px;align-self:start;display:flex;flex-direction:column;gap:2px}
+nav a{text-decoration:none;color:var(--ink-2);font:500 1rem var(--d);padding:6px 10px;border-left:2px solid var(--rule)}
+nav a:hover{color:var(--ink);border-color:var(--ink-3)}
+main{display:flex;flex-direction:column;gap:68px}
+section{display:flex;flex-direction:column;gap:20px}
+.lead{font-size:1.12rem;color:var(--ink-2);max-width:62ch}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px;align-items:end;padding-bottom:28px;border-bottom:2px solid var(--ink)}
+.hero>div{display:flex;flex-direction:column;gap:16px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 40px;align-items:start}
+.card{display:flex;flex-direction:column;gap:12px}.stackcol{display:flex;flex-direction:column;gap:48px}
+.do{border-top:1px solid var(--rule);padding-top:10px;color:var(--ink)}
+.do b{font-family:var(--d);font-weight:600}
+.cap{font-size:.92rem;color:var(--ink-3);max-width:none}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.92rem;color:var(--ink-2)}
+.key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+/* rows with a dot and its 95% range */
+.dots{display:grid;grid-template-columns:minmax(0,11.5em) minmax(0,1fr);column-gap:12px;font-size:.95rem}
+.dots .l{padding:5px 0;line-height:1.25;color:var(--ink-2);display:flex;align-items:center}
+.dots .t{position:relative;min-height:30px;border-bottom:1px solid var(--rule-2)}
+.dots .g{position:absolute;top:0;bottom:0;width:1px;background:var(--rule-2)}.dots .z{background:var(--ink-3)}
+.dots .w{position:absolute;height:2px;border-radius:2px;transform:translateY(-50%);opacity:.55}
+.dots .m{position:absolute;width:11px;height:11px;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 2px var(--paper)}
+.dots .h{position:absolute;inset:0;border-radius:4px}.dots .h:hover,.dots .h:focus-visible{background:color-mix(in srgb,var(--accent) 9%,transparent)}
+.dots .a{position:relative;height:22px;font-size:.84rem;color:var(--ink-3)}.dots .a span{position:absolute;transform:translateX(-50%);white-space:nowrap;top:3px}
+/* columns */
+.cols{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:0 6px;position:relative}
+.cols .c{position:relative;height:270px}.cols .c b{position:absolute;left:50%;transform:translateX(-50%);font:600 1.1rem var(--d);white-space:nowrap}
+.cols .c i{position:absolute;left:50%;width:min(24px,72%);transform:translateX(-50%)}.cols .c:hover i,.cols .c:focus-visible i{filter:brightness(1.12)}
+.cols .n{text-align:center;white-space:normal;font-size:.86rem;line-height:1.2;color:var(--ink-2);padding-top:8px}
+.base{position:absolute;left:0;right:0;height:1px;background:var(--ink-3)}
+/* bars */
+.bars{display:grid;grid-template-columns:minmax(0,11.5em) minmax(0,1fr);gap:8px 12px;font-size:.98rem;align-items:center}
+.bars .b{display:flex;align-items:center;gap:8px}.bars .b i{height:18px;border-radius:0 4px 4px 0;background:var(--pos);flex:none}.bars .b b{font:600 1.05rem var(--d)}
+table{border-collapse:collapse;width:100%;font-size:.94rem}th,td{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--rule-2);vertical-align:top}
+th{font:600 .95rem var(--d);color:var(--ink-2);border-color:var(--rule)}.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+details summary{cursor:pointer;color:var(--ink-3);font-size:.92rem;padding:6px 0;width:fit-content}details[open] summary{margin-bottom:6px}
+.yes{color:var(--good);font-weight:600}.no{color:var(--ink-3)}
+/* clinic */
+.tool{background:var(--sheet);border:1px solid var(--rule);border-radius:8px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.tool>div{padding:20px;display:flex;flex-direction:column;gap:14px}.tool>div+div{border-left:1px solid var(--rule)}
+label{font:600 1rem var(--d)}select,textarea,button{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:9px 12px;min-height:44px;font-size:16px}
+select,textarea{width:100%}textarea{min-height:430px;resize:vertical;line-height:1.4;font-size:16px}button{cursor:pointer;font-weight:600}button:hover{border-color:var(--ink-3)}
+.row{display:flex;flex-wrap:wrap;gap:10px}.big{font:700 2.5rem/1 var(--d)}.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.figs span{display:block;font-size:.92rem;color:var(--ink-2);line-height:1.3;margin-top:5px}
+.track{position:relative;height:14px;border-radius:7px;background:var(--rule-2)}.track i{position:absolute;top:50%;width:16px;height:16px;border-radius:50%;background:var(--pos);transform:translate(-50%,-50%);box-shadow:0 0 0 3px var(--sheet)}
+.note{color:var(--warn)}
+/* plan */
+.plan{display:flex;flex-direction:column}.plan article{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,4fr);gap:8px 28px;padding:22px 0;border-top:1px solid var(--rule)}
+.plan article:first-child{border-top:2px solid var(--ink)}.plan h3 small{display:block;font:600 .95rem var(--b);color:var(--accent);margin-top:6px}.plan p{font-size:1rem}.plan b{font-family:var(--d);font-weight:600}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--paper);padding:8px 11px;border-radius:6px;font-size:.92rem;line-height:1.35;max-width:280px;opacity:0}#tip b{display:block;font:600 1.05rem var(--d)}
+@media(max-width:1000px){.wrap{grid-template-columns:minmax(0,1fr);gap:20px;padding-inline:16px;padding-top:0}nav{top:0;z-index:5;flex-direction:row;overflow-x:auto;scrollbar-width:none;background:var(--paper);padding-block:9px;gap:6px;border-bottom:1px solid var(--rule)}nav a{border:1px solid var(--rule);border-radius:99px;white-space:nowrap;flex:none}}
+@media(max-width:860px){.hero,.two,.tool{grid-template-columns:minmax(0,1fr)}.tool>div+div{border-left:0;border-top:1px solid var(--rule)}.plan article{grid-template-columns:minmax(0,1fr)}textarea{min-height:240px}}
+@media(max-width:600px){.dots,.bars{grid-template-columns:minmax(0,8.6em) minmax(0,1fr);font-size:.9rem}table{font-size:13.5px}.cols .n{font-size:.8rem}.cols .c b{font-size:.95rem}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0 3px 9.5em;text-align:left}.stack td::before{content:attr(data-l);float:left;width:9em;margin-left:-9.5em;color:var(--ink-3)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Sections"><a href="#lessons">Lessons so far</a><a href="#clinic">List clinic</a><a href="#lab">Match lab</a><a href="#ledger">Predictions</a><a href="#plan">What to build</a><a href="#limits">Limits</a></nav>
+<main>
+<section class="hero" id="top">
+<div>
+<h1>A great list wins about 7 more matches in 100 than a poor one</h1>
+<p class="lead">That is for the same player. A list grader that only knew earlier events graded 36,091 lists before each new event. I then compared people with themselves. With a list in the worst tenth they did 4.6 points worse than with a middling one, and in the best tenth 2.4 better.</p>
+<p class="cap">One point is one more win in 100 matches. The data is 42,799 lists and 171,980 matches from 22 events since the Perfect Order format.</p>
+</div>
+<div><div class="cols" id="hero"></div><p class="cap">Points per match by the grade a list got before the event, each person compared with themselves. Across different people the worst tenth looks 9.2 points worse, because weaker players also bring weaker lists.</p></div>
+</section>
+
+<section id="decides">
+<h2>What decides a match</h2>
+<div class="two"><div class="bars" id="decides-bars"></div>
+<div class="card"><p>About two in three cases lie within this many points of average. The pairing you sit down to matters most, then who is playing. Among established decks, the exact 60 matters almost as much as which deck it is.</p><p>Skill carries over. I found no sign that some pilots do especially well with one deck: once pilot strength is counted, the pilot-and-deck pairing adds nothing measurable.</p></div></div>
+</section>
+
+<section id="lessons">
+<h2>Lessons so far</h2>
+<p class="lead">All results compare lists of the same deck at the same event. Blue compares each person with themselves at other events, so it is the fairer number and the one in the text. Lines show the 95% range.</p>
+<div class="two">
+<div class="stackcol">
+<div class="card"><h3>When unsure, add search or draw</h3><p class="key" id="k-jobs"></p><div class="dots" id="jobs"></div><p class="cap">Points per match for one more card of that kind in place of an average card in the list.</p><p>Pokémon search is the clearest case. One more search card was worth 0.7 points (± 0.2) to the same person, and it helped in all four formats. Draw helps across all pilots, and hammers and other disruption helped the same person, but both are less certain. Extra Stage 2s and Rare Candy point the other way. Extra recovery looks bad across all pilots, but not once people are compared with themselves.</p><p class="do"><b>In practice:</b> fill an open slot with search or draw. Don’t take it from the main Stage 1, though: across all pilots, lists with three instead of four did 6.5 points worse (± 1.0).</p></div>
+<div class="card"><h3>Start from the usual list and change little</h3><p class="key" id="k-distance"></p><div class="dots" id="distance"></div><p class="cap">Points per match by how far a list is from the usual build, compared with other lists of that deck. A typical list differs from its deck’s average in six or seven cards.</p><p>Each card further from the usual list cost the same person 0.4 points. For the strongest fifth of pilots, moving away from it costs nothing measurable (−0.1 ± 0.1).</p><p class="do"><b>In practice:</b> tuning is a skill you grow into. Until your results say otherwise, stay within three or four cards of the usual build.</p></div>
+<div class="card"><h3>You can't playtest one card</h3><div class="bars" id="testing"></div><p class="cap">Games needed with each version to reliably see a difference of that size.</p><p>Most single-card choices are worth 1 point or less. Ten or twenty test games can't show that. They can show you how a matchup plays and which hands lose.</p><p class="do"><b>In practice:</b> use test games to learn lines, and use tournament data to choose cards.</p></div>
+</div>
+<div class="stackcol">
+<div class="card"><h3>Commit to four, or leave it out</h3><p class="key" id="k-copies"></p><div class="dots" id="copies"></div><p class="cap">Points per match for each copy of a card compared with an average card. Energy and ACE SPEC cards are left out.</p><p>For the same person, one more four-of added 0.7 points and one more different card cost 0.6. When they also kept the same deck, the numbers were +1.3 and −0.9.</p><p class="do"><b>In practice:</b> cutting the fourth copy of a good card for a new one-of costs about 0.8 points. The one-of has to earn that back.</p></div>
+<div class="card"><h3>Copy the crowd, not the champion</h3><p class="key" id="k-copying"></p><div class="dots" id="copying"></div><p class="cap">Points per match for lists that lean one typical step towards each source, using only what was known before the event. Both compare people with themselves.</p><p>Once you know the average list, the winner’s list adds nothing. What does add is a running count of which cards have won over many events. Japan’s winning lists added at most 0.4 points.</p><p class="do"><b>In practice:</b> average the last event’s lists for your deck, then adjust with card results from every event, not one finish.</p></div>
+<div class="card"><h3>Pick a deck on its long record</h3><p class="key" id="k-deck"></p><div class="dots" id="deck"></div><p class="cap">Points per match for a deck that looks one typical step better on each signal, with pilot strength taken out.</p><p>Last weekend's result and last weekend's winner say nothing extra once you know the longer record. Decks under 0.2% of the field lost 7.9 points a match, and decks between 0.2% and 1% lost 3.4.</p><p class="do"><b>In practice:</b> switch decks when the record says so, not because of loyalty or one result. Keeping a deck gave no measurable bonus (−0.1 ± 0.4).</p></div>
+</div>
+</div>
+<div class="card" style="margin-top:28px"><h3>A tech card pays only when its target is common enough</h3><p>Tech cards do what players hope, and it can be predicted: pairs I expected to gain 10.8 points from half of the events gained 10.6 on the other half. The catch is the cost in every other match. Raw numbers also flatter: the best-looking picks delivered about two-thirds of their promise.</p><div class="scroll"><table class="stack" id="techs"></table></div><p class="cap">Points per copy. Measured in decks where some lists run the card and others don’t. “Pays above” is the share of the field the target needs before the card breaks even. Field shares are from the three events with Delta Reign legal.</p></div>
+</section>
+
+<section id="clinic">
+<h2>List clinic</h2>
+<p class="lead">Paste a list to see how it compares with lists of the same deck at the last three events. It uses the same grader as the chart at the top.</p>
+<div class="tool"><div><label for="cl-deck">Deck</label><select id="cl-deck"></select><label for="cl-list">Your 60 cards</label><textarea id="cl-list" spellcheck="false" autocomplete="off"></textarea><div class="row"><button id="cl-load" type="button">Load the usual list</button><button id="cl-clear" type="button">Clear</button></div></div>
+<div id="cl-out" aria-live="polite"><p>Loading the clinic…</p></div></div>
+<p class="cap">Swaps are ranked by past results of lists that made them, so treat them as what to try first, not as proof. The range is one standard error. It can't judge cards that nobody has played yet.</p>
+</section>
+
+<section id="lab"><h2>Match lab</h2>
+<p class="lead">A tournament list always comes with the person who built it. So I had one computer pilot play 14,225 real lists from September to November, using the simulator from the official Pokémon TCG AI contest. That made 205,150 games against the usual field.</p>
+<div class="two"><div class="card"><h3>The same rules show up when nobody’s skill differs</h3><p class="key" id="k-lab-dots"></p><div class="dots" id="lab-dots"></div><p class="cap">Points per match. Lines show the 95% range. The pilot learned its habits on usual lists, so it may be a little unfair to unusual cards.</p><p>With the same pilot in every game, four-ofs still help, and extra one-ofs and odd choices still cost, by about as much as in tournaments. So these rules are not just about who plays such lists.</p></div>
+<div class="card"><h3>What it can’t do yet</h3><p><b>Say which deck beats which.</b> Its matchups barely agree with real ones: 0.16, where 1 is perfect and 0 is no better than chance.</p><p><b>Say which kind of card to add.</b> Draw, switching and Stage 2s come out as in tournaments. Search, Energy and protection don’t. The pilot follows simple rules, and it probably wastes much of what a search card can do.</p><p><b>Judge one exact list.</b> Once you count how far a list is from the usual build, its verdict adds nothing (+0.01 ± 0.07, where 1 would be perfect).</p><p>One thing to test against your own games: going first won 53.5% of its games and going second 44.8%.</p><p class="do"><b>In practice:</b> trust it on how to shape a list, not yet on which deck or tech card to bring.</p></div></div>
+</section>
+
+
+<section id="ledger">
+<h2>Predictions, locked before the event</h2>
+<p class="lead">The real test of all this is the next event. I locked these on 23 December 2026, before Sydney and Atlanta on 16 January 2027. A score of 1 means they held up as well as on past events, and 0 means they were worthless.</p>
+<div class="two"><div class="card"><h3>Expected result against the field</h3><div class="dots" id="locked"></div><p class="cap">Points per match above or below even, with an average pilot. Ten best and five worst of 28 decks.</p></div>
+<div class="card"><h3>What gets scored</h3><p>Three things are locked: the expected result of 28 decks, the grade of any list of those decks, and 148 pairs of a tech card and its target.</p><p>If the scores come out well below 1, some of the lessons above only fit the formats they came from. That is worth knowing before you build around them.</p></div></div>
+</section>
+
+<section id="plan">
+<h2>What to build from here</h2>
+<p class="lead">Tournament results show which lists win. They don't show why, and they can't judge a list nobody has played. These projects go after both. They are in the order I would do them.</p>
+<div class="plan">
+<article><h3>Do the lessons last?<small>Ready to start: the data exists</small></h3>
+<p><b>What it teaches.</b> Which rules belong to deckbuilding itself and which only fit today’s cards. This is the most direct route to rules you can use for years.</p>
+<p><b>Next step.</b> The site we already use has 61 earlier events, back to September 2024, with 95,501 players and full lists. Download them (about three hours at the slow, polite speed the project uses), then test every lesson in each format separately. A lesson counts as general only if it holds in most of them. Needs your OK for the download.</p></article>
+<article><h3>Match lab<small>Started: right about list shape, not yet about matchups</small></h3>
+<p><b>What it teaches.</b> What a card does when the pilot stays the same, as with the four-ofs above. How a new set changes decks before anyone has played it. What going first is worth, and which turns decide a game.</p>
+<p><b>Next step.</b> Replace rule-following pilots with ones that learn from their own games. Goal: simulated matchups that match tournament results at least at 0.6, where 1 is perfect. Needs your OK for one more download (PyTorch, about 3 GB) and some nights of graphics-card time.</p></article>
+<article><h3>Game library<small>Ready to start: needs your games</small></h3>
+<p><b>What it teaches.</b> How games are won, which match results never show: the turn your attacker is ready, how prizes trade, which hands lose, where a lead slips. It can also coach you on your own patterns.</p>
+<p><b>Next step.</b> TCG Live can export a log of each game, and the project already has a reader for them. About 100 logs show your own patterns. Several hundred can teach the match lab to play more like people do.</p></article>
+<article><h3>From list clinic to list builder<small>Working: grading and swaps</small></h3>
+<p><b>What it teaches.</b> What the best 60 looks like for the field you expect, and which open questions are worth your testing time.</p>
+<p><b>Next step.</b> You enter the decks you expect to face. It weighs tech cards against that field and proposes a full list, with the uncertain slots marked. Trying it on your own lists and telling me where it is wrong would help most.</p></article>
+<article><h3>Prediction ledger<small>Running: first score after 16 January</small></h3>
+<p><b>What it teaches.</b> Whether any of this works on events nobody has seen yet, including which parts to stop trusting.</p>
+<p><b>Next step.</b> Score it after Sydney and Atlanta, then lock a new set before every major. Nothing needed from you.</p></article>
+<article><h3>New-card forecast<small>Later: builds on the match lab</small></h3>
+<p><b>What it teaches.</b> What makes a card good before the results are in: which effects, costs and numbers have mattered, set after set.</p>
+<p><b>Next step.</b> Predict play rates for past sets from card text and early Japanese lists, then check them against what happened. The lab adds simulated games once its pilots are good enough.</p></article>
+</div>
+
+</section>
+
+<section id="limits">
+<h2>What this can't tell you yet</h2>
+<div class="two"><p>Players choose their own lists, so a card can look good because better players run it. Comparing people with themselves removes that, and the main effects shrink to roughly a half to two-thirds of their first size. When I planted known effects in the real matches, this method returned them within 5%.</p><p>One more check: if good lists only marked good players, a person’s next list would say as much about today’s result as today’s list. It says almost nothing: +0.2 (± 0.1) for one more four-of, against +1.5 for the list they had with them.</p><p>What can still mislead is anything that changed for a person together with their list, such as joining a stronger testing group. The grade also matters only about half as much for the strongest fifth of pilots, whose lists have fewer weak spots.</p><p>Everything here comes from Standard since the Perfect Order format. Whether the lessons hold in older formats is open, and is the first project above.</p></div>
+</section>
+</main></div>
+<div id="tip" role="status"></div>
+<script type="application/json" id="data">{"hero":[{"l":"Worst tenth","v":-4.622,"s":1.388,"a":-9.222,"b":0.812},{"l":"Next 15%","v":-1.79,"s":0.634,"a":-3.545,"b":0.541},{"l":"Next 15%","v":-0.935,"s":0.611,"a":-1.739,"b":0.391},{"l":"Middle fifth","v":0.0,"s":0.0,"a":0.0,"b":0.0},{"l":"Next 15%","v":0.133,"s":0.669,"a":0.502,"b":0.461},{"l":"Next 15%","v":1.112,"s":0.581,"a":1.284,"b":0.452},{"l":"Best tenth","v":2.359,"s":0.896,"a":2.027,"b":0.534}],"decides":[["The pairing",11.79195687782739],["The pilot",7.713870009927767],["The deck",2.5904258242473492],["The exact 60 cards",2.1892671731513738]],"testing":[["2 points",9800],["3 points",4356],["5 points",1568],["10 points",392]],"dots":{"jobs":{"rows":[{"l":"Pokémon search: Ultra Ball, Poké Pad","v":[[0.717,0.221],[1.259,0.1]]},{"l":"Disruption: hammers, Special Red Card","v":[[0.493,0.204],[0.227,0.142]]},{"l":"Draw: Lillie’s Determination, Judge","v":[[0.344,0.24],[0.624,0.143]]},{"l":"Supporters that search: Hilda, Dawn","v":[[0.269,0.257],[0.199,0.155]]},{"l":"Damage boosts: Risky Ruins","v":[[0.238,0.209],[-0.159,0.147]]},{"l":"Energy boosts: Crispin, Energy Switch","v":[[0.072,0.238],[-0.082,0.151]]},{"l":"Recovery: Night Stretcher","v":[[0.029,0.326],[-0.91,0.193]]},{"l":"Basic Energy","v":[[-0.024,0.229],[-0.456,0.123]]},{"l":"Protection: Battle Cage, healing","v":[[-0.034,0.273],[-0.583,0.213]]},{"l":"Special Energy","v":[[-0.036,0.287],[-0.306,0.122]]},{"l":"Basic Pokémon","v":[[-0.301,0.13],[-0.142,0.079]]},{"l":"Switching: Air Balloon, Switch","v":[[-0.342,0.326],[-0.75,0.155]]},{"l":"Stage 1 Pokémon","v":[[-0.394,0.259],[-0.696,0.177]]},{"l":"Rare Candy and similar","v":[[-0.603,0.331],[-1.264,0.214]]},{"l":"Gust: Boss’s Orders","v":[[-0.8,0.453],[0.097,0.222]]},{"l":"Stage 2 Pokémon","v":[[-0.969,0.507],[-1.131,0.29]]}],"s":["Same person","All pilots"]},"copies":{"rows":[{"l":"First copy","v":[[-0.298,0.069],[-0.322,0.03]]},{"l":"Second copy","v":[[0.028,0.102],[-0.21,0.07]]},{"l":"Third copy","v":[[0.437,0.162],[0.405,0.093]]},{"l":"Fourth copy","v":[[0.502,0.174],[1.308,0.108]]}],"s":["Same person","All pilots"]},"distance":{"rows":[{"l":"2+ cards closer","v":[[1.65,0.706],[2.13,0.399]]},{"l":"1 to 2 closer","v":[[0.865,0.519],[1.74,0.338]]},{"l":"Up to 1 closer","v":[[-0.232,0.534],[0.913,0.334]]},{"l":"Same as most","v":[[0,0],null]},{"l":"Up to 1 further","v":[[-0.756,0.97],[-0.883,0.415]]},{"l":"1 to 2 further","v":[[-0.724,0.719],[-1.531,0.426]]},{"l":"2 to 3 further","v":[[-1.38,0.877],[-2.404,0.515]]},{"l":"3 to 5 further","v":[[-2.703,0.914],[-3.994,0.533]]},{"l":"5+ cards further","v":[[-3.267,1.265],[-6.481,0.749]]}],"s":["Same person","All pilots"]},"copying":{"rows":[{"l":"Last event’s average list","v":[[1.645,0.383],[1.133,0.407]]},{"l":"Card results from every earlier event","v":[[1.171,0.259],[0.941,0.324]]},{"l":"Last event’s Day 2 lists","v":[[0.599,0.24],[0.24,0.301]]},{"l":"Last event’s strongest pilots","v":[[0.488,0.271],[-0.181,0.269]]},{"l":"Last event’s top 8","v":[[0.571,0.2],[0.136,0.3]]},{"l":"Last event’s best finisher","v":[[0.28,0.226],[-0.133,0.235]]},{"l":"Where the deck is trending","v":[[0.19,0.191],[0.018,0.169]]}],"s":["On its own","Knowing the others too"]},"deck":{"rows":[{"l":"Record over earlier events","v":[[2.475,0.163],[2.425,0.248]]},{"l":"Last event’s result","v":[[1.689,0.652],[-0.037,0.263]]},{"l":"Popularity at the last event","v":[[0.961,0.171],[0.377,0.216]]},{"l":"Won the last event","v":[[0.214,0.111],[-0.153,0.13]]},{"l":"Gaining popularity","v":[[0.101,0.297],[-0.066,0.157]]}],"s":["On its own","Knowing the others too"]},"locked":{"rows":[{"l":"Seaking Festival Lead","v":[[4.53,0]]},{"l":"Crustle","v":[[3.87,0]]},{"l":"Ogerpon Meganium Hydrapple","v":[[2.93,0]]},{"l":"Mega Excadrill","v":[[2.67,0]]},{"l":"N's Zoroark","v":[[2.56,0]]},{"l":"Slowking","v":[[1.9,0]]},{"l":"Cynthia's Garchomp","v":[[1.5,0]]},{"l":"Dhelmise","v":[[1.41,0]]},{"l":"Basic Box","v":[[1.4,0]]},{"l":"Rocket's Honchkrow","v":[[1.03,0]]},{"l":"Dragapult Dusknoir","v":[[-3.35,0]]},{"l":"Raging Bolt Ogerpon","v":[[-4.41,0]]},{"l":"Rocket's Mewtwo","v":[[-5.28,0]]},{"l":"Mega Lucario","v":[[-5.33,0]]},{"l":"Mega Greninja","v":[[-5.43,0]]}]},"lab-dots":{"rows":[{"l":"One more four-of","v":[[0.733,0.203],[0.872,0.194]]},{"l":"One more different card","v":[[-0.557,0.111],[-0.764,0.127]]},{"l":"One card further from the usual list","v":[[-0.401,0.073],[-0.541,0.085]]},{"l":"First copy of a card","v":[[-0.298,0.069],[-0.39,0.044]]},{"l":"Second copy","v":[[0.028,0.102],[0.156,0.102]]},{"l":"Third copy","v":[[0.437,0.162],[0.516,0.132]]},{"l":"Fourth copy","v":[[0.502,0.174],[0.397,0.126]]}],"s":["Tournaments, same person","Match lab, same pilot"]}},"techs":[{"card":"Chi-Yu [TWM 39]","vs":"Crustle","measured":25.69616148915035,"gain":23.0485933600349,"elsewhere":0.7391759815721912,"breakeven":0.0,"field":3.1269085134970074,"z":7.770234713939365},{"card":"Shaymin [DRI 10]","vs":"Slowking","measured":19.31613580957226,"gain":18.946220051416756,"elsewhere":-2.550553939430433,"breakeven":11.864821858928217,"field":6.253817026994015,"z":18.78094458606467},{"card":"Piplup [PFL 27]","vs":"Alakazam Dudunsparce","measured":15.9946602455643,"gain":14.395465726845822,"elsewhere":-1.0616743020476067,"breakeven":6.868504135066774,"field":4.360571637962623,"z":6.490646690285097},{"card":"Dudunsparce ex [JTG 121]","vs":"Crustle","measured":14.65864455632588,"gain":13.682705152320661,"elsewhere":0.9727213272628132,"breakeven":0.0,"field":3.1269085134970074,"z":6.438212735877325},{"card":"Enhanced Hammer","vs":"Crustle","measured":13.809820462687206,"gain":12.546643872960306,"elsewhere":-2.852143883988888,"breakeven":18.52187281886373,"field":3.1269085134970074,"z":7.1079626481285025},{"card":"Dudunsparce ex [JTG 121]","vs":"Basic Box","measured":12.56605282311537,"gain":12.178359142175413,"elsewhere":0.49190922065745907,"breakeven":0.0,"field":8.23256382069134,"z":8.661912035565727},{"card":"Lillie's Pearl","vs":"Dhelmise","measured":12.242412819843034,"gain":10.449756902442003,"elsewhere":0.40290190295288714,"breakeven":0.0,"field":3.4322706730181993,"z":4.93005789091171},{"card":"Dusclops [PRE 36]","vs":"Crustle","measured":14.250948739428651,"gain":10.263199110296078,"elsewhere":0.8978396582512257,"breakeven":0.0,"field":3.1269085134970074,"z":4.290726005468145},{"card":"Moltres [PFL 14]","vs":"Mega Excadrill","measured":10.811368366006803,"gain":10.06901538308775,"elsewhere":-0.6532772386021669,"breakeven":6.0927010822355765,"field":4.494930988151948,"z":6.367128126806839},{"card":"Jamming Tower","vs":"Crustle","measured":9.964467821428705,"gain":9.05191889854008,"elsewhere":-1.1810486907219244,"breakeven":11.541604919781642,"field":3.1269085134970074,"z":6.0250594588915405},{"card":"Annihilape [PBL 41]","vs":"Alakazam Dudunsparce","measured":15.440819117789125,"gain":8.264863151011818,"elsewhere":1.1524071832217955,"breakeven":0.0,"field":4.360571637962623,"z":3.8429867519428944}]}</script>
+<script>
+{
+const $=i=>document.getElementById(i),D=JSON.parse($('data').textContent),tip=$('tip');
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const sg=(v,d=1)=>{const r=v.toFixed(d);return (+r===0?'0':(v>0?'+':'−')+Math.abs(v).toFixed(d))};
+const hint=(e,title,lines)=>{e.tabIndex=0;e.setAttribute('aria-label',title+': '+lines.join(', '));const show=(x,y)=>{tip.textContent='';tip.append(el('b','',lines[0]),el('span','',title));lines.slice(1).forEach(l=>{tip.append(el('br'),document.createTextNode(l))});tip.style.opacity=1;const r=tip.getBoundingClientRect();tip.style.left=Math.max(8,Math.min(innerWidth-r.width-8,x+14))+'px';tip.style.top=Math.max(8,y-r.height-12)+'px'};
+ e.addEventListener('pointermove',v=>show(v.clientX,v.clientY));e.addEventListener('focus',()=>{const r=e.getBoundingClientRect();show(r.left+r.width/2,r.top)});for(const k of['pointerleave','blur'])e.addEventListener(k,()=>tip.style.opacity=0)};
+const COL=['var(--pos)','var(--two)'];
+const table=(host,head,rows)=>{const d=el('details'),t=el('table'),h=el('tr');d.append(el('summary','','Show the numbers'));head.forEach((x,i)=>h.append(el('th',i?'n':'',x)));t.append(h);rows.forEach(r=>{const q=el('tr');r.forEach((x,i)=>q.append(el('td',i?'n':'',x)));t.append(q)});const s=el('div','scroll');s.append(t);d.append(s);const c=host.nextElementSibling;(c&&c.classList.contains('cap')?c:host).after(d)};
+function dots(id,c){const h=$(id);if(!h||!c)return;const all=c.rows.flatMap(r=>r.v.flatMap(v=>v?[v[0]-2*v[1],v[0]+2*v[1]]:[]));let lo=Math.min(0,...all),hi=Math.max(0,...all);const st=[.5,1,2,5,10,20].find(s=>(hi-lo)/s<=6)||20;lo=Math.floor(lo/st)*st;hi=Math.ceil(hi/st)*st;const X=v=>100*(v-lo)/(hi-lo)+'%',tk=[];for(let v=lo;v<=hi+1e-9;v+=st)tk.push(+v.toFixed(2));
+ for(const r of c.rows){h.append(el('div','l',r.l));const t=el('div','t');tk.forEach(v=>{const g=el('div','g'+(v===0?' z':''));g.style.left=X(v);t.append(g)});const n=r.v.length;r.v.forEach((v,i)=>{if(!v)return;const y=n>1?(i?70:30)+'%':'50%',w=el('div','w'),m=el('div','m');w.style.cssText=`left:${X(v[0]-2*v[1])};width:${100*4*v[1]/(hi-lo)}%;top:${y};background:${COL[i]}`;m.style.cssText=`left:${X(v[0])};top:${y};background:${COL[i]}`;t.append(w,m)});const k=el('div','h');hint(k,r.l,r.v.flatMap((v,i)=>v?[(v[1]?`${sg(v[0])} ± ${v[1].toFixed(1)} points`:v[0]?`${sg(v[0])} points`:'Comparison group')+(c.s?' · '+c.s[i]:'')]:[]));t.append(k);h.append(t)}
+ h.append(el('div'));const a=el('div','a');tk.forEach(v=>{const s=el('span','',v?sg(v,st<1?1:0):'0');s.style.left=X(v);a.append(s)});h.append(a);
+ if(c.s&&$('k-'+id))c.s.forEach((s,i)=>{const p=el('span'),q=el('i');q.style.background=COL[i];p.append(q,document.createTextNode(s));$('k-'+id).append(p)});
+ table(h,['',...(c.s||['Points']).flatMap(s=>[s,'±'])],c.rows.map(r=>[r.l,...r.v.flatMap(v=>v?[sg(v[0],2),v[1].toFixed(2)]:['–','–'])]))}
+for(const k in D.dots)dots(k,D.dots[k]);
+{const h=$('hero'),g=D.hero,hi=Math.max(...g.map(r=>r.v))+1.3,lo=Math.min(...g.map(r=>r.v))-1.2,Y=v=>100*(hi-v)/(hi-lo);const b=el('div','base');b.style.top=270*Y(0)/100+'px';h.append(b);g.forEach(r=>{const w=el('div'),c=el('div','c'),i=el('i'),v=r.v,n=el('b','',Math.abs(v)<.05?'0':sg(v));i.style.cssText=v>=0?`top:${Y(v)}%;height:${Y(0)-Y(v)}%;background:var(--pos);border-radius:4px 4px 0 0`:`top:${Y(0)}%;height:${Y(v)-Y(0)}%;background:var(--neg);border-radius:0 0 4px 4px`;n.style.top=v>=0?`calc(${Y(v)}% - 28px)`:`calc(${Y(v)}% + 4px)`;c.append(i,n);hint(c,r.l,[r.s?`${sg(v)} ± ${r.s.toFixed(1)} points per match`:'Comparison group']);w.append(c,el('div','n',r.l));h.append(w)});table(h,['Grade before the event','Same person','±','All pilots','±'],g.map(r=>[r.l,sg(r.v),r.s.toFixed(1),sg(r.a),r.b.toFixed(1)]))}
+const bars=(id,rows,f)=>{const h=$(id);if(!h)return;const m=Math.max(...rows.map(r=>r[1]));rows.forEach(r=>{h.append(el('div','',r[0]));const b=el('div','b'),i=el('i');i.style.width=`calc(${78*r[1]/m}%)`;b.append(i,el('b','',f(r[1])));h.append(b)})};
+bars('decides-bars',D.decides,v=>v.toFixed(1));bars('testing',D.testing,v=>v.toLocaleString('en-US'));
+{const t=$('techs'),H=['Card','Against','Gain','Cost elsewhere','Pays above','Share now','At today’s field'],th=el('thead'),r=el('tr');H.forEach((x,i)=>r.append(el('th',i>1&&i<6?'n':'',x)));th.append(r);const b=el('tbody');D.techs.forEach(x=>{const q=el('tr');[x.card,x.vs,sg(x.gain),sg(x.elsewhere),x.elsewhere>=0?'any share':x.breakeven.toFixed(0)+'%',x.field.toFixed(0)+'%'].forEach((v,i)=>{const c=el('td',i>1?'n':'',v);c.dataset.l=H[i];q.append(c)});const y=x.elsewhere>=0||x.field>x.breakeven,c=el('td',y?'yes':'no',y?'Pays':'Costs more');c.dataset.l=H[6];q.append(c);b.append(q)});t.append(th,b)}
+// ---- list clinic: the same arithmetic as study/clinic.py
+let K,cur;const SYM={G:'Grass',R:'Fire',W:'Water',L:'Lightning',P:'Psychic',F:'Fighting',D:'Darkness',M:'Metal'},plain=s=>s.replace('♀','f').replace('♂','m').normalize('NFKD').replace(/[^\x00-\x7f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+function read(txt){const x=new Map,unk=[];for(const line of txt.split(/\r?\n/)){const m=line.match(/^\s*(\d+)x?\s+(.+?)\s*$/);if(!m)continue;let name=m[2].replace(/\{(\w)\}/g,(a,b)=>SYM[b]||b),sn='';const q=name.match(/^(.*?)\s+([A-Z0-9]{2,4})\s+([A-Z]*\d+[a-z]?)(?:\s+PH)?$/);if(q){sn=q[2]+' '+q[3].replace(/^0+/,'');name=q[1]}const ids=K.by.get(plain(name.replace(/^Basic (?=\w+ Energy)/,'')))||[];let i=ids.includes(K.prints[sn])?K.prints[sn]:ids.find(j=>K.cards[j][1]===sn);if(i==null&&ids.length)i=ids.reduce((a,b)=>(cur.avg.get(b)||0)>(cur.avg.get(a)||0)?b:a);if(i==null){unk.push(m[1]+' '+name);continue}x.set(i,(x.get(i)||0)+ +m[1])}return[x,unk]}
+const away=x=>{let s=0;for(const i of new Set([...x.keys(),...cur.avg.keys()]))s+=Math.abs((x.get(i)||0)-(cur.avg.get(i)||0));return s/2};
+function value(x,raw){const f=K.beta.map(()=>0),q=K.jobs.length-1;let own=0;f[f.length-1]=away(x);for(const[i,n]of x){if(n<=0)continue;const[,,j,fl]=K.cards[i];own+=n*((cur.eff.get(i)||[0])[0]);f[q]++;f[q+1]+=n===4;f[q+2]+=n===1&&fl===0;if(j<q)f[j]+=n}const g=f.reduce((s,v,i)=>s+v*K.beta[i],0);return raw?g+own:K.cg*g+K.co*own}
+function swaps(x,top=6){const base=value(x),out=[],adds=cur.cards.filter(c=>c[3]&&c[1]>=.1&&((x.get(c[0])||0)<4||K.cards[c[0]][3]&2)&&!(K.cards[c[0]][3]&1)).map(c=>c[0]),cuts=[...x].filter(([i,n])=>n&&cur.eff.get(i)?.[1]&&!(K.cards[i][3]&1)).map(z=>z[0]);for(const c of cuts)for(const a of adds)if(a!==c){const y=new Map(x);y.set(c,y.get(c)-1);y.set(a,(y.get(a)||0)+1);out.push([value(y)-base,K.co*Math.hypot(cur.eff.get(c)[1],cur.eff.get(a)[1]),c,a])}out.sort((p,q)=>q[0]-p[0]);const seen=new Set,res=[];for(const r of out){if(r[0]<=0||seen.has(r[2])||seen.has(r[3]))continue;res.push(r);seen.add(r[2]).add(r[3]);if(res.length===top)break}return res}
+const interp=(v,xs,ys)=>{if(v<=xs[0])return ys[0];for(let i=1;i<xs.length;i++)if(v<=xs[i])return xs[i]===xs[i-1]?ys[i]:ys[i-1]+(ys[i]-ys[i-1])*(v-xs[i-1])/(xs[i]-xs[i-1]);return ys[ys.length-1]};
+function pick(d){cur=d;cur.avg=new Map(d.cards.map(c=>[c[0],c[1]]));cur.eff=new Map(d.cards.map(c=>[c[0],[c[2]/1e4,c[3]/1e4]]))}
+function grade(txt){const[x,unk]=read(txt),raw=value(x,true)-cur.meanRaw;return{x,unk,total:[...x.values()].reduce((a,b)=>a+b,0),raw,away:away(x),pct:100*interp(raw,cur.q,cur.q.map((_,i)=>i/(cur.q.length-1))),real:100*interp(raw,K.promised,K.real),swaps:swaps(x)}}
+const nm=i=>K.cards[i][0]+(K.cards[i][1]?' '+K.cards[i][1]:''),usual=()=>cur.typical.map(([i,n])=>n+' '+nm(i)).join('\n');
+function show(){const o=$('cl-out'),g=grade($('cl-list').value);o.textContent='';if(!g.total){o.append(el('p','','Paste a list on the left: one card per line, such as “4 Dreepy ASC 158”. TCG Live exports work as they are.'));return}
+ if(g.total!==60)o.append(el('p','note',`I read ${g.total} cards, not 60, so the grade below is only a rough guide.`));if(g.unk.length)o.append(el('p','note','Not recognised and left out: '+g.unk.join('; ')+'.'));
+ o.append(el('h3','',`Better than ${Math.round(g.pct)}% of recent ${cur.name} lists`));const t=el('div','track'),i=el('i');i.style.left=Math.max(1,Math.min(99,g.pct))+'%';t.append(i);o.append(t);const f=el('div','figs');[[sg(g.real),'points a match for the same player with a list graded like this, against a middling one'],[g.away.toFixed(1),`cards from the average list (half of players are within ${cur.away})`],[[...g.x].filter(z=>z[1]===4).length+'/'+g.x.size,`four-ofs and different cards (average ${cur.fours}/${cur.kinds})`]].forEach(([a,b])=>{const d=el('div');d.append(el('div','big',a),el('span','',b));f.append(d)});o.append(f);
+ o.append(el('h3','','Swaps to try first'));if(!g.swaps.length)o.append(el('p','','No single swap looks better than what you have.'));else{const s=el('div','scroll'),b=el('table'),h=el('tr');['Cut one','Add one','Points'].forEach((x,i)=>h.append(el('th',i>1?'n':'',x)));b.append(h);g.swaps.forEach(r=>{const q=el('tr');q.append(el('td','',nm(r[2])),el('td','',nm(r[3])),el('td','n',`${sg(100*r[0])} ± ${(100*r[1]).toFixed(1)}`));b.append(q)});s.append(b);o.append(s)}}
+globalThis.clinic={load:k=>{K=k;K.by=new Map;K.cards.forEach((c,i)=>{const p=plain(c[0]);K.by.set(p,[...(K.by.get(p)||[]),i])})},pick:n=>pick(K.decks.find(d=>d.name===n)),grade};
+fetch('clinic.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(k=>{clinic.load(k);const s=$('cl-deck'),a=$('cl-list'),want=s.dataset.want;k.decks.forEach(d=>{const o=el('option','',`${d.name} (${d.lists} lists)`);o.value=d.name;s.append(o)});let mem={};try{mem=JSON.parse(localStorage.getItem('clinic')||'{}')}catch{}if(k.decks.some(d=>d.name===mem.d))s.value=mem.d;pick(k.decks.find(d=>d.name===s.value));a.value=mem.t||usual();const save=()=>{try{localStorage.setItem('clinic',JSON.stringify({d:s.value,t:a.value===usual()?'':a.value}))}catch{}};
+ s.addEventListener('change',()=>{const was=a.value.trim()===''||a.value===usual();pick(k.decks.find(d=>d.name===s.value));if(was)a.value=usual();show();save()});a.addEventListener('input',()=>{show();save()});$('cl-load').addEventListener('click',()=>{a.value=usual();show();save()});$('cl-clear').addEventListener('click',()=>{a.value='';show();save();a.focus()});show()}).catch(()=>{$('cl-out').textContent='The clinic data did not load. Reload the page to try again.'});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,471 @@
+{
+ "test": [
+  {
+   "z": 1.5,
+   "picks": 780,
+   "promised": 4.782923587676502,
+   "target": 1.6781805318194252,
+   "target_se": 0.10048818422329847,
+   "elsewhere": 0.06857493630878152,
+   "elsewhere_se": 0.022757846605592442
+  },
+  {
+   "z": 2,
+   "picks": 369,
+   "promised": 5.3540865399755875,
+   "target": 2.1943730952907234,
+   "target_se": 0.1409132031565914,
+   "elsewhere": -0.14279611757043276,
+   "elsewhere_se": 0.03340918927600459
+  },
+  {
+   "z": 3,
+   "picks": 69,
+   "promised": 6.826384609816269,
+   "target": 4.664145918066103,
+   "target_se": 0.2928640681962022,
+   "elsewhere": -0.3843919737191612,
+   "elsewhere_se": 0.07814169980603386
+  }
+ ],
+ "calibration": {
+  "-100 to -2": [
+   73,
+   -2.85,
+   -1.98,
+   0.31
+  ],
+  "-2 to -0.5": [
+   1126,
+   -0.87,
+   -0.68,
+   0.08
+  ],
+  "-0.5 to 0.5": [
+   6062,
+   -0.01,
+   -0.14,
+   0.04
+  ],
+  "0.5 to 2": [
+   1045,
+   0.88,
+   0.98,
+   0.09
+  ],
+  "2 to 5": [
+   68,
+   2.72,
+   2.71,
+   0.29
+  ],
+  "5 to 100": [
+   26,
+   10.8,
+   10.55,
+   0.59
+  ]
+ },
+ "best": [
+  {
+   "card": "Chi-Yu [TWM 39]",
+   "vs": "Crustle",
+   "measured": 25.69616148915035,
+   "gain": 23.0485933600349,
+   "elsewhere": 0.7391759815721912,
+   "breakeven": 0.0,
+   "field": 3.1269085134970074,
+   "z": 7.770234713939365
+  },
+  {
+   "card": "Shaymin [DRI 10]",
+   "vs": "Slowking",
+   "measured": 19.31613580957226,
+   "gain": 18.946220051416756,
+   "elsewhere": -2.550553939430433,
+   "breakeven": 11.864821858928217,
+   "field": 6.253817026994015,
+   "z": 18.78094458606467
+  },
+  {
+   "card": "Piplup [PFL 27]",
+   "vs": "Alakazam Dudunsparce",
+   "measured": 15.9946602455643,
+   "gain": 14.395465726845822,
+   "elsewhere": -1.0616743020476067,
+   "breakeven": 6.868504135066774,
+   "field": 4.360571637962623,
+   "z": 6.490646690285097
+  },
+  {
+   "card": "Dudunsparce ex [JTG 121]",
+   "vs": "Crustle",
+   "measured": 14.65864455632588,
+   "gain": 13.682705152320661,
+   "elsewhere": 0.9727213272628132,
+   "breakeven": 0.0,
+   "field": 3.1269085134970074,
+   "z": 6.438212735877325
+  },
+  {
+   "card": "Enhanced Hammer",
+   "vs": "Crustle",
+   "measured": 13.809820462687206,
+   "gain": 12.546643872960306,
+   "elsewhere": -2.852143883988888,
+   "breakeven": 18.52187281886373,
+   "field": 3.1269085134970074,
+   "z": 7.1079626481285025
+  },
+  {
+   "card": "Dudunsparce ex [JTG 121]",
+   "vs": "Basic Box",
+   "measured": 12.56605282311537,
+   "gain": 12.178359142175413,
+   "elsewhere": 0.49190922065745907,
+   "breakeven": 0.0,
+   "field": 8.23256382069134,
+   "z": 8.661912035565727
+  },
+  {
+   "card": "Lillie's Pearl",
+   "vs": "Dhelmise",
+   "measured": 12.242412819843034,
+   "gain": 10.449756902442003,
+   "elsewhere": 0.40290190295288714,
+   "breakeven": 0.0,
+   "field": 3.4322706730181993,
+   "z": 4.93005789091171
+  },
+  {
+   "card": "Dusclops [PRE 36]",
+   "vs": "Crustle",
+   "measured": 14.250948739428651,
+   "gain": 10.263199110296078,
+   "elsewhere": 0.8978396582512257,
+   "breakeven": 0.0,
+   "field": 3.1269085134970074,
+   "z": 4.290726005468145
+  },
+  {
+   "card": "Moltres [PFL 14]",
+   "vs": "Mega Excadrill",
+   "measured": 10.811368366006803,
+   "gain": 10.06901538308775,
+   "elsewhere": -0.6532772386021669,
+   "breakeven": 6.0927010822355765,
+   "field": 4.494930988151948,
+   "z": 6.367128126806839
+  },
+  {
+   "card": "Jamming Tower",
+   "vs": "Crustle",
+   "measured": 9.964467821428705,
+   "gain": 9.05191889854008,
+   "elsewhere": -1.1810486907219244,
+   "breakeven": 11.541604919781642,
+   "field": 3.1269085134970074,
+   "z": 6.0250594588915405
+  },
+  {
+   "card": "Team Rocket's Watchtower",
+   "vs": "Kangaskhan Bouffalant",
+   "measured": 12.441987346414722,
+   "gain": 8.772383438489468,
+   "elsewhere": 1.1878766405158285,
+   "breakeven": 0.0,
+   "field": 0.14657383657017223,
+   "z": 4.202362853746862
+  },
+  {
+   "card": "Annihilape [PBL 41]",
+   "vs": "Alakazam Dudunsparce",
+   "measured": 15.440819117789125,
+   "gain": 8.264863151011818,
+   "elsewhere": 1.1524071832217955,
+   "breakeven": 0.0,
+   "field": 4.360571637962623,
+   "z": 3.8429867519428944
+  },
+  {
+   "card": "N's Castle",
+   "vs": "Lucario Hariyama",
+   "measured": 10.854830834702781,
+   "gain": 7.667177381038611,
+   "elsewhere": -2.0176192832080537,
+   "breakeven": 20.83285125289716,
+   "field": 2.064248198363259,
+   "z": 4.447739088649307
+  },
+  {
+   "card": "Unfair Stamp",
+   "vs": "Basic Box",
+   "measured": 8.619375236405858,
+   "gain": 6.892148322700304,
+   "elsewhere": 2.481265143778509,
+   "breakeven": 0.0,
+   "field": 8.23256382069134,
+   "z": 4.3575206749971995
+  },
+  {
+   "card": "Legendary Pyroduct",
+   "vs": "Crustle",
+   "measured": 10.008239787514277,
+   "gain": 6.2869529520621334,
+   "elsewhere": -1.0461760833835014,
+   "breakeven": 14.266434946482912,
+   "field": 3.1269085134970074,
+   "z": 4.164160189596486
+  },
+  {
+   "card": "Ultra Ball",
+   "vs": "Talonflame Dusknoir",
+   "measured": 10.961771519873714,
+   "gain": 5.9809381106427,
+   "elsewhere": 2.0942693654385955,
+   "breakeven": 0.0,
+   "field": 1.4657383657017222,
+   "z": 3.476624579091019
+  },
+  {
+   "card": "Dudunsparce ex [JTG 121]",
+   "vs": "Raging Bolt Ogerpon",
+   "measured": 10.623863671929023,
+   "gain": 5.478548148654475,
+   "elsewhere": 1.2082781556019364,
+   "breakeven": 0.0,
+   "field": 0.5007939416147551,
+   "z": 3.5543226615514585
+  },
+  {
+   "card": "Precious Trolley",
+   "vs": "Slowking",
+   "measured": 12.458765608604603,
+   "gain": 4.853530075652568,
+   "elsewhere": -0.49603125721579433,
+   "breakeven": 9.27237256199153,
+   "field": 6.253817026994015,
+   "z": 3.6161668510856515
+  },
+  {
+   "card": "Wondrous Patch",
+   "vs": "Dhelmise",
+   "measured": 7.213073065428905,
+   "gain": 4.785659198610315,
+   "elsewhere": -0.4411053784619329,
+   "breakeven": 8.439358076254056,
+   "field": 3.4322706730181993,
+   "z": 4.288239893773538
+  },
+  {
+   "card": "Mew ex [30C 152]",
+   "vs": "Lucario Hariyama",
+   "measured": 9.891832698762835,
+   "gain": 4.468237536857574,
+   "elsewhere": -0.583466921538866,
+   "breakeven": 11.549902143801889,
+   "field": 2.064248198363259,
+   "z": 3.679656375758359
+  },
+  {
+   "card": "Shaymin [DRI 10]",
+   "vs": "Ogerpon Meganium Arboliva",
+   "measured": 8.712947200457535,
+   "gain": 4.451388305277413,
+   "elsewhere": -1.5288444165622366,
+   "breakeven": 25.56496523921114,
+   "field": 0.45193599609136437,
+   "z": 3.9380000092546616
+  },
+  {
+   "card": "Judge",
+   "vs": "Alakazam Dudunsparce",
+   "measured": 4.858848043075527,
+   "gain": 4.428298609128289,
+   "elsewhere": 0.898035791493931,
+   "breakeven": 0.0,
+   "field": 4.360571637962623,
+   "z": 5.725710457869628
+  },
+  {
+   "card": "Mega Froslass ex [ASC 265]",
+   "vs": "Basic Box",
+   "measured": 8.574100503663946,
+   "gain": 4.219786615004207,
+   "elsewhere": 0.4854297108811583,
+   "breakeven": 0.0,
+   "field": 8.23256382069134,
+   "z": 3.473543500388595
+  },
+  {
+   "card": "Dunsparce [JTG 120]",
+   "vs": "Raging Bolt Ogerpon",
+   "measured": 5.400459116869296,
+   "gain": 4.094308985205833,
+   "elsewhere": 0.9673202202795211,
+   "breakeven": 0.0,
+   "field": 0.5007939416147551,
+   "z": 3.7303070666114624
+  },
+  {
+   "card": "Team Rocket's Watchtower",
+   "vs": "Basic Box",
+   "measured": 4.347695502459477,
+   "gain": 3.9823302787532233,
+   "elsewhere": 1.006242465994234,
+   "breakeven": 0.0,
+   "field": 8.23256382069134,
+   "z": 5.137209054721747
+  },
+  {
+   "card": "Moltres [PFL 14]",
+   "vs": "Ogerpon Meganium Hydrapple",
+   "measured": 5.721065186353336,
+   "gain": 3.9717799639848996,
+   "elsewhere": -0.619713730732599,
+   "breakeven": 13.496996226861382,
+   "field": 5.924025894711128,
+   "z": 4.456151454074519
+  },
+  {
+   "card": "Crushing Hammer",
+   "vs": "Mega Starmie",
+   "measured": 7.6183290315889955,
+   "gain": 3.963084925357237,
+   "elsewhere": 0.6915003230542616,
+   "breakeven": 0.0,
+   "field": 0.36643459142543056,
+   "z": 3.358529505678223
+  },
+  {
+   "card": "Mega Kangaskhan ex [MEG 104]",
+   "vs": "Dragapult",
+   "measured": 4.156065434677262,
+   "gain": 3.844277331888777,
+   "elsewhere": 1.69439935942024,
+   "breakeven": 0.0,
+   "field": 17.43007206546965,
+   "z": 4.245351047686656
+  },
+  {
+   "card": "Tool Scrapper",
+   "vs": "Crustle",
+   "measured": 7.66491288257431,
+   "gain": 3.7646495773922597,
+   "elsewhere": -1.7027441997975032,
+   "breakeven": 31.14361740142874,
+   "field": 3.1269085134970074,
+   "z": 3.92296660457457
+  },
+  {
+   "card": "Telepathic Psychic Energy",
+   "vs": "Dragapult Dusknoir",
+   "measured": 5.0986360850663255,
+   "gain": 3.762195870274234,
+   "elsewhere": 1.0014462250690512,
+   "breakeven": 0.0,
+   "field": 2.1497496030291927,
+   "z": 3.405600841742769
+  },
+  {
+   "card": "Air Balloon",
+   "vs": "Slowking",
+   "measured": 4.629522951387478,
+   "gain": 3.6766767151373285,
+   "elsewhere": -0.044428398847270775,
+   "breakeven": 1.1939571037727652,
+   "field": 6.253817026994015,
+   "z": 4.5790425064055515
+  },
+  {
+   "card": "Team Rocket's Watchtower",
+   "vs": "Lopunny Dudunsparce",
+   "measured": 4.842297365665575,
+   "gain": 3.613139978507543,
+   "elsewhere": 1.1518666633967016,
+   "breakeven": 0.0,
+   "field": 1.4168804201783316,
+   "z": 3.2436591339396275
+  },
+  {
+   "card": "Risky Ruins",
+   "vs": "Rocket's Honchkrow",
+   "measured": 5.372748494763892,
+   "gain": 3.4936663396990326,
+   "elsewhere": -0.18795548434815376,
+   "breakeven": 5.105236043541685,
+   "field": 1.9787467936973249,
+   "z": 3.8656956710278827
+  },
+  {
+   "card": "Wondrous Patch",
+   "vs": "Dragapult",
+   "measured": 4.01446568955184,
+   "gain": 3.432627119029807,
+   "elsewhere": -1.1066333620347941,
+   "breakeven": 24.379155297456148,
+   "field": 17.43007206546965,
+   "z": 6.43168333403167
+  },
+  {
+   "card": "Darkness Energy",
+   "vs": "Starmie Froslass",
+   "measured": 6.355238936651246,
+   "gain": 3.431602676491164,
+   "elsewhere": 0.38785211651646917,
+   "breakeven": 0.0,
+   "field": 0.3542201050445829,
+   "z": 3.3048912217051
+  },
+  {
+   "card": "Lillie's Clefairy ex [ASC 280]",
+   "vs": "Dragapult",
+   "measured": 3.808446105353281,
+   "gain": 3.1560880065939223,
+   "elsewhere": -2.0661797254423053,
+   "breakeven": 39.56479888549636,
+   "field": 17.43007206546965,
+   "z": 7.05114878901752
+  },
+  {
+   "card": "Team Rocket's Watchtower",
+   "vs": "Slowking",
+   "measured": 3.62188695817569,
+   "gain": 3.147273952729769,
+   "elsewhere": 1.0860933138561573,
+   "breakeven": 0.0,
+   "field": 6.253817026994015,
+   "z": 3.600352065395481
+  },
+  {
+   "card": "Telepathic Psychic Energy",
+   "vs": "Dragapult",
+   "measured": 3.591391535613874,
+   "gain": 3.1076443772627638,
+   "elsewhere": 0.6935363109997625,
+   "breakeven": 0.0,
+   "field": 17.43007206546965,
+   "z": 4.130861294710709
+  },
+  {
+   "card": "Transformation Tome",
+   "vs": "Lucario Hariyama",
+   "measured": 5.5664063526473635,
+   "gain": 2.790111149080969,
+   "elsewhere": -1.2689120748554168,
+   "breakeven": 31.26151305004959,
+   "field": 2.064248198363259,
+   "z": 3.796117747804423
+  },
+  {
+   "card": "Lillie's Pearl",
+   "vs": "Dragapult",
+   "measured": 3.786771257126964,
+   "gain": 2.7714999940145018,
+   "elsewhere": 0.05675797963817084,
+   "breakeven": 0.0,
+   "field": 17.43007206546965,
+   "z": 3.5561222716171974
+  }
+ ]
+}

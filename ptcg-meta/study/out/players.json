@@ -1,0 +1,146 @@
+{
+ "kept_vs_switched": [
+  -0.0008520441476052412,
+  0.003734649956230443,
+  6367,
+  9581
+ ],
+ "skill_reward": {
+  "Lopunny Dudunsparce": 0.807,
+  "Slowking": 0.812,
+  "Crustle": 0.862,
+  "rest": 0.874,
+  "Cynthia's Garchomp": 0.884,
+  "Dhelmise": 0.89,
+  "Mega Lucario": 0.891,
+  "Basic Box": 0.896,
+  "Dragapult Blaziken": 0.903,
+  "Mega Excadrill": 0.906,
+  "Rocket's Mewtwo": 0.908,
+  "Festival Lead": 0.915,
+  "Dragapult Dudunsparce": 0.924,
+  "Rocket's Honchkrow": 0.94,
+  "Dragapult": 0.941,
+  "Ogerpon Meganium Arboliva": 0.946,
+  "Alakazam Dudunsparce": 0.95,
+  "N's Zoroark": 0.958,
+  "Mega Greninja": 0.963,
+  "Alakazam Dusknoir": 0.966,
+  "Dragapult Dusknoir": 0.971,
+  "Starmie Froslass": 0.973,
+  "Lopunny Dusknoir": 0.978,
+  "Sharpedo Toxtricity": 0.991,
+  "Raging Bolt Ogerpon": 0.999,
+  "Ogerpon Meganium Hydrapple": 1.008,
+  "Mega Rayquaza": 1.014,
+  "Greninja": 1.017,
+  "Grimmsnarl Froslass": 1.025,
+  "Lucario Hariyama": 1.045,
+  "Ethan's Typhlosion": 1.078
+ },
+ "ties": {
+  "all": 0.1445168042795674,
+  "by_deck": {
+   "Alakazam Dusknoir": 0.0894,
+   "Lopunny Dusknoir": 0.0897,
+   "Lucario Hariyama": 0.1153,
+   "Basic Box": 0.1222,
+   "Dragapult Dusknoir": 0.1309,
+   "Festival Lead": 0.1313,
+   "Slowking": 0.1397,
+   "Sharpedo Toxtricity": 0.1452,
+   "Mega Excadrill": 0.1512,
+   "Cynthia's Garchomp": 0.1538,
+   "Crustle": 0.1571,
+   "N's Zoroark": 0.161,
+   "Ogerpon Meganium Hydrapple": 0.1626,
+   "Lopunny Dudunsparce": 0.1633,
+   "Dragapult": 0.1655,
+   "Dhelmise": 0.1709,
+   "Alakazam Dudunsparce": 0.1786,
+   "Rocket's Honchkrow": 0.1786,
+   "Dragapult Blaziken": 0.1791
+  }
+ },
+ "underdog_60_40": 0.2757044935262757,
+ "deck_spread": 2.5904258242473492,
+ "deck_choice": {
+  "deck_events": 411,
+  "alone": {
+   "record": [
+    0.024748954474979722,
+    0.0016285716243474432
+   ],
+   "last": [
+    0.016893224940539308,
+    0.006523353484911264
+   ],
+   "last_field": [
+    0.02372629280451117,
+    0.0018044835168531325
+   ],
+   "real_field": [
+    0.024831025911454443,
+    0.0017834698324871662
+   ],
+   "won": [
+    0.00213805714735335,
+    0.0011128807401640062
+   ],
+   "trend": [
+    0.001009992039632406,
+    0.0029723431534375124
+   ],
+   "popularity": [
+    0.009609020354980033,
+    0.00171128620778378
+   ]
+  },
+  "together": {
+   "record": [
+    0.024254075916961874,
+    0.0024758726350335137
+   ],
+   "last": [
+    -0.0003660808571033531,
+    0.002630845733847478
+   ],
+   "trend": [
+    -0.0006596993172156663,
+    0.0015676534959047689
+   ],
+   "popularity": [
+    0.003766603584133498,
+    0.002162440457870877
+   ],
+   "won": [
+    -0.0015327651407607802,
+    0.0012993425264254017
+   ]
+  },
+  "record+field": {
+   "record": [
+    0.009841113978160064,
+    0.007445229364352946
+   ],
+   "real_field": [
+    0.01537046112919735,
+    0.008052999394368291
+   ]
+  },
+  "slope": 0.7183155307713694
+ },
+ "by_share": {
+  "under 0.2%": -7.9372436364925845,
+  "0.2-1%": -3.3903366955743612,
+  "1-2%": -1.0642638588124387,
+  "2-10%": 0.6711248448060502,
+  "over 10%": 1.3840901733523319
+ },
+ "testing": {
+  "2": 9800,
+  "3": 4356,
+  "5": 1568,
+  "10": 392
+ }
+}
