@@ -1,0 +1,4264 @@
+{
+ "lists": 34800,
+ "swaps": 1107,
+ "promised_per_swap": 0.00798557786195816,
+ "slope_across": [
+  1.3915660729041552,
+  0.24175191498782828
+ ],
+ "slope_person": [
+  0.7185727713926076,
+  0.35358393221931916
+ ],
+ "swap_across": [
+  0.012677480756629451,
+  0.0019537379047336882
+ ],
+ "swap_person": [
+  0.006675742664809717,
+  0.0031209417087294383
+ ],
+ "decks": [
+  {
+   "id": "dragapult-ex",
+   "name": "Dragapult",
+   "lists": 1427,
+   "swaps": [
+    [
+     0.24,
+     0.45,
+     "Dudunsparce ex [JTG 121]",
+     "Team Rocket's Watchtower",
+     0.5,
+     0.1
+    ]
+   ],
+   "total": 0.2,
+   "list": [
+    [
+     2,
+     "Crispin",
+     "accel"
+    ],
+    [
+     1,
+     "Rosa's Encouragement",
+     "accel"
+    ],
+    [
+     3,
+     "Fire Energy",
+     "basic_energy"
+    ],
+    [
+     3,
+     "Psychic Energy",
+     "basic_energy"
+    ],
+    [
+     2,
+     "Darkness Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Dreepy [ASC 158]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Budew [ASC 16]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Munkidori [ASC 99]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Dunsparce [PRE 79]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Fezandipiti ex [ASC 142]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Meowth ex [POR 107]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Risky Ruins",
+     "damage"
+    ],
+    [
+     4,
+     "Crushing Hammer",
+     "disrupt"
+    ],
+    [
+     1,
+     "Unfair Stamp",
+     "disrupt"
+    ],
+    [
+     1,
+     "Team Rocket's Watchtower",
+     "disrupt"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     1,
+     "Judge",
+     "draw"
+    ],
+    [
+     4,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     3,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     3,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     3,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     4,
+     "Drakloak [ASC 159]",
+     "stage1"
+    ],
+    [
+     1,
+     "Dudunsparce [PRE 80]",
+     "stage1"
+    ],
+    [
+     3,
+     "Dragapult ex [ASC 160]",
+     "stage2"
+    ]
+   ]
+  },
+  {
+   "id": "basic-box-m",
+   "name": "Basic Box",
+   "lists": 674,
+   "swaps": [],
+   "total": 0,
+   "list": [
+    [
+     4,
+     "Crispin",
+     "accel"
+    ],
+    [
+     4,
+     "Energy Switch",
+     "accel"
+    ],
+    [
+     1,
+     "Glass Trumpet",
+     "accel"
+    ],
+    [
+     6,
+     "Grass Energy",
+     "basic_energy"
+    ],
+    [
+     3,
+     "Psychic Energy",
+     "basic_energy"
+    ],
+    [
+     2,
+     "Fighting Energy",
+     "basic_energy"
+    ],
+    [
+     2,
+     "Lightning Energy",
+     "basic_energy"
+    ],
+    [
+     1,
+     "Water Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Mega Kangaskhan ex [MEG 104]",
+     "basic_poke"
+    ],
+    [
+     3,
+     "Meowth ex [POR 107]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Latias ex [SSP 220]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Lillie's Clefairy ex [ASC 280]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Teal Mask Ogerpon ex [PRE 12]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Chien-Pao [SSP 56]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Fezandipiti ex [ASC 142]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Iron Leaves ex [PRE 176]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Koraidon ex [ASC 121]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Raging Bolt ex [PRE 166]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Wellspring Mask Ogerpon ex [PRE 152]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Special Red Card",
+     "disrupt"
+    ],
+    [
+     1,
+     "Judge",
+     "draw"
+    ],
+    [
+     4,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     3,
+     "Area Zero Underdepths",
+     "find_pokemon"
+    ],
+    [
+     2,
+     "Cyrano",
+     "find_supporter"
+    ],
+    [
+     1,
+     "Ciphermaniac's Codebreaking",
+     "find_supporter"
+    ],
+    [
+     2,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     1,
+     "Hero's Cape",
+     "protect"
+    ],
+    [
+     2,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     1,
+     "Talonflame ex [DLR 124]",
+     "stage2"
+    ]
+   ]
+  },
+  {
+   "id": "n-zoroark",
+   "name": "N's Zoroark",
+   "lists": 567,
+   "swaps": [
+    [
+     1.14,
+     0.54,
+     "N's Reshiram [ASC 154]",
+     "Poké Pad",
+     0.7,
+     2.4
+    ],
+    [
+     1.05,
+     0.54,
+     "Gravity Mountain",
+     "Poké Pad",
+     0.6,
+     2.4
+    ],
+    [
+     0.86,
+     0.48,
+     "Binding Mochi",
+     "Ultra Ball",
+     1.8,
+     3.0
+    ],
+    [
+     0.81,
+     0.51,
+     "Binding Mochi",
+     "Judge",
+     1.8,
+     1.4
+    ]
+   ],
+   "total": 3.9,
+   "list": [
+    [
+     3,
+     "N's PP Up",
+     "accel"
+    ],
+    [
+     1,
+     "Janine's Secret Art",
+     "accel"
+    ],
+    [
+     8,
+     "Darkness Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "N's Zorua [ASC 136]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Munkidori [ASC 99]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "N's Zekrom [ASC 155]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Pecharunt ex [PRE 163]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Budew [ASC 16]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Fezandipiti ex [ASC 142]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Meowth ex [POR 107]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Black Belt's Training",
+     "damage"
+    ],
+    [
+     2,
+     "Team Rocket's Watchtower",
+     "disrupt"
+    ],
+    [
+     1,
+     "Special Red Card",
+     "disrupt"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     2,
+     "Judge",
+     "draw"
+    ],
+    [
+     4,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Secret Box",
+     "find_pokemon"
+    ],
+    [
+     2,
+     "Cyrano",
+     "find_supporter"
+    ],
+    [
+     3,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     2,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     4,
+     "N's Zoroark ex [ASC 137]",
+     "stage1"
+    ],
+    [
+     1,
+     "N's Castle",
+     "switch"
+    ]
+   ]
+  },
+  {
+   "id": "slowking-scr",
+   "name": "Slowking",
+   "lists": 512,
+   "swaps": [
+    [
+     1.26,
+     0.54,
+     "Annihilape [SSP 100]",
+     "Mega Kangaskhan ex [MEG 104]",
+     0.4,
+     3.2
+    ],
+    [
+     0.39,
+     0.56,
+     "Zeraora [DRI 78]",
+     "Darkness Energy",
+     0.8,
+     0.4
+    ],
+    [
+     0.43,
+     0.53,
+     "Boomerang Energy",
+     "Darkness Energy",
+     1.7,
+     0.4
+    ],
+    [
+     0.58,
+     0.53,
+     "Boomerang Energy",
+     "Darkness Energy",
+     1.7,
+     0.4
+    ]
+   ],
+   "total": 2.7,
+   "list": [
+    [
+     3,
+     "Wondrous Patch",
+     "accel"
+    ],
+    [
+     4,
+     "Psychic Energy",
+     "basic_energy"
+    ],
+    [
+     3,
+     "Darkness Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Mega Kangaskhan ex [MEG 104]",
+     "basic_poke"
+    ],
+    [
+     4,
+     "Slowpoke [SCR 57]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Kyurem [SFA 47]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Latias ex [SSP 220]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Fezandipiti ex [ASC 142]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Lillie's Clefairy ex [ASC 280]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Meowth ex [POR 107]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Mew ex [30C 152]",
+     "basic_poke"
+    ],
+    [
+     4,
+     "Academy at Night",
+     "draw"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     1,
+     "Lucky Helmet",
+     "draw"
+    ],
+    [
+     4,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Secret Box",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Ciphermaniac's Codebreaking",
+     "find_supporter"
+    ],
+    [
+     2,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     4,
+     "Telepathic Psychic Energy",
+     "special_energy"
+    ],
+    [
+     3,
+     "Slowking [SCR 58]",
+     "stage1"
+    ],
+    [
+     2,
+     "Metagross [CRI 61]",
+     "stage2"
+    ],
+    [
+     1,
+     "Switch",
+     "switch"
+    ]
+   ]
+  },
+  {
+   "id": "ogerpon-meganium-hydrapple",
+   "name": "Ogerpon Meganium Hydrapple",
+   "lists": 485,
+   "swaps": [
+    [
+     0.77,
+     0.55,
+     "Tapu Bulu [SFA 6]",
+     "Poké Pad",
+     0.7,
+     1.3
+    ]
+   ],
+   "total": 0.8,
+   "list": [
+    [
+     13,
+     "Grass Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Teal Mask Ogerpon ex [PRE 12]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Applin [TWM 17]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Meowth ex [POR 107]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Celebi [MEG 12]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Chikorita [ASC 8]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Chikorita [MEG 8]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Fezandipiti ex [ASC 142]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Briar",
+     "damage"
+    ],
+    [
+     1,
+     "Unfair Stamp",
+     "disrupt"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     1,
+     "Judge",
+     "draw"
+    ],
+    [
+     4,
+     "Forest of Vitality",
+     "evolve"
+    ],
+    [
+     4,
+     "Bug Catching Set",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     2,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Dawn",
+     "find_supporter"
+    ],
+    [
+     2,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     2,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     1,
+     "Lana's Aid",
+     "recover"
+    ],
+    [
+     2,
+     "Bayleef [MEG 9]",
+     "stage1"
+    ],
+    [
+     2,
+     "Dipplin [PRE 10]",
+     "stage1"
+    ],
+    [
+     2,
+     "Hydrapple ex [PRE 11]",
+     "stage2"
+    ],
+    [
+     2,
+     "Meganium [MEG 10]",
+     "stage2"
+    ]
+   ]
+  },
+  {
+   "id": "mega-excadrill-ex",
+   "name": "Mega Excadrill",
+   "lists": 368,
+   "swaps": [
+    [
+     1.03,
+     0.46,
+     "Jumbo Ice Cream",
+     "Team Rocket's Transceiver",
+     1.6,
+     1.3
+    ],
+    [
+     1.01,
+     0.46,
+     "Jumbo Ice Cream",
+     "Team Rocket's Transceiver",
+     1.6,
+     1.3
+    ],
+    [
+     0.78,
+     0.59,
+     "Gravity Mountain",
+     "Ultra Ball",
+     0.6,
+     0.5
+    ],
+    [
+     0.64,
+     0.46,
+     "Boss's Orders",
+     "Team Rocket's Transceiver",
+     0.9,
+     1.3
+    ],
+    [
+     0.7,
+     0.51,
+     "Kieran",
+     "Brock's Scouting",
+     0.7,
+     2.3
+    ],
+    [
+     0.4,
+     0.54,
+     "Mega Skarmory ex [POR 106]",
+     "Judge",
+     0.8,
+     1.9
+    ],
+    [
+     0.71,
+     0.54,
+     "Switch",
+     "Judge",
+     0.8,
+     1.9
+    ],
+    [
+     0.3,
+     0.54,
+     "Special Red Card",
+     "Beldum [TEF 113]",
+     0.6,
+     2.6
+    ]
+   ],
+   "total": 5.6,
+   "list": [
+    [
+     16,
+     "Metal Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Beldum [TEF 113]",
+     "basic_poke"
+    ],
+    [
+     3,
+     "Drilbur [PBL 46]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Genesect ex [BLK 161]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Beldum [CRI 59]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Fezandipiti ex [ASC 142]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Shaymin [DRI 10]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Team Rocket's Watchtower",
+     "disrupt"
+    ],
+    [
+     4,
+     "Judge",
+     "draw"
+    ],
+    [
+     4,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Brock's Scouting",
+     "find_supporter"
+    ],
+    [
+     4,
+     "Team Rocket's Petrel",
+     "find_supporter"
+    ],
+    [
+     3,
+     "Team Rocket's Transceiver",
+     "find_supporter"
+    ],
+    [
+     2,
+     "Pokégear 3.0",
+     "find_supporter"
+    ],
+    [
+     1,
+     "Hero's Cape",
+     "protect"
+    ],
+    [
+     1,
+     "Energy Recycler",
+     "recover"
+    ],
+    [
+     4,
+     "Metang [SVP 90]",
+     "stage1"
+    ],
+    [
+     2,
+     "Mega Excadrill ex [PBL 103]",
+     "stage1"
+    ],
+    [
+     1,
+     "Metagross [CRI 61]",
+     "stage2"
+    ]
+   ]
+  },
+  {
+   "id": "alakazam-dudunsparce",
+   "name": "Alakazam Dudunsparce",
+   "lists": 357,
+   "swaps": [],
+   "total": 0,
+   "list": [
+    [
+     2,
+     "Wondrous Patch",
+     "accel"
+    ],
+    [
+     2,
+     "Psychic Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Abra [MEG 54]",
+     "basic_poke"
+    ],
+    [
+     3,
+     "Dunsparce [JTG 120]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Lillie's Clefairy ex [ASC 280]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Fezandipiti ex [ASC 142]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Genesect [SFA 40]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Shaymin [DRI 10]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Lillie's Pearl",
+     "damage"
+    ],
+    [
+     1,
+     "Special Red Card",
+     "disrupt"
+    ],
+    [
+     3,
+     "Rare Candy",
+     "evolve"
+    ],
+    [
+     4,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Dawn",
+     "find_supporter"
+    ],
+    [
+     4,
+     "Hilda",
+     "find_supporter"
+    ],
+    [
+     2,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     3,
+     "Battle Cage",
+     "protect"
+    ],
+    [
+     1,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     1,
+     "Sacred Ash",
+     "recover"
+    ],
+    [
+     4,
+     "Telepathic Psychic Energy",
+     "special_energy"
+    ],
+    [
+     1,
+     "Enriching Energy",
+     "special_energy"
+    ],
+    [
+     4,
+     "Kadabra [MEG 55]",
+     "stage1"
+    ],
+    [
+     2,
+     "Dudunsparce [PRE 80]",
+     "stage1"
+    ],
+    [
+     3,
+     "Alakazam [MEG 56]",
+     "stage2"
+    ],
+    [
+     1,
+     "Air Balloon",
+     "switch"
+    ]
+   ]
+  },
+  {
+   "id": "mega-rayquaza-ex",
+   "name": "Mega Rayquaza",
+   "lists": 344,
+   "swaps": [
+    [
+     0.83,
+     0.63,
+     "Adventure Lantern",
+     "Area Zero Underdepths",
+     1.0,
+     0.2
+    ],
+    [
+     0.84,
+     0.63,
+     "Switch",
+     "Area Zero Underdepths",
+     1.5,
+     0.2
+    ]
+   ],
+   "total": 1.7,
+   "list": [
+    [
+     4,
+     "Energy Switch",
+     "accel"
+    ],
+    [
+     4,
+     "Legendary Pyroduct",
+     "accel"
+    ],
+    [
+     3,
+     "Crispin",
+     "accel"
+    ],
+    [
+     10,
+     "Fire Energy",
+     "basic_energy"
+    ],
+    [
+     5,
+     "Lightning Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Mega Kangaskhan ex [MEG 104]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Ethan's Ho-Oh ex [ASC 26]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Latias ex [SSP 220]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Mega Rayquaza ex [DLR 138]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Meowth ex [POR 107]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Fezandipiti ex [ASC 142]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Iron Thorns ex [PRE 32]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Special Red Card",
+     "disrupt"
+    ],
+    [
+     1,
+     "Unfair Stamp",
+     "disrupt"
+    ],
+    [
+     2,
+     "Judge",
+     "draw"
+    ],
+    [
+     2,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     4,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     2,
+     "Area Zero Underdepths",
+     "find_pokemon"
+    ],
+    [
+     3,
+     "Cyrano",
+     "find_supporter"
+    ],
+    [
+     2,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     2,
+     "Talonflame ex [DLR 124]",
+     "stage2"
+    ],
+    [
+     1,
+     "Switch",
+     "switch"
+    ]
+   ]
+  },
+  {
+   "id": "dragapult-dudunsparce",
+   "name": "Dragapult Dudunsparce",
+   "lists": 282,
+   "swaps": [
+    [
+     0.33,
+     0.63,
+     "Shaymin [DRI 10]",
+     "Judge",
+     0.5,
+     1.0
+    ]
+   ],
+   "total": 0.3,
+   "list": [
+    [
+     2,
+     "Crispin",
+     "accel"
+    ],
+    [
+     1,
+     "Rosa's Encouragement",
+     "accel"
+    ],
+    [
+     3,
+     "Darkness Energy",
+     "basic_energy"
+    ],
+    [
+     3,
+     "Fire Energy",
+     "basic_energy"
+    ],
+    [
+     3,
+     "Psychic Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Dreepy [ASC 158]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Budew [ASC 16]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Dunsparce [PRE 79]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Munkidori [ASC 99]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Fezandipiti ex [ASC 142]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Meowth ex [POR 107]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Risky Ruins",
+     "damage"
+    ],
+    [
+     1,
+     "Unfair Stamp",
+     "disrupt"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     2,
+     "Judge",
+     "draw"
+    ],
+    [
+     4,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     3,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Dawn",
+     "find_supporter"
+    ],
+    [
+     3,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     3,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     4,
+     "Drakloak [ASC 159]",
+     "stage1"
+    ],
+    [
+     1,
+     "Dudunsparce [PRE 80]",
+     "stage1"
+    ],
+    [
+     1,
+     "Dudunsparce ex [JTG 121]",
+     "stage1"
+    ],
+    [
+     3,
+     "Dragapult ex [ASC 160]",
+     "stage2"
+    ]
+   ]
+  },
+  {
+   "id": "dhelmise-pbl",
+   "name": "Dhelmise",
+   "lists": 281,
+   "swaps": [
+    [
+     0.82,
+     0.58,
+     "Dudunsparce ex [JTG 121]",
+     "Gwynn",
+     0.6,
+     3.4
+    ],
+    [
+     0.34,
+     0.56,
+     "Dudunsparce [PRE 80]",
+     "Buddy-Buddy Poffin",
+     1.4,
+     0.2
+    ],
+    [
+     0.59,
+     0.53,
+     "Sinistcha [PBL 6]",
+     "Buddy-Buddy Poffin",
+     2.6,
+     0.2
+    ]
+   ],
+   "total": 1.8,
+   "list": [
+    [
+     2,
+     "Psychic Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Dhelmise [MEP 84]",
+     "basic_poke"
+    ],
+    [
+     4,
+     "Poltchageist [PBL 5]",
+     "basic_poke"
+    ],
+    [
+     4,
+     "Shuppet [PBL 33]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Dunsparce [JTG 120]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Lillie's Clefairy ex [ASC 280]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Bloodmoon Ursaluna ex [PRE 168]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Latias ex [SSP 220]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Spiritomb [PBL 35]",
+     "basic_poke"
+    ],
+    [
+     4,
+     "Gwynn",
+     "draw"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     3,
+     "Prism Tower",
+     "draw"
+    ],
+    [
+     2,
+     "Explorer's Guidance",
+     "draw"
+    ],
+    [
+     4,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     3,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     2,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     3,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     3,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     4,
+     "Telepathic Psychic Energy",
+     "special_energy"
+    ],
+    [
+     1,
+     "Legacy Energy",
+     "special_energy"
+    ],
+    [
+     4,
+     "Banette [PBL 34]",
+     "stage1"
+    ],
+    [
+     2,
+     "Sinistcha [PBL 6]",
+     "stage1"
+    ]
+   ]
+  },
+  {
+   "id": "crustle-dri",
+   "name": "Crustle",
+   "lists": 256,
+   "swaps": [
+    [
+     0.96,
+     0.62,
+     "Switch",
+     "Buddy-Buddy Poffin",
+     1.4,
+     1.3
+    ],
+    [
+     0.3,
+     0.52,
+     "Tasty Rice Ball",
+     "Hilda",
+     3.1,
+     2.3
+    ]
+   ],
+   "total": 1.3,
+   "list": [
+    [
+     4,
+     "Mega Kangaskhan ex [MEG 104]",
+     "basic_poke"
+    ],
+    [
+     3,
+     "Dwebble [DRI 11]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Azurill [DLR 115]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Eri",
+     "disrupt"
+    ],
+    [
+     1,
+     "Xerosic's Machinations",
+     "disrupt"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     1,
+     "Prism Tower",
+     "draw"
+    ],
+    [
+     1,
+     "Festival Grounds",
+     "evolve"
+    ],
+    [
+     2,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Lumiose City",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Team Rocket's Petrel",
+     "find_supporter"
+    ],
+    [
+     3,
+     "Hilda",
+     "find_supporter"
+    ],
+    [
+     3,
+     "Pokégear 3.0",
+     "find_supporter"
+    ],
+    [
+     4,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     4,
+     "Jumbo Ice Cream",
+     "protect"
+    ],
+    [
+     3,
+     "Tasty Rice Ball",
+     "protect"
+    ],
+    [
+     1,
+     "Hero's Cape",
+     "protect"
+    ],
+    [
+     4,
+     "Growing Grass Energy",
+     "special_energy"
+    ],
+    [
+     4,
+     "Mist Energy",
+     "special_energy"
+    ],
+    [
+     4,
+     "Spiky Energy",
+     "special_energy"
+    ],
+    [
+     3,
+     "Crustle [DRI 12]",
+     "stage1"
+    ],
+    [
+     1,
+     "Air Balloon",
+     "switch"
+    ],
+    [
+     1,
+     "Switch",
+     "switch"
+    ]
+   ]
+  },
+  {
+   "id": "dragapult-blaziken",
+   "name": "Dragapult Blaziken",
+   "lists": 232,
+   "swaps": [
+    [
+     0.85,
+     0.58,
+     "Shaymin [DRI 10]",
+     "Area Zero Underdepths",
+     0.4,
+     0.2
+    ]
+   ],
+   "total": 0.9,
+   "list": [
+    [
+     2,
+     "Crispin",
+     "accel"
+    ],
+    [
+     3,
+     "Fire Energy",
+     "basic_energy"
+    ],
+    [
+     3,
+     "Psychic Energy",
+     "basic_energy"
+    ],
+    [
+     2,
+     "Darkness Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Dreepy [ASC 158]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Munkidori [ASC 99]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Torchic [DRI 40]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Budew [ASC 16]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Chi-Yu [TWM 39]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Fezandipiti ex [ASC 142]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Meowth ex [POR 107]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Team Rocket's Watchtower",
+     "disrupt"
+    ],
+    [
+     1,
+     "Unfair Stamp",
+     "disrupt"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     1,
+     "Judge",
+     "draw"
+    ],
+    [
+     2,
+     "Rare Candy",
+     "evolve"
+    ],
+    [
+     4,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Area Zero Underdepths",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Dawn",
+     "find_supporter"
+    ],
+    [
+     3,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     2,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     4,
+     "Drakloak [ASC 159]",
+     "stage1"
+    ],
+    [
+     1,
+     "Combusken [DRI 41]",
+     "stage1"
+    ],
+    [
+     2,
+     "Blaziken ex [JTG 24]",
+     "stage2"
+    ],
+    [
+     2,
+     "Dragapult ex [ASC 160]",
+     "stage2"
+    ]
+   ]
+  },
+  {
+   "id": "festival-lead",
+   "name": "Festival Lead",
+   "lists": 186,
+   "swaps": [
+    [
+     1.01,
+     0.56,
+     "Forest of Vitality",
+     "Bug Catching Set",
+     0.3,
+     0.9
+    ],
+    [
+     0.81,
+     0.55,
+     "Switch",
+     "Bug Catching Set",
+     0.7,
+     0.9
+    ],
+    [
+     0.82,
+     0.57,
+     "Rabsca [TEF 24]",
+     "Bug Catching Set",
+     1.0,
+     0.9
+    ],
+    [
+     0.53,
+     0.5,
+     "Applin [PRE 9]",
+     "Applin [TWM 126]",
+     1.0,
+     1.1
+    ],
+    [
+     0.46,
+     0.57,
+     "Sacred Ash",
+     "Applin [TWM 126]",
+     0.6,
+     1.1
+    ]
+   ],
+   "total": 3.6,
+   "list": [
+    [
+     3,
+     "Grass Energy",
+     "basic_energy"
+    ],
+    [
+     3,
+     "Applin [TWM 126]",
+     "basic_poke"
+    ],
+    [
+     3,
+     "Grookey [TWM 14]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Applin [TWM 17]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Goldeen [PRE 20]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Rellor [TEF 23]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Shaymin [DRI 10]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Brave Bangle",
+     "damage"
+    ],
+    [
+     2,
+     "Gladion's Final Battle",
+     "damage"
+    ],
+    [
+     1,
+     "Tool Scrapper",
+     "disrupt"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     4,
+     "Festival Grounds",
+     "evolve"
+    ],
+    [
+     4,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     3,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     3,
+     "Bug Catching Set",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Secret Box",
+     "find_pokemon"
+    ],
+    [
+     2,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     2,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     2,
+     "Growing Grass Energy",
+     "special_energy"
+    ],
+    [
+     3,
+     "Dipplin [PRE 10]",
+     "stage1"
+    ],
+    [
+     3,
+     "Thwackey [SVP 115]",
+     "stage1"
+    ],
+    [
+     1,
+     "Seaking [PRE 21]",
+     "stage1"
+    ],
+    [
+     3,
+     "Air Balloon",
+     "switch"
+    ],
+    [
+     1,
+     "Kieran",
+     "switch"
+    ]
+   ]
+  },
+  {
+   "id": "dragapult-dusknoir",
+   "name": "Dragapult Dusknoir",
+   "lists": 176,
+   "swaps": [
+    [
+     1.47,
+     0.48,
+     "Rare Candy",
+     "Ultra Ball",
+     1.2,
+     3.1
+    ],
+    [
+     0.52,
+     0.57,
+     "Rosa's Encouragement",
+     "Team Rocket's Watchtower",
+     0.9,
+     1.2
+    ]
+   ],
+   "total": 2.0,
+   "list": [
+    [
+     2,
+     "Crispin",
+     "accel"
+    ],
+    [
+     3,
+     "Fire Energy",
+     "basic_energy"
+    ],
+    [
+     3,
+     "Psychic Energy",
+     "basic_energy"
+    ],
+    [
+     2,
+     "Darkness Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Dreepy [ASC 158]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Duskull [PRE 35]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Budew [ASC 16]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Fezandipiti ex [ASC 142]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Meowth ex [POR 107]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Moltres [PFL 14]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Munkidori [ASC 99]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Team Rocket's Watchtower",
+     "disrupt"
+    ],
+    [
+     1,
+     "Jamming Tower",
+     "disrupt"
+    ],
+    [
+     1,
+     "Special Red Card",
+     "disrupt"
+    ],
+    [
+     1,
+     "Unfair Stamp",
+     "disrupt"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     1,
+     "Judge",
+     "draw"
+    ],
+    [
+     4,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Dawn",
+     "find_supporter"
+    ],
+    [
+     3,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     3,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     4,
+     "Drakloak [ASC 159]",
+     "stage1"
+    ],
+    [
+     2,
+     "Dusclops [PRE 36]",
+     "stage1"
+    ],
+    [
+     3,
+     "Dragapult ex [ASC 160]",
+     "stage2"
+    ],
+    [
+     1,
+     "Dusknoir [PRE 37]",
+     "stage2"
+    ]
+   ]
+  },
+  {
+   "id": "lucario-hariyama",
+   "name": "Lucario Hariyama",
+   "lists": 169,
+   "swaps": [],
+   "total": 0,
+   "list": [
+    [
+     10,
+     "Fighting Energy",
+     "basic_energy"
+    ],
+    [
+     3,
+     "Riolu [ASC 112]",
+     "basic_poke"
+    ],
+    [
+     3,
+     "Solrock [ASC 106]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Lunatone [ASC 105]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Makuhita [MEG 72]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Meowth ex [POR 107]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Shaymin [DRI 10]",
+     "basic_poke"
+    ],
+    [
+     4,
+     "Premium Power Pro",
+     "damage"
+    ],
+    [
+     2,
+     "Gravity Mountain",
+     "damage"
+    ],
+    [
+     1,
+     "Unfair Stamp",
+     "disrupt"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     2,
+     "Judge",
+     "draw"
+    ],
+    [
+     4,
+     "Fighting Gong",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Ciphermaniac's Codebreaking",
+     "find_supporter"
+    ],
+    [
+     2,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     1,
+     "Wally's Compassion",
+     "protect"
+    ],
+    [
+     1,
+     "Rocky Fighting Energy",
+     "special_energy"
+    ],
+    [
+     3,
+     "Mega Lucario ex [ASC 113]",
+     "stage1"
+    ],
+    [
+     2,
+     "Hariyama [MEG 73]",
+     "stage1"
+    ],
+    [
+     2,
+     "Air Balloon",
+     "switch"
+    ],
+    [
+     1,
+     "Switch",
+     "switch"
+    ]
+   ]
+  },
+  {
+   "id": "rockets-honchkrow",
+   "name": "Rocket's Honchkrow",
+   "lists": 162,
+   "swaps": [
+    [
+     0.6,
+     0.61,
+     "Team Rocket's Mimikyu [ASC 238]",
+     "Lucky Helmet",
+     0.4,
+     0.4
+    ]
+   ],
+   "total": 0.6,
+   "list": [
+    [
+     4,
+     "Team Rocket's Murkrow [ASC 126]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Team Rocket's Articuno [DRI 51]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Team Rocket's Porygon [DRI 153]",
+     "basic_poke"
+    ],
+    [
+     4,
+     "Roto-Stick",
+     "draw"
+    ],
+    [
+     4,
+     "Team Rocket's Archer",
+     "draw"
+    ],
+    [
+     4,
+     "Team Rocket's Ariana",
+     "draw"
+    ],
+    [
+     3,
+     "Team Rocket's Factory",
+     "draw"
+    ],
+    [
+     1,
+     "Lucky Helmet",
+     "draw"
+    ],
+    [
+     4,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Team Rocket's Petrel",
+     "find_supporter"
+    ],
+    [
+     4,
+     "Team Rocket's Proton",
+     "find_supporter"
+    ],
+    [
+     4,
+     "Team Rocket's Transceiver",
+     "find_supporter"
+    ],
+    [
+     4,
+     "Team Rocket's Giovanni",
+     "gust"
+    ],
+    [
+     3,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     1,
+     "Miracle Headset",
+     "recover"
+    ],
+    [
+     4,
+     "Ignition Energy",
+     "special_energy"
+    ],
+    [
+     4,
+     "Team Rocket's Energy",
+     "special_energy"
+    ],
+    [
+     3,
+     "Team Rocket's Honchkrow [ASC 127]",
+     "stage1"
+    ],
+    [
+     1,
+     "Team Rocket's Porygon2 [DRI 154]",
+     "stage1"
+    ]
+   ]
+  },
+  {
+   "id": "sharpedo-toxtricity",
+   "name": "Sharpedo Toxtricity",
+   "lists": 132,
+   "swaps": [],
+   "total": 0,
+   "list": [
+    [
+     9,
+     "Darkness Energy",
+     "basic_energy"
+    ],
+    [
+     3,
+     "Carvanha [PFL 60]",
+     "basic_poke"
+    ],
+    [
+     3,
+     "Pecharunt ex [PRE 163]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Munkidori [ASC 99]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Tatsugiri [SVP 118]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Toxel [MEP 78]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Fezandipiti ex [ASC 142]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Yveltal [MEG 88]",
+     "basic_poke"
+    ],
+    [
+     3,
+     "Binding Mochi",
+     "damage"
+    ],
+    [
+     1,
+     "Gravity Mountain",
+     "damage"
+    ],
+    [
+     2,
+     "Team Rocket's Watchtower",
+     "disrupt"
+    ],
+    [
+     1,
+     "Unfair Stamp",
+     "disrupt"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     3,
+     "Judge",
+     "draw"
+    ],
+    [
+     4,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Team Rocket's Petrel",
+     "find_supporter"
+    ],
+    [
+     3,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     1,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     4,
+     "Mega Sharpedo ex [PFL 113]",
+     "stage1"
+    ],
+    [
+     2,
+     "Toxtricity [MEP 17]",
+     "stage1"
+    ]
+   ]
+  },
+  {
+   "id": "talonflame-dusknoir",
+   "name": "Talonflame Dusknoir",
+   "lists": 120,
+   "swaps": [
+    [
+     0.79,
+     0.65,
+     "Night Stretcher",
+     "Lillie's Determination",
+     0.9,
+     2.5
+    ],
+    [
+     0.34,
+     0.66,
+     "Fezandipiti ex [ASC 142]",
+     "Poké Pad",
+     0.9,
+     0.3
+    ]
+   ],
+   "total": 1.1,
+   "list": [
+    [
+     4,
+     "Duskull [PRE 35]",
+     "basic_poke"
+    ],
+    [
+     4,
+     "Mega Kangaskhan ex [MEG 104]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Latias ex [SSP 220]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Meowth ex [POR 107]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Bloodmoon Ursaluna ex [PRE 168]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Black Belt's Training",
+     "damage"
+    ],
+    [
+     2,
+     "Jamming Tower",
+     "disrupt"
+    ],
+    [
+     2,
+     "Special Red Card",
+     "disrupt"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     1,
+     "Judge",
+     "draw"
+    ],
+    [
+     3,
+     "Rare Candy",
+     "evolve"
+    ],
+    [
+     4,
+     "Dusk Ball",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     2,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     3,
+     "Hilda",
+     "find_supporter"
+    ],
+    [
+     1,
+     "Dawn",
+     "find_supporter"
+    ],
+    [
+     3,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     4,
+     "Ignition Energy",
+     "special_energy"
+    ],
+    [
+     1,
+     "Neo Upper Energy",
+     "special_energy"
+    ],
+    [
+     3,
+     "Dusclops [PRE 36]",
+     "stage1"
+    ],
+    [
+     3,
+     "Dusknoir [PRE 37]",
+     "stage2"
+    ],
+    [
+     3,
+     "Talonflame ex [DLR 124]",
+     "stage2"
+    ],
+    [
+     1,
+     "Switch",
+     "switch"
+    ]
+   ]
+  },
+  {
+   "id": "lopunny-dudunsparce",
+   "name": "Lopunny Dudunsparce",
+   "lists": 116,
+   "swaps": [
+    [
+     1.18,
+     0.59,
+     "Forest of Vitality",
+     "Pokégear 3.0",
+     0.2,
+     1.4
+    ],
+    [
+     0.93,
+     0.61,
+     "Cacturne [DLR 5]",
+     "Lillie's Determination",
+     0.6,
+     3.2
+    ],
+    [
+     0.84,
+     0.57,
+     "Cacturne [DLR 5]",
+     "Pokégear 3.0",
+     0.6,
+     1.4
+    ],
+    [
+     0.53,
+     0.63,
+     "Cacnea [DLR 4]",
+     "Snorunt [ASC 227]",
+     0.7,
+     0.7
+    ],
+    [
+     0.41,
+     0.63,
+     "Cacnea [DLR 4]",
+     "Snorunt [ASC 227]",
+     0.7,
+     0.7
+    ],
+    [
+     0.34,
+     0.64,
+     "Dudunsparce ex [JTG 121]",
+     "Fan Rotom [ASC 171]",
+     0.9,
+     1.3
+    ]
+   ],
+   "total": 4.2,
+   "list": [
+    [
+     2,
+     "Grass Energy",
+     "basic_energy"
+    ],
+    [
+     2,
+     "Buneary [PFL 83]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Dunsparce [JTG 120]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Fan Rotom [ASC 171]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Snorunt [ASC 227]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Dunsparce [PRE 79]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Lillie's Clefairy ex [ASC 280]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Meowth ex [POR 107]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Mew ex [30C 152]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Shaymin [DRI 10]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Special Red Card",
+     "disrupt"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     4,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     3,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     3,
+     "Hilda",
+     "find_supporter"
+    ],
+    [
+     3,
+     "Pokégear 3.0",
+     "find_supporter"
+    ],
+    [
+     3,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     3,
+     "Battle Cage",
+     "protect"
+    ],
+    [
+     3,
+     "Wally's Compassion",
+     "protect"
+    ],
+    [
+     1,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     4,
+     "Mist Energy",
+     "special_energy"
+    ],
+    [
+     1,
+     "Enriching Energy",
+     "special_energy"
+    ],
+    [
+     1,
+     "Telepathic Psychic Energy",
+     "special_energy"
+    ],
+    [
+     3,
+     "Dudunsparce [PRE 80]",
+     "stage1"
+    ],
+    [
+     2,
+     "Mega Lopunny ex [PFL 115]",
+     "stage1"
+    ],
+    [
+     2,
+     "Air Balloon",
+     "switch"
+    ]
+   ]
+  },
+  {
+   "id": "mega-lucario-ex",
+   "name": "Mega Lucario",
+   "lists": 103,
+   "swaps": [
+    [
+     1.15,
+     0.61,
+     "Dudunsparce [PRE 80]",
+     "Ultra Ball",
+     1.3,
+     2.7
+    ],
+    [
+     1.23,
+     0.63,
+     "Hariyama [MEG 73]",
+     "Ultra Ball",
+     0.3,
+     2.7
+    ],
+    [
+     0.85,
+     0.64,
+     "Black Belt's Training",
+     "Buddy-Buddy Poffin",
+     0.1,
+     1.4
+    ],
+    [
+     0.73,
+     0.61,
+     "Dudunsparce [PRE 80]",
+     "Judge",
+     1.3,
+     1.5
+    ],
+    [
+     0.41,
+     0.63,
+     "Dudunsparce ex [JTG 121]",
+     "Hilda",
+     0.7,
+     0.8
+    ]
+   ],
+   "total": 4.4,
+   "list": [
+    [
+     9,
+     "Fighting Energy",
+     "basic_energy"
+    ],
+    [
+     2,
+     "Dunsparce [JTG 120]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Lunatone [ASC 105]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Riolu [PRE 50]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Solrock [ASC 106]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Dunsparce [PRE 79]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Makuhita [MEG 72]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Riolu [ASC 112]",
+     "basic_poke"
+    ],
+    [
+     4,
+     "Premium Power Pro",
+     "damage"
+    ],
+    [
+     2,
+     "Gravity Mountain",
+     "damage"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     3,
+     "Judge",
+     "draw"
+    ],
+    [
+     4,
+     "Fighting Gong",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     3,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     2,
+     "Hilda",
+     "find_supporter"
+    ],
+    [
+     2,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     1,
+     "Hero's Cape",
+     "protect"
+    ],
+    [
+     1,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     1,
+     "Rocky Fighting Energy",
+     "special_energy"
+    ],
+    [
+     3,
+     "Mega Lucario ex [ASC 113]",
+     "stage1"
+    ],
+    [
+     1,
+     "Air Balloon",
+     "switch"
+    ],
+    [
+     1,
+     "Switch",
+     "switch"
+    ]
+   ]
+  },
+  {
+   "id": "ethan-typhlosion",
+   "name": "Ethan's Typhlosion",
+   "lists": 91,
+   "swaps": [
+    [
+     0.58,
+     0.64,
+     "Gravity Mountain",
+     "Lillie's Determination",
+     0.8,
+     2.1
+    ]
+   ],
+   "total": 0.6,
+   "list": [
+    [
+     5,
+     "Fire Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Ethan's Cyndaquil [DRI 32]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Dreepy [ASC 158]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Victini [SSP 21]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Ethan's Pichu [DRI 71]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Fezandipiti ex [ASC 142]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Shaymin [DRI 10]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Brave Bangle",
+     "damage"
+    ],
+    [
+     1,
+     "Redeemable Ticket",
+     "disrupt"
+    ],
+    [
+     1,
+     "Special Red Card",
+     "disrupt"
+    ],
+    [
+     1,
+     "Team Rocket's Watchtower",
+     "disrupt"
+    ],
+    [
+     3,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     2,
+     "Rare Candy",
+     "evolve"
+    ],
+    [
+     4,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     3,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Secret Box",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Ethan's Adventure",
+     "find_supporter"
+    ],
+    [
+     2,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     2,
+     "Battle Cage",
+     "protect"
+    ],
+    [
+     2,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     1,
+     "Lana's Aid",
+     "recover"
+    ],
+    [
+     1,
+     "Sacred Ash",
+     "recover"
+    ],
+    [
+     4,
+     "Ethan's Quilava [DRI 33]",
+     "stage1"
+    ],
+    [
+     2,
+     "Drakloak [ASC 159]",
+     "stage1"
+    ],
+    [
+     3,
+     "Ethan's Typhlosion [DRI 190]",
+     "stage2"
+    ],
+    [
+     1,
+     "Kieran",
+     "switch"
+    ]
+   ]
+  },
+  {
+   "id": "cynthia-garchomp-ex",
+   "name": "Cynthia's Garchomp",
+   "lists": 73,
+   "swaps": [
+    [
+     1.0,
+     0.6,
+     "Rare Candy",
+     "Judge",
+     0.6,
+     1.0
+    ],
+    [
+     0.55,
+     0.58,
+     "Premium Power Pro",
+     "Team Rocket's Petrel",
+     1.6,
+     0.9
+    ],
+    [
+     0.48,
+     0.59,
+     "Switch",
+     "Pokégear 3.0",
+     0.8,
+     0.8
+    ]
+   ],
+   "total": 2.0,
+   "list": [
+    [
+     4,
+     "Fighting Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Cynthia's Gible [ASC 109]",
+     "basic_poke"
+    ],
+    [
+     4,
+     "Cynthia's Roselia [DRI 7]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Cynthia's Spiritomb [ASC 133]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Premium Power Pro",
+     "damage"
+    ],
+    [
+     2,
+     "Team Rocket's Watchtower",
+     "disrupt"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     2,
+     "Judge",
+     "draw"
+    ],
+    [
+     4,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     2,
+     "Fighting Gong",
+     "find_pokemon"
+    ],
+    [
+     2,
+     "Hilda",
+     "find_supporter"
+    ],
+    [
+     2,
+     "Team Rocket's Petrel",
+     "find_supporter"
+    ],
+    [
+     1,
+     "Pokégear 3.0",
+     "find_supporter"
+    ],
+    [
+     3,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     3,
+     "Cynthia's Power Weight",
+     "protect"
+    ],
+    [
+     1,
+     "Battle Cage",
+     "protect"
+    ],
+    [
+     1,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     4,
+     "Rocky Fighting Energy",
+     "special_energy"
+    ],
+    [
+     1,
+     "Neo Upper Energy",
+     "special_energy"
+    ],
+    [
+     4,
+     "Cynthia's Gabite [ASC 110]",
+     "stage1"
+    ],
+    [
+     3,
+     "Cynthia's Roserade [DRI 184]",
+     "stage1"
+    ],
+    [
+     3,
+     "Cynthia's Garchomp ex [ASC 111]",
+     "stage2"
+    ]
+   ]
+  },
+  {
+   "id": "greninja-ex",
+   "name": "Greninja",
+   "lists": 72,
+   "swaps": [
+    [
+     0.55,
+     0.66,
+     "Mega Starmie ex [POR 102]",
+     "Froakie [CRI 20]",
+     0.5,
+     3.0
+    ],
+    [
+     0.51,
+     0.65,
+     "Switch",
+     "Judge",
+     0.8,
+     0.4
+    ]
+   ],
+   "total": 1.1,
+   "list": [
+    [
+     5,
+     "Water Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Froakie [CRI 20]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Duskull [PRE 35]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Meowth ex [POR 107]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Snorunt [ASC 227]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Budew [ASC 16]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Fezandipiti ex [ASC 142]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Latias ex [SSP 220]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Staryu [POR 20]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Gravity Mountain",
+     "damage"
+    ],
+    [
+     1,
+     "Special Red Card",
+     "disrupt"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     1,
+     "Judge",
+     "draw"
+    ],
+    [
+     2,
+     "Rare Candy",
+     "evolve"
+    ],
+    [
+     1,
+     "Grand Tree",
+     "evolve"
+    ],
+    [
+     4,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     3,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     2,
+     "Colress's Tenacity",
+     "find_supporter"
+    ],
+    [
+     2,
+     "Hilda",
+     "find_supporter"
+    ],
+    [
+     2,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     1,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     3,
+     "Ignition Energy",
+     "special_energy"
+    ],
+    [
+     1,
+     "Bubbly Water Energy",
+     "special_energy"
+    ],
+    [
+     2,
+     "Dusclops [PRE 36]",
+     "stage1"
+    ],
+    [
+     2,
+     "Frogadier [CRI 21]",
+     "stage1"
+    ],
+    [
+     1,
+     "Mega Froslass ex [ASC 265]",
+     "stage1"
+    ],
+    [
+     2,
+     "Dusknoir [PRE 37]",
+     "stage2"
+    ],
+    [
+     2,
+     "Greninja ex [TWM 106]",
+     "stage2"
+    ]
+   ]
+  },
+  {
+   "id": "alakazam-dusknoir",
+   "name": "Alakazam Dusknoir",
+   "lists": 65,
+   "swaps": [
+    [
+     0.85,
+     0.65,
+     "Sacred Ash",
+     "Buddy-Buddy Poffin",
+     0.9,
+     3.0
+    ]
+   ],
+   "total": 0.8,
+   "list": [
+    [
+     1,
+     "Psychic Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Duskull [PRE 35]",
+     "basic_poke"
+    ],
+    [
+     3,
+     "Abra [MEG 54]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Budew [ASC 16]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Abra [TWM 80]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Chien-Pao [SSP 56]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Fezandipiti ex [ASC 142]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Shaymin [DRI 10]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Special Red Card",
+     "disrupt"
+    ],
+    [
+     1,
+     "Team Rocket's Watchtower",
+     "disrupt"
+    ],
+    [
+     3,
+     "Gwynn",
+     "draw"
+    ],
+    [
+     4,
+     "Rare Candy",
+     "evolve"
+    ],
+    [
+     4,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Hilda",
+     "find_supporter"
+    ],
+    [
+     3,
+     "Dawn",
+     "find_supporter"
+    ],
+    [
+     1,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     1,
+     "Prime Catcher",
+     "gust"
+    ],
+    [
+     2,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     4,
+     "Telepathic Psychic Energy",
+     "special_energy"
+    ],
+    [
+     4,
+     "Kadabra [MEG 55]",
+     "stage1"
+    ],
+    [
+     2,
+     "Dusclops [PRE 36]",
+     "stage1"
+    ],
+    [
+     3,
+     "Alakazam [MEG 56]",
+     "stage2"
+    ],
+    [
+     2,
+     "Dusknoir [PRE 37]",
+     "stage2"
+    ],
+    [
+     2,
+     "Strange Timepiece",
+     "switch"
+    ]
+   ]
+  },
+  {
+   "id": "rocket-mewtwo-ex",
+   "name": "Rocket's Mewtwo",
+   "lists": 63,
+   "swaps": [
+    [
+     0.38,
+     0.6,
+     "Brave Bangle",
+     "Bug Catching Set",
+     0.8,
+     1.0
+    ]
+   ],
+   "total": 0.4,
+   "list": [
+    [
+     1,
+     "Energy Switch",
+     "accel"
+    ],
+    [
+     6,
+     "Grass Energy",
+     "basic_energy"
+    ],
+    [
+     1,
+     "Psychic Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Team Rocket's Tarountula [ASC 18]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Team Rocket's Articuno [DRI 51]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Team Rocket's Mewtwo ex [ASC 281]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Team Rocket's Mimikyu [ASC 238]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Lillie's Clefairy ex [ASC 280]",
+     "basic_poke"
+    ],
+    [
+     4,
+     "Team Rocket's Ariana",
+     "draw"
+    ],
+    [
+     3,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     2,
+     "Lucky Helmet",
+     "draw"
+    ],
+    [
+     1,
+     "Prism Tower",
+     "draw"
+    ],
+    [
+     1,
+     "Team Rocket's Archer",
+     "draw"
+    ],
+    [
+     1,
+     "Team Rocket's Factory",
+     "draw"
+    ],
+    [
+     4,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     2,
+     "Bug Catching Set",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Secret Box",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Team Rocket's Transceiver",
+     "find_supporter"
+    ],
+    [
+     2,
+     "Team Rocket's Proton",
+     "find_supporter"
+    ],
+    [
+     1,
+     "Team Rocket's Petrel",
+     "find_supporter"
+    ],
+    [
+     3,
+     "Team Rocket's Giovanni",
+     "gust"
+    ],
+    [
+     2,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     4,
+     "Team Rocket's Energy",
+     "special_energy"
+    ],
+    [
+     4,
+     "Team Rocket's Spidops [ASC 19]",
+     "stage1"
+    ]
+   ]
+  },
+  {
+   "id": "mega-greninja-ex",
+   "name": "Mega Greninja",
+   "lists": 47,
+   "swaps": [
+    [
+     1.28,
+     0.65,
+     "Zinnia's Trust",
+     "Buddy-Buddy Poffin",
+     0.4,
+     3.4
+    ],
+    [
+     0.92,
+     0.65,
+     "Greninja ex [30C 148]",
+     "Mega Kangaskhan ex [MEG 104]",
+     0.5,
+     1.4
+    ],
+    [
+     0.68,
+     0.64,
+     "Talonflame ex [DLR 124]",
+     "Poké Pad",
+     0.9,
+     1.7
+    ],
+    [
+     0.7,
+     0.62,
+     "Air Balloon",
+     "Poké Pad",
+     0.9,
+     1.7
+    ],
+    [
+     0.62,
+     0.66,
+     "Greninja ex [TWM 106]",
+     "Lumiose City",
+     1.6,
+     0.1
+    ],
+    [
+     0.47,
+     0.64,
+     "Talonflame ex [DLR 124]",
+     "Poké Pad",
+     0.9,
+     1.7
+    ],
+    [
+     0.6,
+     0.65,
+     "Switch",
+     "Lumiose City",
+     1.2,
+     0.1
+    ]
+   ],
+   "total": 5.3,
+   "list": [
+    [
+     7,
+     "Water Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Froakie [CRI 20]",
+     "basic_poke"
+    ],
+    [
+     4,
+     "Mega Kangaskhan ex [MEG 104]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Latias ex [SSP 220]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Fezandipiti ex [ASC 142]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Meowth ex [POR 107]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Special Red Card",
+     "disrupt"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     1,
+     "Judge",
+     "draw"
+    ],
+    [
+     3,
+     "Rare Candy",
+     "evolve"
+    ],
+    [
+     4,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     3,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     2,
+     "Lumiose City",
+     "find_pokemon"
+    ],
+    [
+     2,
+     "Hilda",
+     "find_supporter"
+    ],
+    [
+     1,
+     "Cyrano",
+     "find_supporter"
+    ],
+    [
+     3,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     1,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     3,
+     "Ignition Energy",
+     "special_energy"
+    ],
+    [
+     1,
+     "Neo Upper Energy",
+     "special_energy"
+    ],
+    [
+     2,
+     "Frogadier [CRI 21]",
+     "stage1"
+    ],
+    [
+     2,
+     "Mega Greninja ex [CRI 100]",
+     "stage2"
+    ],
+    [
+     1,
+     "Greninja ex [TWM 106]",
+     "stage2"
+    ],
+    [
+     2,
+     "Surfing Beach",
+     "switch"
+    ],
+    [
+     1,
+     "Switch",
+     "switch"
+    ]
+   ]
+  },
+  {
+   "id": "raging-bolt-ogerpon",
+   "name": "Raging Bolt Ogerpon",
+   "lists": 41,
+   "swaps": [
+    [
+     0.72,
+     0.65,
+     "Talonflame ex [DLR 124]",
+     "Tera Orb",
+     0.8,
+     0.3
+    ],
+    [
+     0.7,
+     0.64,
+     "Glass Trumpet",
+     "Tera Orb",
+     1.3,
+     0.3
+    ],
+    [
+     0.42,
+     0.62,
+     "Night Stretcher",
+     "Bug Catching Set",
+     1.7,
+     0.6
+    ],
+    [
+     0.32,
+     0.63,
+     "Chien-Pao [SSP 56]",
+     "Bug Catching Set",
+     0.8,
+     0.6
+    ]
+   ],
+   "total": 2.2,
+   "list": [
+    [
+     4,
+     "Crispin",
+     "accel"
+    ],
+    [
+     4,
+     "Energy Switch",
+     "accel"
+    ],
+    [
+     1,
+     "Glass Trumpet",
+     "accel"
+    ],
+    [
+     7,
+     "Grass Energy",
+     "basic_energy"
+    ],
+    [
+     3,
+     "Fighting Energy",
+     "basic_energy"
+    ],
+    [
+     3,
+     "Lightning Energy",
+     "basic_energy"
+    ],
+    [
+     1,
+     "Psychic Energy",
+     "basic_energy"
+    ],
+    [
+     1,
+     "Water Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Mega Kangaskhan ex [MEG 104]",
+     "basic_poke"
+    ],
+    [
+     3,
+     "Meowth ex [POR 107]",
+     "basic_poke"
+    ],
+    [
+     3,
+     "Teal Mask Ogerpon ex [PRE 12]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Latias ex [SSP 220]",
+     "basic_poke"
+    ],
+    [
+     2,
+     "Raging Bolt ex [PRE 166]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Fezandipiti ex [ASC 142]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Iron Leaves ex [PRE 176]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Lillie's Clefairy ex [ASC 280]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Wellspring Mask Ogerpon ex [PRE 152]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Judge",
+     "draw"
+    ],
+    [
+     4,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     3,
+     "Area Zero Underdepths",
+     "find_pokemon"
+    ],
+    [
+     2,
+     "Tera Orb",
+     "find_pokemon"
+    ],
+    [
+     2,
+     "Bug Catching Set",
+     "find_pokemon"
+    ],
+    [
+     2,
+     "Cyrano",
+     "find_supporter"
+    ],
+    [
+     2,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     1,
+     "Prime Catcher",
+     "gust"
+    ],
+    [
+     1,
+     "Night Stretcher",
+     "recover"
+    ]
+   ]
+  },
+  {
+   "id": "seaking-pre",
+   "name": "Seaking Festival Lead",
+   "lists": 40,
+   "swaps": [],
+   "total": 0,
+   "list": [
+    [
+     1,
+     "Grass Energy",
+     "basic_energy"
+    ],
+    [
+     4,
+     "Grookey [TWM 14]",
+     "basic_poke"
+    ],
+    [
+     3,
+     "Goldeen [PRE 20]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Goldeen [PBL 13]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Psyduck [ASC 226]",
+     "basic_poke"
+    ],
+    [
+     1,
+     "Shaymin [DRI 10]",
+     "basic_poke"
+    ],
+    [
+     4,
+     "Gladion's Final Battle",
+     "damage"
+    ],
+    [
+     3,
+     "Brave Bangle",
+     "damage"
+    ],
+    [
+     1,
+     "Hand Trimmer",
+     "disrupt"
+    ],
+    [
+     1,
+     "Tool Scrapper",
+     "disrupt"
+    ],
+    [
+     4,
+     "Lillie's Determination",
+     "draw"
+    ],
+    [
+     4,
+     "Festival Grounds",
+     "evolve"
+    ],
+    [
+     4,
+     "Buddy-Buddy Poffin",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Poké Pad",
+     "find_pokemon"
+    ],
+    [
+     4,
+     "Ultra Ball",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Secret Box",
+     "find_pokemon"
+    ],
+    [
+     1,
+     "Boss's Orders",
+     "gust"
+    ],
+    [
+     1,
+     "Night Stretcher",
+     "recover"
+    ],
+    [
+     1,
+     "Sacred Ash",
+     "recover"
+    ],
+    [
+     4,
+     "Mist Energy",
+     "special_energy"
+    ],
+    [
+     1,
+     "Spiky Energy",
+     "special_energy"
+    ],
+    [
+     4,
+     "Seaking [PRE 21]",
+     "stage1"
+    ],
+    [
+     4,
+     "Thwackey [SVP 115]",
+     "stage1"
+    ],
+    [
+     3,
+     "Air Balloon",
+     "switch"
+    ]
+   ]
+  }
+ ]
+}

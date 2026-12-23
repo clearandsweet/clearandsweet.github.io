@@ -1,50 +1,50 @@
 {
  "four-ofs: better pilots build differently": [
-  5.684997531721893,
-  1.0364700673766591
+  5.684997531721887,
+  1.0364700673766474
  ],
  "four-ofs: better pilots built differently at first": [
-  4.284654637123703,
-  1.0425897414306673
+  4.284654637123702,
+  1.042589741430652
  ],
  "four-ofs: better pilots come more often": [
-  1.1573665107831357,
-  1.0377426281858517
+  1.1573665107831663,
+  1.0377426281858257
  ],
  "different cards: better pilots build differently": [
-  4.016308906659254,
-  0.9854511358164971
+  4.016308906659325,
+  0.9854511358166602
  ],
  "different cards: better pilots built differently at first": [
-  3.158185549797346,
-  0.9872713082129392
+  3.1581855497974196,
+  0.987271308213111
  ],
  "different cards: better pilots come more often": [
-  0.9000455599248879,
-  0.984551416551808
+  0.9000455599249904,
+  0.9845514165519986
  ],
  "Pokémon search: better pilots build differently": [
-  6.627802429172766,
-  1.029351241018844
+  6.627802429172483,
+  1.0293512410187988
  ],
  "Pokémon search: better pilots built differently at first": [
-  4.756283861030623,
-  1.0315466328659204
+  4.756283861030397,
+  1.031546632865865
  ],
  "Pokémon search: better pilots come more often": [
-  1.1519677947070988,
-  1.0299548813747657
+  1.1519677947069544,
+  1.0299548813746873
  ],
  "distance: better pilots build differently": [
-  3.0865314148865917,
-  0.9971612712297162
+  3.0865314148864424,
+  0.9971612712297282
  ],
  "distance: better pilots built differently at first": [
-  2.5581359825135923,
-  1.000085735304316
+  2.558135982513452,
+  1.000085735304328
  ],
  "distance: better pilots come more often": [
-  0.9813492552691138,
-  0.9980525968856864
+  0.9813492552690363,
+  0.9980525968857062
  ]
 }

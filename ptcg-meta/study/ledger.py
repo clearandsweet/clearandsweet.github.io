@@ -1,4 +1,4 @@
-"""Step 9.  Prediction ledger.  Lock what we expect before an event, score it afterwards.  1.0 = held up as well as on past events, 0 = worthless.
+"""Step 10.  Prediction ledger.  Lock what we expect before an event, score it afterwards.  1.0 = held up as well as on past events, 0 = worthless.
 usage: python ledger.py lock NAME        after tables/grader/clinic/techs have run on the newest data
        python ledger.py score NAME [test]     after new events were added (test: score on events the lock already knew, only to check the code)"""
 import sys, hashlib, datetime
@@ -7,12 +7,14 @@ import clinic
 LOCKS = os.path.join(HERE, "predictions"); os.makedirs(LOCKS, exist_ok=True); path = lambda n: os.path.join(LOCKS, n + ".json")
 def adjusted(P, M):      # results with pilot strength removed
     ne = P.groupby("player_id").tid.transform("nunique"); st = ne.map({1: -.055, 2: -.014, 3: .022, 4: .045}).fillna(.10) + P.skill * 1.1; M = M.assign(o=M.tid.map(P.drop_duplicates("tid").set_index("tid")["order"]), adj=M.y - .5 - (M.uid.map(st) - M.ouid.map(st)).values); return M[M.deck != M.opp_deck]
-def lock(name):
-    P = load("P1").set_index("uid"); N = adjusted(P, load("M1")); last = P.order.max(); w = .6 ** (last - N.o.values); a = pd.DataFrame(dict(d=N.deck.values, q=N.opp_deck.values, s=N.adj.values * w, w=w)); mu = a.groupby("d")[["s", "w"]].sum(); dm = mu.s / (mu.w + 80); mm = a.groupby(["d", "q"])[["s", "w"]].sum(); cur = P[P.window == P.window[P.order == last].iloc[0]]; sh = cur.deck_id.value_counts(normalize=True); nm = P.drop_duplicates("deck_id").set_index("deck_id").deck_name; decks = []
-    for d in sh.index[(sh * len(cur) >= 40)]:
+def expected(P, M, least=40):      # every deck's result against the field of the current format, newest events counting most
+    N = adjusted(P, M); last = P.order.max(); w = .6 ** (last - N.o.values); a = pd.DataFrame(dict(d=N.deck.values, q=N.opp_deck.values, s=N.adj.values * w, w=w)); mu = a.groupby("d")[["s", "w"]].sum(); dm = mu.s / (mu.w + 80); mm = a.groupby(["d", "q"])[["s", "w"]].sum(); cur = P[P.window == P.window[P.order == last].iloc[0]]; sh = cur.deck_id.value_counts(normalize=True); nm = P.drop_duplicates("deck_id").set_index("deck_id").deck_name; decks = []
+    for d in sh.index[(sh * len(cur) >= least)]:
         if d == "other": continue
         q = sh.index[sh.index != d]; m = mm.loc[d].reindex(q).fillna(0); e = (m.s + 30 * (dm[d] - dm.reindex(q).fillna(0))) / (m.w + 30); decks.append(dict(deck=d, name=nm[d], share=round(100 * sh[d], 2), expected=round(100 * float(np.average(e, weights=sh[q])), 2)))
-    decks.sort(key=lambda r: -r["expected"]); T = pd.read_csv(os.path.join(OUT, "techs.csv")); T = T[(T.gain - T.elsewhere).abs() >= 2]
+    return sorted(decks, key=lambda r: -r["expected"])
+def lock(name):
+    P = load("P1").set_index("uid"); decks = expected(P, load("M1")); T = pd.read_csv(os.path.join(OUT, "techs.csv")); T = T[(T.gain - T.elsewhere).abs() >= 2]
     G = json.load(open(os.path.join(OUT, "grader.json"))); bench = {"list grades": G["slope_across"][0] / G["slope_all"][0], "decks": json.load(open(os.path.join(OUT, "players.json"), encoding="utf-8"))["deck_choice"]["slope"], "techs": 1.}      # how the same scores came out on past events
     J = dict(benchmark=bench, name=name, locked=datetime.datetime.now().strftime("%Y-%m-%d %H:%M"), known_events=sorted(P.tid.unique().tolist()), decks=decks, techs=T[["card", "vs", "gain", "elsewhere"]].round(2).to_dict("records"), clinic=json.load(open(os.path.join(OUT, "clinic.json"), encoding="utf-8"))); J["fingerprint"] = hashlib.sha256(json.dumps(J, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
     if os.path.exists(path(name)): raise SystemExit("already locked: " + path(name))

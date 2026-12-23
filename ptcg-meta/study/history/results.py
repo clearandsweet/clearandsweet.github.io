@@ -1,0 +1,19 @@
+"""Results only (no lists needed): every player and match of the 83 events in one table, from the saved tables in data.  Cached in study/cache/results.pkl"""
+import os, sys, time
+import numpy as np, pandas as pd, scipy.sparse as sp, scipy.sparse.linalg as sl
+HERE = os.path.dirname(os.path.abspath(__file__)); DATA = os.path.join(HERE, "..", "..", "data"); CACHE = os.path.join(HERE, "..", "cache", "results.pkl")
+def build():
+    d = lambda n: pd.read_csv(DATA + n, dtype={"tid": str}); W, E = d("/out/events_windows.csv"), d("/history/events.csv.gz"); c = "tid tp_id player_id name country placement wins losses ties day2 topcut deck_id deck_name".split(); w = {**E.set_index("tid").window.to_dict(), **W.set_index("tid").window.to_dict()}
+    P = pd.concat([d("/history/players.csv.gz")[c], d("/processed/players.csv.gz")[c]], ignore_index=True); P["window"] = P.tid.map(w); N = pd.concat([d("/history/matches.csv.gz"), d("/processed/matches.csv.gz")], ignore_index=True); N = N[N.result.isin(["p1", "p2", "tie"])]
+    M = pd.DataFrame(dict(tid=N.tid, round=N["round"], a=N.p1, b=N.p2, da=N.p1_deck, db=N.p2_deck, y=N.result.map({"p1": 1., "p2": 0., "tie": .5}))).reset_index(drop=True); dates = {**E.set_index("tid").date.to_dict(), **W.set_index("tid").date.to_dict()}; P["date"] = P.tid.map({t: pd.to_datetime(s.split("–")[0].strip().split(",")[0] + ", " + s[-4:]) for t, s in dates.items()})
+    P["uid"] = P.tid + ":" + P.tp_id.astype(str); P["pid"] = P.player_id.astype(int); u = P.set_index("uid").pid; M["ua"] = M.tid + ":" + M.a.astype(str); M["ub"] = M.tid + ":" + M.b.astype(str); M["pa"] = M.ua.map(u); M["pb"] = M.ub.map(u); M["window"] = M.tid.map(P.drop_duplicates("tid").set_index("tid").window); M = M.dropna(subset=["pa", "pb", "da", "db"]); M[["pa", "pb"]] = M[["pa", "pb"]].astype(int)
+    L = pd.concat([M[["window", "da", "db", "y"]].set_axis(["w", "d", "o", "y"], axis=1), M.assign(y=1 - M.y)[["window", "db", "da", "y"]].set_axis(["w", "d", "o", "y"], axis=1)]); k = L.groupby(["w", "d", "o"]).y.agg(["sum", "size"]); e = ((k["sum"] + 15) / (k["size"] + 30)).rename("e"); M = M.join(e, on=["window", "da", "db"]); M["r"] = M.y - M.e; M = M.drop(columns=["ua", "ub"]); M["ua"] = M.tid + ":" + M.a.astype(str); M["ub"] = M.tid + ":" + M.b.astype(str); return P, M
+def get(fresh=False):
+    if fresh or not os.path.exists(CACHE): x = build(); pd.to_pickle(x, CACHE); return x
+    return pd.read_pickle(CACHE)
+def ratings(M, lam=22.):
+    """Ridge rating of every pilot (win-rate points per match against an average opponent)."""
+    ids = pd.Index(np.unique(np.r_[M.pa.values, M.pb.values])); i, j = ids.get_indexer(M.pa), ids.get_indexer(M.pb); m, n = len(M), len(ids); A = sp.csr_matrix((np.r_[np.ones(m), -np.ones(m)], (np.r_[range(m), range(m)], np.r_[i, j])), (m, n)); x, _ = sl.cg(A.T @ A + lam * sp.eye(n), A.T @ M.r.values, rtol=1e-6, maxiter=400); return pd.Series(x, ids), pd.Series(np.bincount(np.r_[i, j], minlength=n), ids)
+if __name__ == "__main__":
+    t = time.time(); P, M = get(True); print("events", P.tid.nunique(), "players", len(P), "people", P.pid.nunique(), "matches", len(M), round(time.time() - t, 1), "s"); n = P.groupby("pid").tid.nunique(); print("people by number of events:", {k: int(((n >= a) & (n <= b)).sum()) for k, a, b in (("1", 1, 1), ("2", 2, 2), ("3-4", 3, 4), ("5-9", 5, 9), ("10-19", 10, 19), ("20+", 20, 99))}); print("entries by those:", {k: int(n[(n >= a) & (n <= b)].sum()) for k, a, b in (("1", 1, 1), ("2", 2, 2), ("3-4", 3, 4), ("5-9", 5, 9), ("10-19", 10, 19), ("20+", 20, 99))})
+    g = P.groupby("window", sort=False).agg(events=("tid", "nunique"), players=("uid", "size"), first=("date", "min"), decks=("deck_id", "nunique")); print(g.to_string()); s, c = ratings(M); print("ratings", len(s), "sd among people with 40+ matches", round(100 * s[c >= 40].std(), 1), round(time.time() - t, 1), "s")

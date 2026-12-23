@@ -1,7 +1,8 @@
 """Shared paths, card jobs and the exact match-level regression used by every question in this folder."""
 import os, sys, json, pickle, re
 import numpy as np, pandas as pd, scipy.sparse as sp
-HERE = os.path.dirname(os.path.abspath(__file__)); DATA = os.path.join(HERE, "..", "data"); CACHE = os.path.join(HERE, "cache"); OUT = os.path.join(HERE, "out")
+HERE = os.path.dirname(os.path.abspath(__file__)); DATA = os.path.join(HERE, "..", "data"); ERA = os.environ.get("STUDY_ERA", "")      # STUDY_ERA=all: the current events plus the older ones in data/history
+CACHE = os.path.join(HERE, "cache" + ("_" + ERA if ERA else "")); OUT = os.path.join(HERE, "out" + ("_" + ERA if ERA else ""))
 os.makedirs(CACHE, exist_ok=True); os.makedirs(OUT, exist_ok=True)
 def pk(name): return os.path.join(CACHE, name + ".pkl")
 def load(name): return pd.read_pickle(pk(name))
@@ -24,7 +25,22 @@ _put("disrupt", "Crushing Hammer", "Special Red Card", "Enhanced Hammer", "Xeros
 _put("damage", "Risky Ruins", "Premium Power Pro", "Brave Bangle", "Binding Mochi", "Gravity Mountain", "Black Belt's Training", "Maximum Belt", "Gladion's Final Battle", "Hop's Choice Band", "Postwick", "Punk Helmet", "Lillie's Pearl", "Briar")
 _put("protect", "Battle Cage", "Jumbo Ice Cream", "Wally's Compassion", "Hero's Cape", "Cynthia's Power Weight", "Pokémon Center Lady", "Bianca's Devotion", "Super Potion", "Tasty Rice Ball", "Full Metal Lab")
 _put("evolve", "Rare Candy", "Forest of Vitality", "Salvatore", "Grand Tree", "Festival Grounds")
+if ERA == "all":      # Trainers that left the format before April 2026
+    sys.path.insert(0, os.path.join(HERE, "history")); from roles import OLD
+    for _j, _n in OLD.items(): _put(_j, *[x for x in _n.split("|") if x not in JOB])
 BASIC_ENERGY = re.compile(r"(Grass|Psychic|Darkness|Fire|Fighting|Metal|Water|Lightning) Energy")
+def raw():
+    """Players, their cards, card facts, events (oldest first, with their format) and every match seen from both sides."""
+    txt = {"tid": str}; P = pd.read_csv(DATA + "/processed/players.csv.gz", dtype=txt); L = pd.read_csv(DATA + "/processed/list_cards.csv.gz", dtype={"tid": str, "number": str}); C = pd.read_csv(DATA + "/processed/cards.csv.gz", dtype={"number": str}); W = pd.read_csv(DATA + "/out/events_windows.csv", dtype=txt); M = pd.read_csv(DATA + "/out/player_matches_long.csv.gz", dtype=txt)
+    if ERA == "results" or ERA[:4] == "fake":      # all events, results only: everyone with a known deck counts, lists are left out
+        sys.path.insert(0, os.path.join(HERE, "history")); import results; Q, N = results.get()
+        if ERA[-1:] == "r": Q, N = Q[Q.tid >= "0062"], N[N.tid >= "0062"]      # as if only the 22 newest events existed
+        if ERA != "results": import fake; Q, N = fake.make(Q, N, .02 * int(ERA[4]), 7 + int(ERA[4]))
+        Q = Q.assign(has_list=Q.deck_id.notna() * 1); ev = Q.drop_duplicates("tid").sort_values("tid")[["tid", "window", "date"]]; f = lambda a, b, y: pd.DataFrame(dict(tid=N.tid, round=N["round"], player=N[a], opp=N[b], deck=N["d" + a], opp_deck=N["d" + b], w=(y == 1) * 1, l=(y == 0) * 1, t=(y == .5) * 1, result=np.where(N.y == .5, "tie", np.where(N.y == 1, "p1", "p2")), window=N.window)); return Q, L.iloc[:0], C, ev, pd.concat([f("a", "b", N.y), f("b", "a", 1 - N.y)], ignore_index=True)
+    if ERA != "all": return P, L, C, W, M
+    h = lambda n: next(f for f in (DATA + "/history/" + q + n + ".csv.gz" for q in ("", "part_")) if os.path.exists(f)); H = {n: pd.read_csv(h(n), dtype={"tid": str, "number": str}) for n in ("players", "list_cards", "cards", "events", "matches")}; m = H["matches"]; side = []
+    for a, b in (("p1", "p2"), ("p2", "p1")): x = m[["tid", "round", a, b, a + "_deck", b + "_deck", "result"]].set_axis(["tid", "round", "player", "opp", "deck", "opp_deck", "result"], axis=1); side.append(x.assign(w=(x.result == a) * 1, l=((x.result == b) | (x.result == "dl")) * 1, t=(x.result == "tie") * 1))
+    old = pd.concat(side, ignore_index=True).merge(H["events"][["tid", "window"]], on="tid"); C = pd.concat([C, H["cards"][~H["cards"].card_key.isin(C.card_key)]], ignore_index=True); return tuple(pd.concat([a, b], ignore_index=True) for a, b in ((H["players"], P), (H["list_cards"], L))) + (C, pd.concat([H["events"], W], ignore_index=True), pd.concat([old, M], ignore_index=True))
 def lists():
     """Players with a list, the card index, the list x card count matrix, each card's job, and card info."""
     P = load("P1").set_index("uid"); g = load("g"); g = g[g.uid.isin(P.index)]; C = load("C")

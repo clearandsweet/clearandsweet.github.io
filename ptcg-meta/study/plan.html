@@ -1,17 +1,17 @@
 <p class="lead">Tournament results show which lists win. They don't show why, and they can't judge a list nobody has played. These projects go after both. They are in the order I would do them.</p>
 <div class="plan">
-<article><h3>Do the lessons last?<small>Ready to start: the data exists</small></h3>
-<p><b>What it teaches.</b> Which rules belong to deckbuilding itself and which only fit today’s cards. This is the most direct route to rules you can use for years.</p>
-<p><b>Next step.</b> The site we already use has 61 earlier events, back to September 2024, with 95,501 players and full lists. Download them (about three hours at the slow, polite speed the project uses), then test every lesson in each format separately. A lesson counts as general only if it holds in most of them. Needs your OK for the download.</p></article>
 <article><h3>Match lab<small>Started: right about list shape, not yet about matchups</small></h3>
 <p><b>What it teaches.</b> What a card does when the pilot stays the same, as with the four-ofs above. How a new set changes decks before anyone has played it. What going first is worth, and which turns decide a game.</p>
-<p><b>Next step.</b> Replace rule-following pilots with ones that learn from their own games. Goal: simulated matchups that match tournament results at least at 0.6, where 1 is perfect. Needs your OK for one more download (PyTorch, about 3 GB) and some nights of graphics-card time.</p></article>
+<p><b>Next step.</b> Replace the rule-following pilots with ones that learn from their own games. That work has started. Goal: simulated matchups that match tournament results at least at 0.6, where 1 is perfect.</p></article>
+<article><h3>First three turns<small>Working for one deck</small></h3>
+<p><b>What it teaches.</b> How often a list gets a knockout that matters on turns 1, 2 and 3, and what each card adds to that. So few turns can be searched almost completely, which makes this more reliable than the match lab for fast decks.</p>
+<p><b>Next step.</b> Teach it a second deck, so two decks can be compared turn by turn. You would pick the deck and say what counts as a good start for it.</p></article>
 <article><h3>Game library<small>Ready to start: needs your games</small></h3>
 <p><b>What it teaches.</b> How games are won, which match results never show: the turn your attacker is ready, how prizes trade, which hands lose, where a lead slips. It can also coach you on your own patterns.</p>
 <p><b>Next step.</b> TCG Live can export a log of each game, and the project already has a reader for them. About 100 logs show your own patterns. Several hundred can teach the match lab to play more like people do.</p></article>
-<article><h3>From list clinic to list builder<small>Working: grading and swaps</small></h3>
+<article><h3>From list clinic to list builder<small>Working: grading, swaps and a full list per deck</small></h3>
 <p><b>What it teaches.</b> What the best 60 looks like for the field you expect, and which open questions are worth your testing time.</p>
-<p><b>Next step.</b> You enter the decks you expect to face. It weighs tech cards against that field and proposes a full list, with the uncertain slots marked. Trying it on your own lists and telling me where it is wrong would help most.</p></article>
+<p><b>Next step.</b> You enter the decks you expect to face, and it weighs tech cards against that field and marks the slots it isn’t sure about. Trying it on your own lists and telling me where it is wrong would help most.</p></article>
 <article><h3>Prediction ledger<small>Running: first score after 16 January</small></h3>
 <p><b>What it teaches.</b> Whether any of this works on events nobody has seen yet, including which parts to stop trusting.</p>
 <p><b>Next step.</b> Score it after Sydney and Atlanta, then lock a new set before every major. Nothing needed from you.</p></article>

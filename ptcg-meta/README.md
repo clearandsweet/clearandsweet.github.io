@@ -12,13 +12,14 @@ Open `index.html` for the report. Everything in it is generated from the data an
 | `index.html` | The report: metagame, rotation, Budew / item lock, support play-down, Advantage stat, damage value, Japan preview, card inventory, next-step methods and eye-test questions. |
 | `data/processed/` | Tidy tables built from the scrape (gzipped CSV). `players` = every player at every event with record, Day 2 and top-cut flags and archetype; `list_cards` = every card in every published list; `matches` = every round's pairing and result with both decks; `cards` = every card seen, with regulation marks of all its prints, post-rotation legality, HP, types, Weakness, evolution line and Ability/attack names; `decks` = every archetype's name, family and Pokémon icons; `jp_*` = Japanese lists. A player id (`tp_id`) is only unique together with its event (`tid`). |
 | `data/out/` | Analysis outputs (one CSV/JSON per table in the report, plus extras such as matchup matrices, per-archetype card usage, per-list rotation counts and simulation rows). |
+| `data/history/` | The same tables for the 61 events from September 2024 to April 2026 (`events`, `players`, `matches`, `list_cards`, `cards`). `card_key` is the same as in `data/processed`, so a card can be followed through both. Only the deckbuilding study and the check of the rotation forecast use them. |
 | `scripts/` | The full pipeline. All model assumptions live in `scripts/model_config.py`; the report page is `scripts/report_template.html` filled by `build_report.py`. |
 | `study/` | The deckbuilding study: what the tables say about building and choosing decks, a list grader, tech-card prices, predictions locked before each major, and the page that shows it (`study/site/index.html`). It has its own [README](study/README.md). |
 | `data/cards/` | `limitless_cache.json.gz` (every card page: regulation mark, text, all international and Japanese prints), `jp_print_marks.json` (marks of every Japanese Mega-era reprint of a rotating card), `sets_en.json` / `en_codes.json` (English sets). The card text itself (`<set>.json`) is downloaded by `fetch_card_text.py`. |
 
 ## Data sources
 
-* **Limitless Labs** (`labs.limitlesstcg.com`, via its JSON API at `mew.limitlesstcg.com/labs/data/tcg/…`): standings, Day 2 / top-cut flags, pairings for every round, and the full decklist of every player at each Regional, International, Special Event and Worlds from Prague (Apr 2026) to Las Vegas (Dec 2026).
+* **Limitless Labs** (`labs.limitlesstcg.com`, via its JSON API at `mew.limitlesstcg.com/labs/data/tcg/…`): standings, Day 2 / top-cut flags, pairings for every round, and the full decklist of every player at each Regional, International, Special Event and Worlds from Prague (Apr 2026) to Las Vegas (Dec 2026). `data/history` goes back to Baltimore (Sep 2024).
 * **Limitless TCG** (`limitlesstcg.com`): card pages with every international and Japanese print (used for regulation marks and reprint legality); Champions League Aichi, Japan Championships 2026, Champions League Yokohama and Champions League Chiba top lists; the top 16 of every Japanese City League from 26 Sep to 22 Dec 2026 (754 events; none were held from 16 Nov to 4 Dec). The Japan section compares the City Leagues since Aura Seeker turned up in lists (5 Dec) with the ones before.
 * **pokemon-tcg-data** (GitHub): structured card text (HP, types, attacks, abilities, Weakness, retreat) through Delta Reign. Cards it lacks are read from their Limitless page.
 * **Trainer Hill**: archetype counts across in-person and online events, used as a cross-check (one snapshot, 8 Oct 2026).
@@ -161,6 +162,13 @@ and the window names at the top of `meta_analysis.py`.
 
 **Left as is**
 * `data/out/ce_fit_cardlevel.csv` is left over from October; the current files are `ce_fit_cardlevel_wr.csv` and `_d2.csv`.
+
+**Rotation forecast changed (23 December)**
+* The forecast of the field after the rotation now follows what happened at the last two (April 2025 and April 2026, 11,442
+  lists from before them): a deck that loses a named Pokémon or 15+ cards is gone, and a deck keeps more of its players the
+  fewer cards it loses. Tested on both, it puts 36% and 46% of the field in the wrong place where the old one put 46% and
+  61%. Even so, a third of the field after each rotation was decks that had hardly been played before, and no forecast can name those.
+  The numbers are in `data/out/post_rotation_projection_CUR.csv`, the test in `study/history/rotation.py`.
 
 ## Units
 

@@ -1,0 +1,12 @@
+<section id="lasts"><h2>What lasts</h2>
+<p class="lead">New sets arrive and old cards leave. This is what carried over during the last 27 months, and what didn’t.</p>
+{%LESSONS%}
+<div class="two">
+<div class="stackcol">
+<div class="card"><h3>A good deck stays good until its cards leave</h3><div class="bars" id="fade"></div><p class="cap">How much of a deck’s lead over the field was still there later. From {%fmt(sum(e[1] for e in DK['edge']))%} pairs of events for the same deck.</p><p>One event exaggerates, though. Its three best decks were {%ab(DK['best_next']['top 3'][0])%} points above the field and only {%ab(DK['best_next']['top 3'][1])%} at the next event. The winner’s deck drew {%round(100*(DK['winner'][0]-1))%}% more players and then did {%pt(DK['winner'][2])%} (± {%ab(DK['winner'][3])%}).</p><p class="do"><b>In practice:</b> trust a deck that has been good for months. Don’t chase last weekend’s winner.</p></div>
+</div>
+<div class="stackcol">
+<div class="card"><h3>A rotation spares the decks that lose few cards</h3><div class="bars" id="lost"></div><p class="cap">Players a deck had after a rotation for every player before, by how many of its 60 cards left. April 2025 and April 2026 together, {%sum(x['decks'] for x in RO['by_cards_lost'])%} decks.</p><p>A deck that lost one of its named Pokémon was gone both times. How good a deck had been before made no difference to whether it survived. After each rotation, a third of the field played decks that had hardly existed.</p><p class="do"><b>In practice:</b> by this rule about {%round(100*sum(t['share'] for t in RO['next']['tiers'] if t['tier'] in ('Dies','Gutted (15+)','Loses a partner')))%}% of today’s field goes when the H cards leave. The biggest decks that should stay are {%', '.join(d['name'] for d in RO['next']['decks'][:5])%} and {%RO['next']['decks'][5]['name']%}. Learn one of them now and your practice carries over too.</p></div>
+</div>
+</div>
+</section>
