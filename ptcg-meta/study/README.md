@@ -38,7 +38,7 @@ These use the 61 events from September 2024 to April 2026 as well (`../data/hist
 
 Helpers: `build.py` turns raw downloads into the tables in `../data/history` (only needed again if those should change; `../scripts/labs_scrape.py ../data/history/labs 0001 0002 …` fetches them in several hours), `cards.py` gives a card the same identity in old and new lists, `roles.py` sorts older Trainers by their text, `results.py` puts all 83 events into one table, and `fake.py` makes up results with a known effect to check `people.py` and `switch.py`.
 
-To rebuild them from the saved tables (about ten minutes; needs `../scripts/fetch_card_text.py` once):
+To rebuild them from the saved tables, run `run_study.py` first, then these (about ten minutes, in Git Bash or any Unix shell). `../scripts/fetch_card_text.py` is needed once:
 
 ```bash
 STUDY_ERA=results python tables.py
