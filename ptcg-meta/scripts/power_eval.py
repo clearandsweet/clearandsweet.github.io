@@ -80,7 +80,7 @@ print(json.dumps(cal, indent=1))
 # ---------- current-window tables ----------
 c = CP[CP["window"] == WIN]
 n_lists = c["uid"].nunique()
-CT = c.groupby(["cat", "name"]).agg(lists=("uid", "nunique"), copies=("copies", "mean"), legal_post=("legal_post", "min"),
+CT = c.groupby(["cat", "name"]).agg(lists=("uid", "nunique"), copies=("copies", "mean"), legal_post=("legal_post", lambda s: int(s.mean() >= 0.5)),       # the print most lists play
                                     hp=("hp", "mean"), prizes=("prizes", "mean"), q_board=("q_board", "mean"),
                                     effect_hand=("effect_hand", "mean"), effect_fitted=("effect_fitted", "mean"),
                                     offense=("offense_prizes", "mean"), liability=("liability_prizes", "mean"),

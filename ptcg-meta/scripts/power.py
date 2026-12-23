@@ -15,13 +15,11 @@ import os, sys, json
 import numpy as np, pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cardattrs import load_attrs
-from carddb import CardDB
 import model_config as C
 
 D = sys.argv[1]
 O, P = os.path.join(D, "out"), os.path.join(D, "processed")
 attrs = load_attrs(D)
-db = CardDB(D)
 rng = np.random.default_rng(5)
 P2CE = C.POWER_CE_PER_PRIZE
 
@@ -38,19 +36,14 @@ def gvec(comp, mult=1.0):
     return v
 
 # ---------------- card facts ----------------
-wr_facts = {}
-for (s, n), c in db.by_key.items():
-    if c.get("supertype", "").startswith("Pok"):
-        wr_facts.setdefault(c["name"], ({w["type"] for w in c.get("weaknesses") or []}, {r["type"] for r in c.get("resistances") or []}))
 TYPES = ["Grass", "Fire", "Water", "Lightning", "Psychic", "Fighting", "Darkness", "Metal", "Dragon", "Colorless", "Fairy"]
 TI = {t: i for i, t in enumerate(TYPES)}
 def pfacts(key):
     a = attrs.get(key, {})
     nm = a.get("name", key)
-    weak, res = wr_facts.get(nm, (set(), set()))
     prizes = 3 if a.get("is_mega") else 2 if a.get("is_ex") else 1
     return {"name": nm, "hp": float(a.get("hp") or 70), "prizes": prizes, "types": a.get("types") or [],
-            "weak": weak, "resist": res, "stage": a.get("stage") or 0, "dragon": "Dragon" in (a.get("types") or [])}
+            "weak": a.get("weak") or [], "resist": a.get("resist") or [], "stage": a.get("stage") or 0, "dragon": "Dragon" in (a.get("types") or [])}
 
 # ---------------- attackers ----------------
 ATK = list(C.ATTACKERS)
@@ -330,7 +323,6 @@ PP.to_csv(os.path.join(O, "power_prizes_per_attack.csv"))
 # what a gust is worth: Prize progress on the best gust target minus on the Active, field-weighted, after realization
 for w, M in WIN.items():
     meta_out[w]["gust_gain_prizes"] = float((M["pool"] * (PPA[w]["gust"] - PPA[w]["active"])).sum() * KAPPA[w])
-json.dump(meta_out, open(os.path.join(O, "power_meta.json"), "w"), indent=1)
 json.dump(meta_out, open(os.path.join(O, "power_meta.json"), "w"), indent=1)
 print("cards rows", len(CP), "lists", len(DL))
 print(DL.groupby("window")[[f"power_{ws}" for ws in WSETS] + ["offense_prizes", "liability_prizes"]].mean().round(2).to_string())

@@ -41,7 +41,7 @@ for (s, n), c in db.by_key.items():
     if c.get("supertype") == "Trainer" and c.get("regulationMark") in ("I", "J", "K"):
         pool.setdefault(c["name"], {"name": c["name"], "subtypes": ",".join(c.get("subtypes") or []), "tags": tags_for(c),
                                     "text": " ".join(r for r in c.get("rules") or [] if not r.startswith("You may play"))[:220]})
-usage = inv.groupby("name")["inclusion"].max()
+usage = inv.groupby("name")["inclusion_name"].first()
 rows = []
 rot_tr = inv[(inv["legal_post"] == 0) & (inv["cat"] != "pokemon") & (inv["inclusion"] >= 0.01)]
 for _, r in rot_tr.iterrows():
@@ -74,10 +74,8 @@ R = pd.DataFrame(rows).sort_values("inclusion_now", ascending=False)
 R.to_csv(os.path.join(O, f"rotation_replacements_{WIN}.csv"), index=False)
 
 # archetype survivability
-icons = {}
-for f in glob.glob(os.path.join(D, "labs", "*", "decks.json")):
-    for dk in json.load(open(f)):
-        icons[dk["identifier"]] = (dk.get("icons") or "").split()
+dk = pd.read_csv(os.path.join(D, "processed", "decks.csv"), dtype=str, keep_default_na=False)
+icons = dict(zip(dk["deck_id"], dk["icons"].str.split()))
 def icon_match(name, ic):
     base = ic.replace("-mega", "").replace("-alola", "").split("-")[0]
     return base in name.lower().replace("'", "")
@@ -93,7 +91,9 @@ for _, a in arch.iterrows():
     rr = rot[rot["deck_id"] == d]
     rc = float(rr["rot_copies"].iloc[0]) if len(rr) else np.nan
     core = rr["core_rotating"].iloc[0] if len(rr) and isinstance(rr["core_rotating"].iloc[0], str) else ""
-    if ns_rot and len(ns_rot) == len(namesake):
+    if not len(rr):
+        tier = "Unknown (no published list)"
+    elif ns_rot and len(ns_rot) == len(namesake):
         tier = "Dies (namesake rotates)"
     elif ns_rot:
         tier = "Loses a partner (" + ", ".join(ns_rot) + ")"
@@ -103,14 +103,14 @@ for _, a in arch.iterrows():
         tier = "Wounded (8-15 cards)"
     else:
         tier = "Intact (<8 cards)"
-    surv.append({"deck_id": d, "name": a["name"], "share": a["share"], "players": a["players"], "day2_lift": a["day2_lift"],
+    surv.append({"deck_id": d, "name": a["name"], "share": a["share"], "players": a["players"], "day2_lift": a["day2_lift"], "day2_lift_shrunk": a["day2_lift_shrunk"],
                  "wr_nonmirror": a["wr_nonmirror"], "namesake": ", ".join(namesake["name"]), "namesake_rotating": ", ".join(ns_rot),
                  "avg_rotating_cards": rc, "tier": tier, "core_rotating_cards": core})
 S = pd.DataFrame(surv)
 S.to_csv(os.path.join(O, f"archetype_survivability_{WIN}.csv"), index=False)
 # naive projected share among survivors (current share x performance), JP signal added separately
 alive = S[~S["tier"].str.startswith("Dies")].copy()
-alive["perf"] = alive["day2_lift"].fillna(1).clip(0.3, 2.5)
+alive["perf"] = alive["day2_lift_shrunk"].fillna(1).clip(0.3, 2.5)       # shrunk: a deck with 3 players and 2 in Day 2 is not a 4x deck
 alive["proj_share_naive"] = alive["share"] * alive["perf"] / (alive["share"] * alive["perf"]).sum()
 alive.sort_values("proj_share_naive", ascending=False).to_csv(os.path.join(O, f"post_rotation_naive_projection_{WIN}.csv"), index=False)
 summ = S.groupby(S["tier"].str.split(" ").str[0]).agg(archetypes=("deck_id", "size"), share=("share", "sum"))

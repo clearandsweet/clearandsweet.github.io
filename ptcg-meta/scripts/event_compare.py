@@ -15,10 +15,11 @@ ev = pd.read_csv(os.path.join(O, "events_windows.csv"), dtype={"tid": str})
 OUTD = O
 if FOCUS == "all":
     import subprocess
+    from concurrent.futures import ThreadPoolExecutor
     w = ev.loc[ev["tid"] == ev["tid"].max(), "window"].iloc[0]
     ws = ["S27", "CUR"] if w in ("S27", "CUR") else [w]
-    for t in ev.loc[ev["window"].isin(ws), "tid"]:
-        subprocess.run([sys.executable, "-I", os.path.abspath(__file__), D, t, FAM, "per-event"], check=True, stdout=subprocess.DEVNULL)
+    def one(t): subprocess.run([sys.executable, "-I", "-X", "utf8", os.path.abspath(__file__), D, t, FAM, "per-event"], check=True, stdout=subprocess.DEVNULL)
+    with ThreadPoolExecutor(4) as ex: list(ex.map(one, ev.loc[ev["window"].isin(ws), "tid"]))
     FOCUS = "latest"
 if len(sys.argv) > 4 and sys.argv[4] == "per-event":
     OUTD = os.path.join(O, "event", FOCUS)
@@ -40,6 +41,10 @@ names = pl.drop_duplicates("deck_id").set_index("deck_id")["deck_name"].to_dict(
 names.update(pl.drop_duplicates("sup_id").set_index("sup_id")["sup_name"].to_dict())
 pm = pd.read_csv(os.path.join(O, "player_matches_long.csv.gz"), dtype={"tid": str})
 sup_of = pl.drop_duplicates("deck_id").set_index("deck_id")["sup_id"].to_dict()
+# Stage of every round, from who played in it: only top-cut players = top cut (its first round can have byes, so cuts of
+# 9-16 players start with a short round), only Day 2 players = Day 2, anyone else = Day 1.
+_z = pm.join(pl.set_index(["tid", "tp_id"])[["day2", "topcut"]], on=["tid", "player"]).groupby(["tid", "round"])[["day2", "topcut"]].min()
+STAGE = {k: "topcut" if r.topcut == 1 else "day2" if r.day2 == 1 else "day1" for k, r in zip(_z.index, _z.itertuples())}
 W = pl[pl["tid"].isin(TIDS)].copy()
 PH = [("field", lambda d: d.index == d.index), ("day2", lambda d: d["day2"] == 1), ("top64", lambda d: d["placement"] <= 64),
       ("top16", lambda d: d["placement"] <= 16), ("top8", lambda d: d["placement"] <= 8)]
@@ -115,7 +120,7 @@ for tid in TIDS:
         active = set(gr["player"])
         s = pd.Series(pts)
         s = s[s.index.isin(active)]
-        if len(s) < 128: continue                     # top-cut rounds
+        if STAGE[(tid, rnd)] == "topcut" or len(s) < 64: continue
         fm = np.array([fam_of.get(p, False) for p in s.index], float)
         cut = s.sort_values(ascending=False).iloc[63]
         above, tied = (s > cut).values, (s == cut).values
@@ -194,10 +199,10 @@ summary = {"focus": FOCUS, "event": city[FOCUS], "window": WIN, "family": FAM, "
            "focus_top64_if_rest_conversion": float(f0["top64_expected"] * oe_rest),
            "matchups": {"actual_focus": actual_focus, "expected_focus_from_rest": expected_focus, "actual_rest": overall_rest,
                         "games_focus": int(mf["games"].sum()), "games_rest": int(mr["games"].sum())}}
-# Day 1 vs Day 2 Swiss rounds (Day 1 = 9 rounds at 17+ round events, else 8; the last 3 rounds are top cut)
+# Day 1 vs Day 2 Swiss rounds
 x = pm[pm["tid"].isin(TIDS)].copy()
-mx = x.groupby("tid")["round"].transform("max")
-x["phase"] = np.where(x["round"] <= np.where(mx >= 17, 9, 8), "day1", np.where(x["round"] <= mx - 3, "day2", "topcut"))
+x["phase"] = [STAGE[k] for k in zip(x["tid"], x["round"])]
+summary["day1_rounds"] = sum(1 for (t, _), s in STAGE.items() if t == FOCUS and s == "day1")
 x = x[(x["deck"].map(sup_of) == FAM) & (x["opp_deck"].map(sup_of) != FAM) & (x["phase"] != "topcut")]
 x["where"] = np.where(x["tid"] == FOCUS, "focus", "rest")
 dd = x.groupby(["where", "phase"])[["w", "l", "t"]].sum()

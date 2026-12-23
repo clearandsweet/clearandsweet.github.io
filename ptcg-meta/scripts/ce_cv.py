@@ -2,7 +2,7 @@
 (per-copy measured value ~ marginal resource components) under different prior strengths:
   null      intercept + ACE flag only
   hand      intercept + one scale on hand-set CE + ACE flag
-  tau=x     Bayesian fit with prior N(s*hand, (s*x)^2) around the hand weights (regress.py uses tau=1)
+  tau=x     Bayesian fit with prior N(s*hand, (s*x)^2) around the hand weights (regress.py uses model_config.FIT_PRIOR_CE)
   data      no prior (data-only)
 Also writes the cards that drive each data-only weight.
 Usage: python3 -I ce_cv.py DATADIR

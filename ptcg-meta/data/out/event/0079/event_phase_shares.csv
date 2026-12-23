@@ -18,7 +18,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0072,Baltimore,family,mega-starmie-ex,Mega Starmie,field,34,3122,0.010890454836643177
 0072,Baltimore,family,rocket-mewtwo-ex,Rocket's Mewtwo,field,30,3122,0.009609224855861628
 0072,Baltimore,family,raging-bolt-ex,Raging Bolt,field,30,3122,0.009609224855861628
-0072,Baltimore,family,other,Other,field,28,3122,0.008968609865470852
+0072,Baltimore,family,other,Other,field,27,3122,0.008648302370275465
 0072,Baltimore,family,mega-chandelure-ex,Mega Chandelure,field,23,3122,0.007367072389493914
 0072,Baltimore,family,mega-venusaur-ex,Mega Venusaur,field,23,3122,0.007367072389493914
 0072,Baltimore,family,mega-greninja-ex,Mega Greninja,field,22,3122,0.007046764894298526
@@ -39,7 +39,6 @@ tid,event,level,key,name,phase,count,n_phase,share
 0072,Baltimore,family,okidogi-twm,Okidogi,field,6,3122,0.0019218449711723255
 0072,Baltimore,family,rocket-spidops,Rocket's Spidops,field,6,3122,0.0019218449711723255
 0072,Baltimore,family,metagross-cri,Metagross,field,4,3122,0.0012812299807815502
-0072,Baltimore,family,mega-absol-box,Mega Absol Box,field,3,3122,0.0009609224855861628
 0072,Baltimore,family,tera-box,Tera Box,field,3,3122,0.0009609224855861628
 0072,Baltimore,family,sinistcha-ogerpon,Sinistcha Ogerpon,field,3,3122,0.0009609224855861628
 0072,Baltimore,family,flareon-ex,Flareon,field,3,3122,0.0009609224855861628
@@ -49,13 +48,16 @@ tid,event,level,key,name,phase,count,n_phase,share
 0072,Baltimore,family,yanmega-ex,Yanmega,field,3,3122,0.0009609224855861628
 0072,Baltimore,family,mega-abomasnow-ex,Mega Abomasnow,field,3,3122,0.0009609224855861628
 0072,Baltimore,family,bloodmoon-ursaluna-sfa,Bloodmoon Ursaluna,field,2,3122,0.0006406149903907751
+0072,Baltimore,family,mega-absol-box,Mega Absol Box,field,2,3122,0.0006406149903907751
 0072,Baltimore,family,mega-zygarde-ex,Mega Zygarde,field,2,3122,0.0006406149903907751
 0072,Baltimore,family,bronzong-tef,Bronzong,field,2,3122,0.0006406149903907751
 0072,Baltimore,family,dudunsparce-control,Dudunsparce Control,field,2,3122,0.0006406149903907751
 0072,Baltimore,family,hydreigon-ex,Hydreigon,field,2,3122,0.0006406149903907751
 0072,Baltimore,family,stevens-metagross,Steven's Metagross,field,2,3122,0.0006406149903907751
+0072,Baltimore,family,mega-absol-mega-audino,Absol Audino,field,1,3122,0.00032030749519538755
 0072,Baltimore,family,mega-charizard-x-ex,Mega Charizard X,field,1,3122,0.00032030749519538755
 0072,Baltimore,family,froslass-munkidori,Froslass Munkidori,field,1,3122,0.00032030749519538755
+0072,Baltimore,family,relicanth-pbl,Relicanth,field,1,3122,0.00032030749519538755
 0072,Baltimore,family,azumarill-ssp,Azumarill,field,1,3122,0.00032030749519538755
 0072,Baltimore,family,ethan-magcargo,Ethan's Magcargo,field,1,3122,0.00032030749519538755
 0072,Baltimore,family,paldean-tauros-pfl,Paldean Tauros,field,1,3122,0.00032030749519538755
@@ -71,7 +73,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0072,Baltimore,family,jellicent-dusknoir,Jellicent Dusknoir,field,1,3122,0.00032030749519538755
 0072,Baltimore,family,archaludon-ex,Archaludon,field,1,3122,0.00032030749519538755
 0072,Baltimore,family,decidueye-ex,Decidueye,field,1,3122,0.00032030749519538755
-0072,Baltimore,archetype,dragapult-ex,Dragapult,field,558,3122,0.17873158231902628
+0072,Baltimore,archetype,dragapult-ex,Dragapult,field,556,3122,0.1780909673286355
 0072,Baltimore,archetype,n-zoroark,N's Zoroark,field,243,3122,0.07783472133247918
 0072,Baltimore,archetype,dragapult-dusknoir,Dragapult Dusknoir,field,229,3122,0.07335041639974375
 0072,Baltimore,archetype,alakazam-dudunsparce,Alakazam Dudunsparce,field,192,3122,0.06149903907751442
@@ -92,8 +94,8 @@ tid,event,level,key,name,phase,count,n_phase,share
 0072,Baltimore,archetype,mega-lucario-ex,Mega Lucario,field,34,3122,0.010890454836643177
 0072,Baltimore,archetype,rocket-mewtwo-ex,Rocket's Mewtwo,field,30,3122,0.009609224855861628
 0072,Baltimore,archetype,raging-bolt-ogerpon,Raging Bolt Ogerpon,field,30,3122,0.009609224855861628
-0072,Baltimore,archetype,other,Other,field,28,3122,0.008968609865470852
 0072,Baltimore,archetype,lopunny-dudunsparce,Lopunny Dudunsparce,field,27,3122,0.008648302370275465
+0072,Baltimore,archetype,other,Other,field,27,3122,0.008648302370275465
 0072,Baltimore,archetype,lopunny-dusknoir,Lopunny Dusknoir,field,26,3122,0.008327994875080076
 0072,Baltimore,archetype,mega-chandelure-ex,Mega Chandelure,field,23,3122,0.007367072389493914
 0072,Baltimore,archetype,mega-venusaur-ex,Mega Venusaur,field,23,3122,0.007367072389493914
@@ -106,9 +108,9 @@ tid,event,level,key,name,phase,count,n_phase,share
 0072,Baltimore,archetype,starmie-froslass,Starmie Froslass,field,14,3122,0.004484304932735426
 0072,Baltimore,archetype,ceruledge-ex,Ceruledge,field,13,3122,0.004163997437540038
 0072,Baltimore,archetype,greninja-ex,Greninja,field,11,3122,0.003523382447149263
-0072,Baltimore,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,field,11,3122,0.003523382447149263
 0072,Baltimore,archetype,mega-starmie-ex,Mega Starmie,field,10,3122,0.0032030749519538757
 0072,Baltimore,archetype,starmie-dusknoir,Starmie Dusknoir,field,10,3122,0.0032030749519538757
+0072,Baltimore,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,field,10,3122,0.0032030749519538757
 0072,Baltimore,archetype,toucannon-pbl,Toucannon,field,9,3122,0.0028827674567584883
 0072,Baltimore,archetype,lillie-clefairy,Lillie's Clefairy,field,8,3122,0.0025624599615631004
 0072,Baltimore,archetype,toxtricity-box,Toxtricity Box,field,7,3122,0.002242152466367713
@@ -122,7 +124,6 @@ tid,event,level,key,name,phase,count,n_phase,share
 0072,Baltimore,archetype,rocket-spidops,Rocket's Spidops,field,6,3122,0.0019218449711723255
 0072,Baltimore,archetype,metagross-cri,Metagross,field,4,3122,0.0012812299807815502
 0072,Baltimore,archetype,ogerpon-meganium,Ogerpon Meganium,field,3,3122,0.0009609224855861628
-0072,Baltimore,archetype,mega-absol-box,Mega Absol Box,field,3,3122,0.0009609224855861628
 0072,Baltimore,archetype,tera-box,Tera Box,field,3,3122,0.0009609224855861628
 0072,Baltimore,archetype,sinistcha-ogerpon,Sinistcha Ogerpon,field,3,3122,0.0009609224855861628
 0072,Baltimore,archetype,palafin-ex,Palafin,field,3,3122,0.0009609224855861628
@@ -132,6 +133,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0072,Baltimore,archetype,marnie-grimmsnarl-ex,Marnie's Grimmsnarl,field,2,3122,0.0006406149903907751
 0072,Baltimore,archetype,ursaluna-lunatone,Ursaluna Lunatone,field,2,3122,0.0006406149903907751
 0072,Baltimore,archetype,flareon-noctowl,Flareon Noctowl,field,2,3122,0.0006406149903907751
+0072,Baltimore,archetype,mega-absol-box,Mega Absol Box,field,2,3122,0.0006406149903907751
 0072,Baltimore,archetype,mega-froslass-ex,Mega Froslass,field,2,3122,0.0006406149903907751
 0072,Baltimore,archetype,zygarde-barbaracle,Zygarde Barbaracle,field,2,3122,0.0006406149903907751
 0072,Baltimore,archetype,bronzong-tef,Bronzong,field,2,3122,0.0006406149903907751
@@ -139,11 +141,15 @@ tid,event,level,key,name,phase,count,n_phase,share
 0072,Baltimore,archetype,hydreigon-ex,Hydreigon,field,2,3122,0.0006406149903907751
 0072,Baltimore,archetype,mega-manectric-ex-meg,Mega Manectric,field,2,3122,0.0006406149903907751
 0072,Baltimore,archetype,stevens-metagross,Steven's Metagross,field,2,3122,0.0006406149903907751
+0072,Baltimore,archetype,dragapult-toucannon,Dragapult Toucannon,field,2,3122,0.0006406149903907751
+0072,Baltimore,archetype,mega-absol-mega-audino,Absol Audino,field,1,3122,0.00032030749519538755
 0072,Baltimore,archetype,dragapult-froslass,Dragapult Froslass,field,1,3122,0.00032030749519538755
 0072,Baltimore,archetype,mega-charizard-x-ex,Mega Charizard X,field,1,3122,0.00032030749519538755
 0072,Baltimore,archetype,froslass-munkidori,Froslass Munkidori,field,1,3122,0.00032030749519538755
+0072,Baltimore,archetype,relicanth-pbl,Relicanth,field,1,3122,0.00032030749519538755
 0072,Baltimore,archetype,azumarill-ssp,Azumarill,field,1,3122,0.00032030749519538755
 0072,Baltimore,archetype,ethan-magcargo,Ethan's Magcargo,field,1,3122,0.00032030749519538755
+0072,Baltimore,archetype,dragapult-alakazam,Dragapult Alakazam,field,1,3122,0.00032030749519538755
 0072,Baltimore,archetype,flareon-ex,Flareon,field,1,3122,0.00032030749519538755
 0072,Baltimore,archetype,paldean-tauros-pfl,Paldean Tauros,field,1,3122,0.00032030749519538755
 0072,Baltimore,archetype,blaziken-ex-jtg,Blaziken,field,1,3122,0.00032030749519538755
@@ -190,7 +196,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0072,Baltimore,family,metagross-cri,Metagross,day2,1,559,0.0017889087656529517
 0072,Baltimore,family,toxtricity-pfl,Toxtricity,day2,1,559,0.0017889087656529517
 0072,Baltimore,family,other,Other,day2,1,559,0.0017889087656529517
-0072,Baltimore,family,mega-absol-box,Mega Absol Box,day2,1,559,0.0017889087656529517
+0072,Baltimore,family,mega-absol-mega-audino,Absol Audino,day2,1,559,0.0017889087656529517
 0072,Baltimore,family,mega-diancie-ex,Mega Diancie,day2,1,559,0.0017889087656529517
 0072,Baltimore,family,greninja-ex,Greninja,day2,1,559,0.0017889087656529517
 0072,Baltimore,family,tera-box,Tera Box,day2,1,559,0.0017889087656529517
@@ -235,7 +241,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0072,Baltimore,archetype,toxtricity-box,Toxtricity Box,day2,1,559,0.0017889087656529517
 0072,Baltimore,archetype,other,Other,day2,1,559,0.0017889087656529517
 0072,Baltimore,archetype,marnie-grimmsnarl-ex,Marnie's Grimmsnarl,day2,1,559,0.0017889087656529517
-0072,Baltimore,archetype,mega-absol-box,Mega Absol Box,day2,1,559,0.0017889087656529517
+0072,Baltimore,archetype,mega-absol-mega-audino,Absol Audino,day2,1,559,0.0017889087656529517
 0072,Baltimore,archetype,diancie-dusknoir,Diancie Dusknoir,day2,1,559,0.0017889087656529517
 0072,Baltimore,archetype,greninja-ex,Greninja,day2,1,559,0.0017889087656529517
 0072,Baltimore,archetype,tera-box,Tera Box,day2,1,559,0.0017889087656529517
@@ -325,7 +331,6 @@ tid,event,level,key,name,phase,count,n_phase,share
 0073,Brisbane,family,kangaskhan-bouffalant,Kangaskhan Bouffalant,field,5,817,0.006119951040391677
 0073,Brisbane,family,beedrill-ex-cri,Beedrill,field,4,817,0.004895960832313341
 0073,Brisbane,family,ethan-typhlosion,Ethan's Typhlosion,field,4,817,0.004895960832313341
-0073,Brisbane,family,mega-absol-box,Mega Absol Box,field,4,817,0.004895960832313341
 0073,Brisbane,family,toxtricity-pfl,Toxtricity,field,4,817,0.004895960832313341
 0073,Brisbane,family,ceruledge-ex,Ceruledge,field,4,817,0.004895960832313341
 0073,Brisbane,family,seaking-pre,Seaking Festival Lead,field,3,817,0.0036719706242350062
@@ -337,8 +342,10 @@ tid,event,level,key,name,phase,count,n_phase,share
 0073,Brisbane,family,greninja-ex,Greninja,field,2,817,0.0024479804161566705
 0073,Brisbane,family,metagross-cri,Metagross,field,2,817,0.0024479804161566705
 0073,Brisbane,family,mew-ex-30c,Mew Box,field,2,817,0.0024479804161566705
+0073,Brisbane,family,mega-absol-box,Mega Absol Box,field,2,817,0.0024479804161566705
 0073,Brisbane,family,yanmega-ex,Yanmega,field,2,817,0.0024479804161566705
 0073,Brisbane,family,gengar-ex,Gengar,field,2,817,0.0024479804161566705
+0073,Brisbane,family,mega-absol-mega-audino,Absol Audino,field,2,817,0.0024479804161566705
 0073,Brisbane,family,mega-darkrai-ex,Mega Darkrai,field,2,817,0.0024479804161566705
 0073,Brisbane,family,doublade-por,Doublade,field,2,817,0.0024479804161566705
 0073,Brisbane,family,iono-bellibolt,Iono's Bellibolt,field,2,817,0.0024479804161566705
@@ -352,7 +359,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0073,Brisbane,family,archaludon-ex,Archaludon,field,1,817,0.0012239902080783353
 0073,Brisbane,family,heatran-metang,Heatran Metang,field,1,817,0.0012239902080783353
 0073,Brisbane,family,eelektrik-blk,Eelektrik,field,1,817,0.0012239902080783353
-0073,Brisbane,archetype,dragapult-ex,Dragapult,field,125,817,0.15299877600979192
+0073,Brisbane,archetype,dragapult-ex,Dragapult,field,126,817,0.15422276621787026
 0073,Brisbane,archetype,mega-excadrill-ex,Mega Excadrill,field,57,817,0.06976744186046512
 0073,Brisbane,archetype,basic-box-m,Basic Box,field,55,817,0.06731946144430845
 0073,Brisbane,archetype,slowking-scr,Slowking,field,54,817,0.06609547123623011
@@ -383,20 +390,21 @@ tid,event,level,key,name,phase,count,n_phase,share
 0073,Brisbane,archetype,kangaskhan-bouffalant,Kangaskhan Bouffalant,field,5,817,0.006119951040391677
 0073,Brisbane,archetype,beedrill-ex-cri,Beedrill,field,4,817,0.004895960832313341
 0073,Brisbane,archetype,ethan-typhlosion,Ethan's Typhlosion,field,4,817,0.004895960832313341
-0073,Brisbane,archetype,mega-absol-box,Mega Absol Box,field,4,817,0.004895960832313341
 0073,Brisbane,archetype,toxtricity-box,Toxtricity Box,field,4,817,0.004895960832313341
 0073,Brisbane,archetype,ceruledge-ex,Ceruledge,field,4,817,0.004895960832313341
-0073,Brisbane,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,field,3,817,0.0036719706242350062
 0073,Brisbane,archetype,seaking-pre,Seaking Festival Lead,field,3,817,0.0036719706242350062
 0073,Brisbane,archetype,hops-trevenant,Hop's Trevenant,field,3,817,0.0036719706242350062
 0073,Brisbane,archetype,ogerpon-meganium-arboliva,Ogerpon Meganium Arboliva,field,3,817,0.0036719706242350062
 0073,Brisbane,archetype,cinccino-ex,Cinccino,field,3,817,0.0036719706242350062
+0073,Brisbane,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,field,2,817,0.0024479804161566705
 0073,Brisbane,archetype,greninja-ex,Greninja,field,2,817,0.0024479804161566705
 0073,Brisbane,archetype,mega-starmie-ex,Mega Starmie,field,2,817,0.0024479804161566705
 0073,Brisbane,archetype,metagross-cri,Metagross,field,2,817,0.0024479804161566705
 0073,Brisbane,archetype,mew-ex-30c,Mew Box,field,2,817,0.0024479804161566705
+0073,Brisbane,archetype,mega-absol-box,Mega Absol Box,field,2,817,0.0024479804161566705
 0073,Brisbane,archetype,yanmega-ex,Yanmega,field,2,817,0.0024479804161566705
 0073,Brisbane,archetype,gengar-ex,Gengar,field,2,817,0.0024479804161566705
+0073,Brisbane,archetype,mega-absol-mega-audino,Absol Audino,field,2,817,0.0024479804161566705
 0073,Brisbane,archetype,mega-darkrai-ex,Mega Darkrai,field,2,817,0.0024479804161566705
 0073,Brisbane,archetype,manectric-eelektrik,Manectric Eelektrik,field,2,817,0.0024479804161566705
 0073,Brisbane,archetype,doublade-por,Doublade,field,2,817,0.0024479804161566705
@@ -529,9 +537,9 @@ tid,event,level,key,name,phase,count,n_phase,share
 0073,Brisbane,archetype,lopunny-dusknoir,Lopunny Dusknoir,top8,1,8,0.125
 0073,Brisbane,archetype,lucario-hariyama,Lucario Hariyama,top8,1,8,0.125
 0074,Frankfurt,family,dragapult-ex,Dragapult,field,757,2793,0.27103472968134623
-0074,Frankfurt,family,alakazam-meg,Alakazam,field,188,2793,0.06731113498030791
+0074,Frankfurt,family,alakazam-meg,Alakazam,field,189,2793,0.06766917293233082
 0074,Frankfurt,family,n-zoroark,N's Zoroark,field,188,2793,0.06731113498030791
-0074,Frankfurt,family,slowking-scr,Slowking,field,166,2793,0.05943430003580379
+0074,Frankfurt,family,slowking-scr,Slowking,field,165,2793,0.05907626208378088
 0074,Frankfurt,family,basic-box-m,Basic Box,field,165,2793,0.05907626208378088
 0074,Frankfurt,family,mega-lopunny-ex,Mega Lopunny,field,138,2793,0.04940923737916219
 0074,Frankfurt,family,mega-excadrill-ex,Mega Excadrill,field,129,2793,0.04618689581095596
@@ -544,10 +552,10 @@ tid,event,level,key,name,phase,count,n_phase,share
 0074,Frankfurt,family,mega-sharpedo-ex,Mega Sharpedo,field,42,2793,0.015037593984962405
 0074,Frankfurt,family,marnie-grimmsnarl-ex,Marnie's Grimmsnarl,field,37,2793,0.013247404224847834
 0074,Frankfurt,family,cynthia-garchomp-ex,Cynthia's Garchomp,field,33,2793,0.011815252416756176
-0074,Frankfurt,family,other,Other,field,30,2793,0.010741138560687433
 0074,Frankfurt,family,rocket-mewtwo-ex,Rocket's Mewtwo,field,29,2793,0.010383100608664519
 0074,Frankfurt,family,raging-bolt-ex,Raging Bolt,field,27,2793,0.00966702470461869
 0074,Frankfurt,family,mega-greninja-ex,Mega Greninja,field,27,2793,0.00966702470461869
+0074,Frankfurt,family,other,Other,field,26,2793,0.009308986752595776
 0074,Frankfurt,family,mega-starmie-ex,Mega Starmie,field,22,2793,0.007876834944504118
 0074,Frankfurt,family,seaking-pre,Seaking Festival Lead,field,20,2793,0.007160759040458289
 0074,Frankfurt,family,ethan-typhlosion,Ethan's Typhlosion,field,18,2793,0.00644468313641246
@@ -575,6 +583,8 @@ tid,event,level,key,name,phase,count,n_phase,share
 0074,Frankfurt,family,joltik-box,Joltik Box,field,3,2793,0.0010741138560687433
 0074,Frankfurt,family,flareon-ex,Flareon,field,3,2793,0.0010741138560687433
 0074,Frankfurt,family,wailord-ex-pbl,Wailord,field,3,2793,0.0010741138560687433
+0074,Frankfurt,family,mega-absol-mega-audino,Absol Audino,field,2,2793,0.0007160759040458289
+0074,Frankfurt,family,igglybuff-30c,Igglybuff,field,2,2793,0.0007160759040458289
 0074,Frankfurt,family,yanmega-ex,Yanmega,field,2,2793,0.0007160759040458289
 0074,Frankfurt,family,hydreigon-ex,Hydreigon,field,2,2793,0.0007160759040458289
 0074,Frankfurt,family,azumarill-ssp,Azumarill,field,2,2793,0.0007160759040458289
@@ -591,10 +601,10 @@ tid,event,level,key,name,phase,count,n_phase,share
 0074,Frankfurt,family,palafin-ex,Palafin,field,1,2793,0.00035803795202291446
 0074,Frankfurt,family,eelektrik-blk,Eelektrik,field,1,2793,0.00035803795202291446
 0074,Frankfurt,family,slaking-ex,Slaking,field,1,2793,0.00035803795202291446
-0074,Frankfurt,archetype,dragapult-ex,Dragapult,field,427,2793,0.15288220551378445
+0074,Frankfurt,archetype,dragapult-ex,Dragapult,field,428,2793,0.15324024346580736
 0074,Frankfurt,archetype,n-zoroark,N's Zoroark,field,188,2793,0.06731113498030791
 0074,Frankfurt,archetype,dragapult-dusknoir,Dragapult Dusknoir,field,176,2793,0.06301467955603295
-0074,Frankfurt,archetype,slowking-scr,Slowking,field,166,2793,0.05943430003580379
+0074,Frankfurt,archetype,slowking-scr,Slowking,field,165,2793,0.05907626208378088
 0074,Frankfurt,archetype,basic-box-m,Basic Box,field,165,2793,0.05907626208378088
 0074,Frankfurt,archetype,alakazam-dudunsparce,Alakazam Dudunsparce,field,161,2793,0.05764411027568922
 0074,Frankfurt,archetype,dragapult-blaziken,Dragapult Blaziken,field,136,2793,0.04869316147511636
@@ -611,18 +621,18 @@ tid,event,level,key,name,phase,count,n_phase,share
 0074,Frankfurt,archetype,grimmsnarl-froslass,Grimmsnarl Froslass,field,37,2793,0.013247404224847834
 0074,Frankfurt,archetype,mega-lucario-ex,Mega Lucario,field,35,2793,0.012531328320802004
 0074,Frankfurt,archetype,cynthia-garchomp-ex,Cynthia's Garchomp,field,33,2793,0.011815252416756176
-0074,Frankfurt,archetype,other,Other,field,30,2793,0.010741138560687433
 0074,Frankfurt,archetype,rocket-mewtwo-ex,Rocket's Mewtwo,field,29,2793,0.010383100608664519
 0074,Frankfurt,archetype,raging-bolt-ogerpon,Raging Bolt Ogerpon,field,27,2793,0.00966702470461869
 0074,Frankfurt,archetype,mega-greninja-ex,Mega Greninja,field,27,2793,0.00966702470461869
 0074,Frankfurt,archetype,alakazam-dusknoir,Alakazam Dusknoir,field,26,2793,0.009308986752595776
+0074,Frankfurt,archetype,other,Other,field,26,2793,0.009308986752595776
 0074,Frankfurt,archetype,seaking-pre,Seaking Festival Lead,field,20,2793,0.007160759040458289
 0074,Frankfurt,archetype,ogerpon-meganium-arboliva,Ogerpon Meganium Arboliva,field,20,2793,0.007160759040458289
 0074,Frankfurt,archetype,ethan-typhlosion,Ethan's Typhlosion,field,18,2793,0.00644468313641246
-0074,Frankfurt,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,field,18,2793,0.00644468313641246
 0074,Frankfurt,archetype,mega-chandelure-ex,Mega Chandelure,field,16,2793,0.005728607232366631
 0074,Frankfurt,archetype,greninja-ex,Greninja,field,15,2793,0.0053705692803437165
 0074,Frankfurt,archetype,hops-trevenant,Hop's Trevenant,field,14,2793,0.005012531328320802
+0074,Frankfurt,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,field,14,2793,0.005012531328320802
 0074,Frankfurt,archetype,mew-ex-30c,Mew Box,field,12,2793,0.004296455424274973
 0074,Frankfurt,archetype,mega-venusaur-ex,Mega Venusaur,field,12,2793,0.004296455424274973
 0074,Frankfurt,archetype,toxtricity-box,Toxtricity Box,field,11,2793,0.003938417472252059
@@ -644,9 +654,12 @@ tid,event,level,key,name,phase,count,n_phase,share
 0074,Frankfurt,archetype,metagross-cri,Metagross,field,4,2793,0.0014321518080916578
 0074,Frankfurt,archetype,doublade-por,Doublade,field,4,2793,0.0014321518080916578
 0074,Frankfurt,archetype,mega-darkrai-ex,Mega Darkrai,field,3,2793,0.0010741138560687433
+0074,Frankfurt,archetype,dragapult-alakazam,Dragapult Alakazam,field,3,2793,0.0010741138560687433
 0074,Frankfurt,archetype,rocket-spidops,Rocket's Spidops,field,3,2793,0.0010741138560687433
 0074,Frankfurt,archetype,joltik-box,Joltik Box,field,3,2793,0.0010741138560687433
 0074,Frankfurt,archetype,wailord-ex-pbl,Wailord,field,3,2793,0.0010741138560687433
+0074,Frankfurt,archetype,mega-absol-mega-audino,Absol Audino,field,2,2793,0.0007160759040458289
+0074,Frankfurt,archetype,igglybuff-30c,Igglybuff,field,2,2793,0.0007160759040458289
 0074,Frankfurt,archetype,yanmega-ex,Yanmega,field,2,2793,0.0007160759040458289
 0074,Frankfurt,archetype,mega-lopunny-ex,Mega Lopunny,field,2,2793,0.0007160759040458289
 0074,Frankfurt,archetype,archaludon-ex,Archaludon,field,2,2793,0.0007160759040458289
@@ -665,6 +678,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0074,Frankfurt,archetype,ogerpon-meganium,Ogerpon Meganium,field,1,2793,0.00035803795202291446
 0074,Frankfurt,archetype,okidogi-twm,Okidogi,field,1,2793,0.00035803795202291446
 0074,Frankfurt,archetype,flareon-ex,Flareon,field,1,2793,0.00035803795202291446
+0074,Frankfurt,archetype,alakazam-slowking,Alakazam Slowking,field,1,2793,0.00035803795202291446
 0074,Frankfurt,archetype,mega-froslass-ex,Mega Froslass,field,1,2793,0.00035803795202291446
 0074,Frankfurt,archetype,greninja-froslass,Greninja Froslass,field,1,2793,0.00035803795202291446
 0074,Frankfurt,archetype,cornerstone-mask-ogerpon-ex,Cornerstone Mask Ogerpon,field,1,2793,0.00035803795202291446
@@ -705,7 +719,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0074,Frankfurt,family,toucannon-pbl,Toucannon,day2,1,508,0.001968503937007874
 0074,Frankfurt,family,ceruledge-ex,Ceruledge,day2,1,508,0.001968503937007874
 0074,Frankfurt,family,stevens-metagross,Steven's Metagross,day2,1,508,0.001968503937007874
-0074,Frankfurt,family,other,Other,day2,1,508,0.001968503937007874
+0074,Frankfurt,family,mega-absol-mega-audino,Absol Audino,day2,1,508,0.001968503937007874
 0074,Frankfurt,family,mega-darkrai-ex,Mega Darkrai,day2,1,508,0.001968503937007874
 0074,Frankfurt,family,mega-venusaur-ex,Mega Venusaur,day2,1,508,0.001968503937007874
 0074,Frankfurt,family,mega-greninja-ex,Mega Greninja,day2,1,508,0.001968503937007874
@@ -750,7 +764,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0074,Frankfurt,archetype,toucannon-pbl,Toucannon,day2,1,508,0.001968503937007874
 0074,Frankfurt,archetype,ceruledge-ex,Ceruledge,day2,1,508,0.001968503937007874
 0074,Frankfurt,archetype,stevens-metagross,Steven's Metagross,day2,1,508,0.001968503937007874
-0074,Frankfurt,archetype,other,Other,day2,1,508,0.001968503937007874
+0074,Frankfurt,archetype,mega-absol-mega-audino,Absol Audino,day2,1,508,0.001968503937007874
 0074,Frankfurt,archetype,mega-darkrai-ex,Mega Darkrai,day2,1,508,0.001968503937007874
 0074,Frankfurt,archetype,mega-venusaur-ex,Mega Venusaur,day2,1,508,0.001968503937007874
 0074,Frankfurt,archetype,mega-greninja-ex,Mega Greninja,day2,1,508,0.001968503937007874
@@ -840,8 +854,8 @@ tid,event,level,key,name,phase,count,n_phase,share
 0075,Recife,family,mega-starmie-ex,Mega Starmie,field,13,1074,0.012104283054003724
 0075,Recife,family,rockets-honchkrow,Rocket's Honchkrow,field,12,1074,0.0111731843575419
 0075,Recife,family,rocket-mewtwo-ex,Rocket's Mewtwo,field,12,1074,0.0111731843575419
-0075,Recife,family,other,Other,field,8,1074,0.0074487895716946
 0075,Recife,family,mega-chandelure-ex,Mega Chandelure,field,7,1074,0.006517690875232775
+0075,Recife,family,other,Other,field,6,1074,0.00558659217877095
 0075,Recife,family,ceruledge-ex,Ceruledge,field,5,1074,0.004655493482309125
 0075,Recife,family,mew-ex-30c,Mew Box,field,5,1074,0.004655493482309125
 0075,Recife,family,greninja-ex,Greninja,field,5,1074,0.004655493482309125
@@ -857,21 +871,23 @@ tid,event,level,key,name,phase,count,n_phase,share
 0075,Recife,family,mega-greninja-ex,Mega Greninja,field,2,1074,0.00186219739292365
 0075,Recife,family,joltik-box,Joltik Box,field,2,1074,0.00186219739292365
 0075,Recife,family,lillie-clefairy,Lillie's Clefairy,field,2,1074,0.00186219739292365
-0075,Recife,family,mega-absol-box,Mega Absol Box,field,2,1074,0.00186219739292365
 0075,Recife,family,seaking-pre,Seaking Festival Lead,field,2,1074,0.00186219739292365
 0075,Recife,family,flareon-ex,Flareon,field,2,1074,0.00186219739292365
+0075,Recife,family,igglybuff-30c,Igglybuff,field,2,1074,0.00186219739292365
 0075,Recife,family,cinccino-ex,Cinccino,field,1,1074,0.000931098696461825
 0075,Recife,family,metagross-cri,Metagross,field,1,1074,0.000931098696461825
+0075,Recife,family,mega-absol-mega-audino,Absol Audino,field,1,1074,0.000931098696461825
 0075,Recife,family,mega-manectric-ex-meg,Mega Manectric,field,1,1074,0.000931098696461825
 0075,Recife,family,mega-darkrai-ex,Mega Darkrai,field,1,1074,0.000931098696461825
 0075,Recife,family,rocket-spidops,Rocket's Spidops,field,1,1074,0.000931098696461825
 0075,Recife,family,mega-feraligatr-ex,Mega Feraligatr,field,1,1074,0.000931098696461825
 0075,Recife,family,alolan-exeggutor-ex,Alolan Exeggutor ex,field,1,1074,0.000931098696461825
+0075,Recife,family,mega-absol-box,Mega Absol Box,field,1,1074,0.000931098696461825
 0075,Recife,family,mega-diancie-ex,Mega Diancie,field,1,1074,0.000931098696461825
 0075,Recife,family,bloodmoon-ursaluna-sfa,Bloodmoon Ursaluna,field,1,1074,0.000931098696461825
 0075,Recife,family,okidogi-twm,Okidogi,field,1,1074,0.000931098696461825
 0075,Recife,family,misty-gyarados,Misty's Gyarados,field,1,1074,0.000931098696461825
-0075,Recife,archetype,dragapult-ex,Dragapult,field,250,1074,0.23277467411545624
+0075,Recife,archetype,dragapult-ex,Dragapult,field,251,1074,0.23370577281191807
 0075,Recife,archetype,n-zoroark,N's Zoroark,field,79,1074,0.07355679702048418
 0075,Recife,archetype,alakazam-dudunsparce,Alakazam Dudunsparce,field,66,1074,0.061452513966480445
 0075,Recife,archetype,basic-box-m,Basic Box,field,63,1074,0.05865921787709497
@@ -894,34 +910,36 @@ tid,event,level,key,name,phase,count,n_phase,share
 0075,Recife,archetype,mega-lucario-ex,Mega Lucario,field,13,1074,0.012104283054003724
 0075,Recife,archetype,rockets-honchkrow,Rocket's Honchkrow,field,12,1074,0.0111731843575419
 0075,Recife,archetype,rocket-mewtwo-ex,Rocket's Mewtwo,field,12,1074,0.0111731843575419
-0075,Recife,archetype,other,Other,field,8,1074,0.0074487895716946
 0075,Recife,archetype,mega-chandelure-ex,Mega Chandelure,field,7,1074,0.006517690875232775
+0075,Recife,archetype,other,Other,field,6,1074,0.00558659217877095
 0075,Recife,archetype,starmie-froslass,Starmie Froslass,field,6,1074,0.00558659217877095
 0075,Recife,archetype,ceruledge-ex,Ceruledge,field,5,1074,0.004655493482309125
 0075,Recife,archetype,mew-ex-30c,Mew Box,field,5,1074,0.004655493482309125
 0075,Recife,archetype,mega-starmie-ex,Mega Starmie,field,5,1074,0.004655493482309125
 0075,Recife,archetype,greninja-ex,Greninja,field,5,1074,0.004655493482309125
-0075,Recife,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,field,5,1074,0.004655493482309125
 0075,Recife,archetype,ethan-typhlosion,Ethan's Typhlosion,field,5,1074,0.004655493482309125
 0075,Recife,archetype,mega-venusaur-ex,Mega Venusaur,field,4,1074,0.0037243947858473
 0075,Recife,archetype,toxtricity-pfl,Toxtricity,field,4,1074,0.0037243947858473
 0075,Recife,archetype,kangaskhan-bouffalant,Kangaskhan Bouffalant,field,3,1074,0.002793296089385475
 0075,Recife,archetype,stevens-metagross,Steven's Metagross,field,3,1074,0.002793296089385475
 0075,Recife,archetype,beedrill-ex-cri,Beedrill,field,3,1074,0.002793296089385475
+0075,Recife,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,field,3,1074,0.002793296089385475
 0075,Recife,archetype,hop-zacian,Hop's Zacian,field,3,1074,0.002793296089385475
 0075,Recife,archetype,ogerpon-meganium-arboliva,Ogerpon Meganium Arboliva,field,2,1074,0.00186219739292365
 0075,Recife,archetype,hops-trevenant,Hop's Trevenant,field,2,1074,0.00186219739292365
 0075,Recife,archetype,mega-dragonite-ex,Mega Dragonite,field,2,1074,0.00186219739292365
 0075,Recife,archetype,mega-greninja-ex,Mega Greninja,field,2,1074,0.00186219739292365
 0075,Recife,archetype,joltik-box,Joltik Box,field,2,1074,0.00186219739292365
-0075,Recife,archetype,mega-absol-box,Mega Absol Box,field,2,1074,0.00186219739292365
 0075,Recife,archetype,seaking-pre,Seaking Festival Lead,field,2,1074,0.00186219739292365
 0075,Recife,archetype,flareon-noctowl,Flareon Noctowl,field,2,1074,0.00186219739292365
 0075,Recife,archetype,starmie-dusknoir,Starmie Dusknoir,field,2,1074,0.00186219739292365
+0075,Recife,archetype,igglybuff-30c,Igglybuff,field,2,1074,0.00186219739292365
 0075,Recife,archetype,cinccino-ex,Cinccino,field,1,1074,0.000931098696461825
 0075,Recife,archetype,metagross-cri,Metagross,field,1,1074,0.000931098696461825
 0075,Recife,archetype,clefairy-ogerpon,Clefairy Ogerpon,field,1,1074,0.000931098696461825
+0075,Recife,archetype,mega-absol-mega-audino,Absol Audino,field,1,1074,0.000931098696461825
 0075,Recife,archetype,toxtricity-box,Toxtricity Box,field,1,1074,0.000931098696461825
+0075,Recife,archetype,dragapult-toucannon,Dragapult Toucannon,field,1,1074,0.000931098696461825
 0075,Recife,archetype,manectric-eelektrik,Manectric Eelektrik,field,1,1074,0.000931098696461825
 0075,Recife,archetype,mega-darkrai-ex,Mega Darkrai,field,1,1074,0.000931098696461825
 0075,Recife,archetype,rocket-spidops,Rocket's Spidops,field,1,1074,0.000931098696461825
@@ -929,6 +947,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0075,Recife,archetype,dragonite-eelektrik,Dragonite Eelektrik,field,1,1074,0.000931098696461825
 0075,Recife,archetype,mega-feraligatr-ex,Mega Feraligatr,field,1,1074,0.000931098696461825
 0075,Recife,archetype,alolan-exeggutor-ex,Alolan Exeggutor ex,field,1,1074,0.000931098696461825
+0075,Recife,archetype,mega-absol-box,Mega Absol Box,field,1,1074,0.000931098696461825
 0075,Recife,archetype,diancie-dusknoir,Diancie Dusknoir,field,1,1074,0.000931098696461825
 0075,Recife,archetype,lillie-clefairy,Lillie's Clefairy,field,1,1074,0.000931098696461825
 0075,Recife,archetype,ursaluna-lunatone,Ursaluna Lunatone,field,1,1074,0.000931098696461825
@@ -1058,9 +1077,9 @@ tid,event,level,key,name,phase,count,n_phase,share
 0075,Recife,archetype,slowking-scr,Slowking,top8,1,8,0.125
 0075,Recife,archetype,rockets-honchkrow,Rocket's Honchkrow,top8,1,8,0.125
 0076,Louisville,family,dragapult-ex,Dragapult,field,785,2927,0.26819268875982233
-0076,Louisville,family,alakazam-meg,Alakazam,field,244,2927,0.08336180389477281
-0076,Louisville,family,basic-box-m,Basic Box,field,223,2927,0.07618722241202597
-0076,Louisville,family,slowking-scr,Slowking,field,205,2927,0.0700375811411001
+0076,Louisville,family,alakazam-meg,Alakazam,field,246,2927,0.08404509736932013
+0076,Louisville,family,basic-box-m,Basic Box,field,226,2927,0.07721216262384695
+0076,Louisville,family,slowking-scr,Slowking,field,203,2927,0.06935428766655279
 0076,Louisville,family,n-zoroark,N's Zoroark,field,150,2927,0.05124701059104886
 0076,Louisville,family,mega-excadrill-ex,Mega Excadrill,field,147,2927,0.05022207037922788
 0076,Louisville,family,mega-lopunny-ex,Mega Lopunny,field,143,2927,0.04885548343013324
@@ -1072,8 +1091,8 @@ tid,event,level,key,name,phase,count,n_phase,share
 0076,Louisville,family,crustle-dri,Crustle,field,69,2927,0.023573624871882474
 0076,Louisville,family,rockets-honchkrow,Rocket's Honchkrow,field,61,2927,0.020840450973693202
 0076,Louisville,family,cynthia-garchomp-ex,Cynthia's Garchomp,field,43,2927,0.014690809702767338
-0076,Louisville,family,other,Other,field,28,2927,0.009566108643662453
 0076,Louisville,family,rocket-mewtwo-ex,Rocket's Mewtwo,field,27,2927,0.009224461906388794
+0076,Louisville,family,other,Other,field,26,2927,0.008882815169115136
 0076,Louisville,family,mega-greninja-ex,Mega Greninja,field,25,2927,0.008541168431841476
 0076,Louisville,family,raging-bolt-ex,Raging Bolt,field,24,2927,0.008199521694567818
 0076,Louisville,family,marnie-grimmsnarl-ex,Marnie's Grimmsnarl,field,19,2927,0.006491288008199521
@@ -1086,10 +1105,10 @@ tid,event,level,key,name,phase,count,n_phase,share
 0076,Louisville,family,toucannon-pbl,Toucannon,field,11,2927,0.0037581141100102495
 0076,Louisville,family,hops-trevenant,Hop's Trevenant,field,11,2927,0.0037581141100102495
 0076,Louisville,family,beedrill-ex-cri,Beedrill,field,11,2927,0.0037581141100102495
-0076,Louisville,family,kangaskhan-bouffalant,Kangaskhan Bouffalant,field,10,2927,0.0034164673727365906
 0076,Louisville,family,greninja-ex,Greninja,field,9,2927,0.0030748206354629312
 0076,Louisville,family,mega-venusaur-ex,Mega Venusaur,field,8,2927,0.0027331738981892723
 0076,Louisville,family,lillie-clefairy,Lillie's Clefairy,field,7,2927,0.0023915271609156134
+0076,Louisville,family,kangaskhan-bouffalant,Kangaskhan Bouffalant,field,7,2927,0.0023915271609156134
 0076,Louisville,family,cinccino-ex,Cinccino,field,6,2927,0.0020498804236419544
 0076,Louisville,family,toxtricity-pfl,Toxtricity,field,5,2927,0.0017082336863682953
 0076,Louisville,family,mega-absol-box,Mega Absol Box,field,5,2927,0.0017082336863682953
@@ -1120,12 +1139,14 @@ tid,event,level,key,name,phase,count,n_phase,share
 0076,Louisville,family,mega-diancie-ex,Mega Diancie,field,1,2927,0.00034164673727365904
 0076,Louisville,family,joltik-box,Joltik Box,field,1,2927,0.00034164673727365904
 0076,Louisville,family,blissey-ex,Blissey,field,1,2927,0.00034164673727365904
+0076,Louisville,family,relicanth-pbl,Relicanth,field,1,2927,0.00034164673727365904
 0076,Louisville,family,mega-abomasnow-ex,Mega Abomasnow,field,1,2927,0.00034164673727365904
 0076,Louisville,family,ogerpon-ex,Ogerpon,field,1,2927,0.00034164673727365904
+0076,Louisville,family,igglybuff-30c,Igglybuff,field,1,2927,0.00034164673727365904
 0076,Louisville,family,iron-thorns-ex,Iron Thorns,field,1,2927,0.00034164673727365904
 0076,Louisville,archetype,dragapult-ex,Dragapult,field,543,2927,0.18551417833959685
-0076,Louisville,archetype,basic-box-m,Basic Box,field,223,2927,0.07618722241202597
-0076,Louisville,archetype,slowking-scr,Slowking,field,205,2927,0.0700375811411001
+0076,Louisville,archetype,basic-box-m,Basic Box,field,226,2927,0.07721216262384695
+0076,Louisville,archetype,slowking-scr,Slowking,field,203,2927,0.06935428766655279
 0076,Louisville,archetype,alakazam-dudunsparce,Alakazam Dudunsparce,field,162,2927,0.05534677143833276
 0076,Louisville,archetype,n-zoroark,N's Zoroark,field,150,2927,0.05124701059104886
 0076,Louisville,archetype,mega-excadrill-ex,Mega Excadrill,field,147,2927,0.05022207037922788
@@ -1142,9 +1163,9 @@ tid,event,level,key,name,phase,count,n_phase,share
 0076,Louisville,archetype,lucario-hariyama,Lucario Hariyama,field,65,2927,0.022207037922787838
 0076,Louisville,archetype,rockets-honchkrow,Rocket's Honchkrow,field,61,2927,0.020840450973693202
 0076,Louisville,archetype,cynthia-garchomp-ex,Cynthia's Garchomp,field,43,2927,0.014690809702767338
-0076,Louisville,archetype,other,Other,field,28,2927,0.009566108643662453
 0076,Louisville,archetype,mega-lucario-ex,Mega Lucario,field,27,2927,0.009224461906388794
 0076,Louisville,archetype,rocket-mewtwo-ex,Rocket's Mewtwo,field,27,2927,0.009224461906388794
+0076,Louisville,archetype,other,Other,field,26,2927,0.008882815169115136
 0076,Louisville,archetype,mega-greninja-ex,Mega Greninja,field,25,2927,0.008541168431841476
 0076,Louisville,archetype,raging-bolt-ogerpon,Raging Bolt Ogerpon,field,24,2927,0.008199521694567818
 0076,Louisville,archetype,ogerpon-meganium-arboliva,Ogerpon Meganium Arboliva,field,21,2927,0.00717458148274684
@@ -1152,16 +1173,16 @@ tid,event,level,key,name,phase,count,n_phase,share
 0076,Louisville,archetype,mew-ex-30c,Mew Box,field,18,2927,0.0061496412709258624
 0076,Louisville,archetype,ethan-typhlosion,Ethan's Typhlosion,field,18,2927,0.0061496412709258624
 0076,Louisville,archetype,ceruledge-ex,Ceruledge,field,18,2927,0.0061496412709258624
-0076,Louisville,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,field,15,2927,0.005124701059104886
 0076,Louisville,archetype,seaking-pre,Seaking Festival Lead,field,14,2927,0.004783054321831227
 0076,Louisville,archetype,mega-chandelure-ex,Mega Chandelure,field,13,2927,0.004441407584557568
+0076,Louisville,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,field,12,2927,0.004099760847283909
 0076,Louisville,archetype,toucannon-pbl,Toucannon,field,11,2927,0.0037581141100102495
 0076,Louisville,archetype,mega-starmie-ex,Mega Starmie,field,11,2927,0.0037581141100102495
 0076,Louisville,archetype,hops-trevenant,Hop's Trevenant,field,11,2927,0.0037581141100102495
 0076,Louisville,archetype,beedrill-ex-cri,Beedrill,field,11,2927,0.0037581141100102495
-0076,Louisville,archetype,kangaskhan-bouffalant,Kangaskhan Bouffalant,field,10,2927,0.0034164673727365906
 0076,Louisville,archetype,greninja-ex,Greninja,field,9,2927,0.0030748206354629312
 0076,Louisville,archetype,mega-venusaur-ex,Mega Venusaur,field,8,2927,0.0027331738981892723
+0076,Louisville,archetype,kangaskhan-bouffalant,Kangaskhan Bouffalant,field,7,2927,0.0023915271609156134
 0076,Louisville,archetype,clefairy-ogerpon,Clefairy Ogerpon,field,6,2927,0.0020498804236419544
 0076,Louisville,archetype,starmie-froslass,Starmie Froslass,field,6,2927,0.0020498804236419544
 0076,Louisville,archetype,cinccino-ex,Cinccino,field,6,2927,0.0020498804236419544
@@ -1174,7 +1195,9 @@ tid,event,level,key,name,phase,count,n_phase,share
 0076,Louisville,archetype,ogerpon-meganium,Ogerpon Meganium,field,3,2927,0.0010249402118209772
 0076,Louisville,archetype,stevens-metagross,Steven's Metagross,field,3,2927,0.0010249402118209772
 0076,Louisville,archetype,alakazam-meg,Alakazam,field,3,2927,0.0010249402118209772
+0076,Louisville,archetype,dragapult-alakazam,Dragapult Alakazam,field,2,2927,0.0006832934745473181
 0076,Louisville,archetype,flareon-noctowl,Flareon Noctowl,field,2,2927,0.0006832934745473181
+0076,Louisville,archetype,alakazam-slowking,Alakazam Slowking,field,2,2927,0.0006832934745473181
 0076,Louisville,archetype,hop-zacian,Hop's Zacian,field,2,2927,0.0006832934745473181
 0076,Louisville,archetype,rocket-spidops,Rocket's Spidops,field,2,2927,0.0006832934745473181
 0076,Louisville,archetype,archaludon-dudunsparce,Archaludon Dudunsparce,field,2,2927,0.0006832934745473181
@@ -1199,16 +1222,19 @@ tid,event,level,key,name,phase,count,n_phase,share
 0076,Louisville,archetype,diancie-dusknoir,Diancie Dusknoir,field,1,2927,0.00034164673727365904
 0076,Louisville,archetype,joltik-box,Joltik Box,field,1,2927,0.00034164673727365904
 0076,Louisville,archetype,blissey-ex,Blissey,field,1,2927,0.00034164673727365904
+0076,Louisville,archetype,relicanth-pbl,Relicanth,field,1,2927,0.00034164673727365904
 0076,Louisville,archetype,mega-abomasnow-ex,Mega Abomasnow,field,1,2927,0.00034164673727365904
 0076,Louisville,archetype,blaziken-zoroark,Blaziken Zoroark,field,1,2927,0.00034164673727365904
 0076,Louisville,archetype,ogerpon-ex,Ogerpon,field,1,2927,0.00034164673727365904
+0076,Louisville,archetype,igglybuff-30c,Igglybuff,field,1,2927,0.00034164673727365904
 0076,Louisville,archetype,blaziken-ex-jtg,Blaziken,field,1,2927,0.00034164673727365904
 0076,Louisville,archetype,iron-thorns-ex,Iron Thorns,field,1,2927,0.00034164673727365904
 0076,Louisville,archetype,lillie-clefairy,Lillie's Clefairy,field,1,2927,0.00034164673727365904
+0076,Louisville,archetype,dragapult-toucannon,Dragapult Toucannon,field,1,2927,0.00034164673727365904
 0076,Louisville,family,dragapult-ex,Dragapult,day2,186,548,0.33941605839416056
-0076,Louisville,family,slowking-scr,Slowking,day2,46,548,0.08394160583941605
-0076,Louisville,family,basic-box-m,Basic Box,day2,43,548,0.07846715328467153
-0076,Louisville,family,alakazam-meg,Alakazam,day2,42,548,0.07664233576642336
+0076,Louisville,family,slowking-scr,Slowking,day2,45,548,0.08211678832116788
+0076,Louisville,family,basic-box-m,Basic Box,day2,44,548,0.08029197080291971
+0076,Louisville,family,alakazam-meg,Alakazam,day2,43,548,0.07846715328467153
 0076,Louisville,family,n-zoroark,N's Zoroark,day2,33,548,0.060218978102189784
 0076,Louisville,family,dhelmise-pbl,Dhelmise,day2,22,548,0.040145985401459854
 0076,Louisville,family,ogerpon-meganium,Ogerpon Meganium,day2,22,548,0.040145985401459854
@@ -1226,7 +1252,6 @@ tid,event,level,key,name,phase,count,n_phase,share
 0076,Louisville,family,ceruledge-ex,Ceruledge,day2,3,548,0.005474452554744526
 0076,Louisville,family,hops-trevenant,Hop's Trevenant,day2,2,548,0.0036496350364963502
 0076,Louisville,family,lillie-clefairy,Lillie's Clefairy,day2,2,548,0.0036496350364963502
-0076,Louisville,family,kangaskhan-bouffalant,Kangaskhan Bouffalant,day2,2,548,0.0036496350364963502
 0076,Louisville,family,rocket-mewtwo-ex,Rocket's Mewtwo,day2,2,548,0.0036496350364963502
 0076,Louisville,family,toucannon-pbl,Toucannon,day2,1,548,0.0018248175182481751
 0076,Louisville,family,raging-bolt-ex,Raging Bolt,day2,1,548,0.0018248175182481751
@@ -1240,11 +1265,12 @@ tid,event,level,key,name,phase,count,n_phase,share
 0076,Louisville,family,ethan-typhlosion,Ethan's Typhlosion,day2,1,548,0.0018248175182481751
 0076,Louisville,family,mega-greninja-ex,Mega Greninja,day2,1,548,0.0018248175182481751
 0076,Louisville,family,other,Other,day2,1,548,0.0018248175182481751
+0076,Louisville,family,kangaskhan-bouffalant,Kangaskhan Bouffalant,day2,1,548,0.0018248175182481751
 0076,Louisville,family,metagross-cri,Metagross,day2,1,548,0.0018248175182481751
 0076,Louisville,family,mega-manectric-ex-meg,Mega Manectric,day2,1,548,0.0018248175182481751
-0076,Louisville,archetype,dragapult-ex,Dragapult,day2,141,548,0.2572992700729927
-0076,Louisville,archetype,slowking-scr,Slowking,day2,46,548,0.08394160583941605
-0076,Louisville,archetype,basic-box-m,Basic Box,day2,43,548,0.07846715328467153
+0076,Louisville,archetype,dragapult-ex,Dragapult,day2,140,548,0.25547445255474455
+0076,Louisville,archetype,slowking-scr,Slowking,day2,45,548,0.08211678832116788
+0076,Louisville,archetype,basic-box-m,Basic Box,day2,44,548,0.08029197080291971
 0076,Louisville,archetype,n-zoroark,N's Zoroark,day2,33,548,0.060218978102189784
 0076,Louisville,archetype,dragapult-blaziken,Dragapult Blaziken,day2,28,548,0.051094890510948905
 0076,Louisville,archetype,alakazam-dudunsparce,Alakazam Dudunsparce,day2,26,548,0.04744525547445255
@@ -1268,8 +1294,8 @@ tid,event,level,key,name,phase,count,n_phase,share
 0076,Louisville,archetype,ceruledge-ex,Ceruledge,day2,3,548,0.005474452554744526
 0076,Louisville,archetype,hops-trevenant,Hop's Trevenant,day2,2,548,0.0036496350364963502
 0076,Louisville,archetype,clefairy-ogerpon,Clefairy Ogerpon,day2,2,548,0.0036496350364963502
-0076,Louisville,archetype,kangaskhan-bouffalant,Kangaskhan Bouffalant,day2,2,548,0.0036496350364963502
 0076,Louisville,archetype,rocket-mewtwo-ex,Rocket's Mewtwo,day2,2,548,0.0036496350364963502
+0076,Louisville,archetype,dragapult-alakazam,Dragapult Alakazam,day2,1,548,0.0018248175182481751
 0076,Louisville,archetype,toucannon-pbl,Toucannon,day2,1,548,0.0018248175182481751
 0076,Louisville,archetype,raging-bolt-ogerpon,Raging Bolt Ogerpon,day2,1,548,0.0018248175182481751
 0076,Louisville,archetype,mega-starmie-ex,Mega Starmie,day2,1,548,0.0018248175182481751
@@ -1282,7 +1308,9 @@ tid,event,level,key,name,phase,count,n_phase,share
 0076,Louisville,archetype,beedrill-ex-cri,Beedrill,day2,1,548,0.0018248175182481751
 0076,Louisville,archetype,ethan-typhlosion,Ethan's Typhlosion,day2,1,548,0.0018248175182481751
 0076,Louisville,archetype,mega-greninja-ex,Mega Greninja,day2,1,548,0.0018248175182481751
+0076,Louisville,archetype,alakazam-slowking,Alakazam Slowking,day2,1,548,0.0018248175182481751
 0076,Louisville,archetype,other,Other,day2,1,548,0.0018248175182481751
+0076,Louisville,archetype,kangaskhan-bouffalant,Kangaskhan Bouffalant,day2,1,548,0.0018248175182481751
 0076,Louisville,archetype,metagross-cri,Metagross,day2,1,548,0.0018248175182481751
 0076,Louisville,archetype,manectric-eelektrik,Manectric Eelektrik,day2,1,548,0.0018248175182481751
 0076,Louisville,family,dragapult-ex,Dragapult,top64,32,64,0.5
@@ -1300,7 +1328,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0076,Louisville,family,toucannon-pbl,Toucannon,top64,1,64,0.015625
 0076,Louisville,family,raging-bolt-ex,Raging Bolt,top64,1,64,0.015625
 0076,Louisville,family,rockets-honchkrow,Rocket's Honchkrow,top64,1,64,0.015625
-0076,Louisville,archetype,dragapult-ex,Dragapult,top64,28,64,0.4375
+0076,Louisville,archetype,dragapult-ex,Dragapult,top64,27,64,0.421875
 0076,Louisville,archetype,dhelmise-pbl,Dhelmise,top64,5,64,0.078125
 0076,Louisville,archetype,basic-box-m,Basic Box,top64,4,64,0.0625
 0076,Louisville,archetype,dragapult-blaziken,Dragapult Blaziken,top64,3,64,0.046875
@@ -1313,6 +1341,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0076,Louisville,archetype,mega-excadrill-ex,Mega Excadrill,top64,2,64,0.03125
 0076,Louisville,archetype,mew-ex-30c,Mew Box,top64,1,64,0.015625
 0076,Louisville,archetype,alakazam-dusknoir,Alakazam Dusknoir,top64,1,64,0.015625
+0076,Louisville,archetype,dragapult-alakazam,Dragapult Alakazam,top64,1,64,0.015625
 0076,Louisville,archetype,crustle-dri,Crustle,top64,1,64,0.015625
 0076,Louisville,archetype,dragapult-dusknoir,Dragapult Dusknoir,top64,1,64,0.015625
 0076,Louisville,archetype,toucannon-pbl,Toucannon,top64,1,64,0.015625
@@ -1351,7 +1380,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0077,Nice,family,dragapult-ex,Dragapult,field,679,2336,0.2906678082191781
 0077,Nice,family,alakazam-meg,Alakazam,field,171,2336,0.07320205479452055
 0077,Nice,family,slowking-scr,Slowking,field,170,2336,0.07277397260273973
-0077,Nice,family,basic-box-m,Basic Box,field,163,2336,0.06977739726027397
+0077,Nice,family,basic-box-m,Basic Box,field,166,2336,0.07106164383561644
 0077,Nice,family,dhelmise-pbl,Dhelmise,field,128,2336,0.0547945205479452
 0077,Nice,family,festival-lead,Festival Lead,field,122,2336,0.052226027397260275
 0077,Nice,family,n-zoroark,N's Zoroark,field,115,2336,0.04922945205479452
@@ -1362,8 +1391,8 @@ tid,event,level,key,name,phase,count,n_phase,share
 0077,Nice,family,mega-sharpedo-ex,Mega Sharpedo,field,56,2336,0.023972602739726026
 0077,Nice,family,crustle-dri,Crustle,field,39,2336,0.016695205479452056
 0077,Nice,family,rockets-honchkrow,Rocket's Honchkrow,field,33,2336,0.014126712328767123
-0077,Nice,family,other,Other,field,28,2336,0.011986301369863013
 0077,Nice,family,cynthia-garchomp-ex,Cynthia's Garchomp,field,27,2336,0.011558219178082191
+0077,Nice,family,other,Other,field,24,2336,0.010273972602739725
 0077,Nice,family,seaking-pre,Seaking Festival Lead,field,20,2336,0.008561643835616438
 0077,Nice,family,mew-ex-30c,Mew Box,field,17,2336,0.007277397260273972
 0077,Nice,family,rocket-mewtwo-ex,Rocket's Mewtwo,field,16,2336,0.00684931506849315
@@ -1382,7 +1411,6 @@ tid,event,level,key,name,phase,count,n_phase,share
 0077,Nice,family,beedrill-ex-cri,Beedrill,field,6,2336,0.0025684931506849314
 0077,Nice,family,mega-venusaur-ex,Mega Venusaur,field,6,2336,0.0025684931506849314
 0077,Nice,family,archaludon-ex,Archaludon,field,5,2336,0.0021404109589041095
-0077,Nice,family,kangaskhan-bouffalant,Kangaskhan Bouffalant,field,5,2336,0.0021404109589041095
 0077,Nice,family,lillie-clefairy,Lillie's Clefairy,field,5,2336,0.0021404109589041095
 0077,Nice,family,tera-box,Tera Box,field,5,2336,0.0021404109589041095
 0077,Nice,family,stevens-metagross,Steven's Metagross,field,4,2336,0.0017123287671232876
@@ -1395,13 +1423,17 @@ tid,event,level,key,name,phase,count,n_phase,share
 0077,Nice,family,rocket-spidops,Rocket's Spidops,field,2,2336,0.0008561643835616438
 0077,Nice,family,hydrapple-ex,Hydrapple,field,2,2336,0.0008561643835616438
 0077,Nice,family,mega-dragonite-ex,Mega Dragonite,field,2,2336,0.0008561643835616438
+0077,Nice,family,kangaskhan-bouffalant,Kangaskhan Bouffalant,field,2,2336,0.0008561643835616438
+0077,Nice,family,igglybuff-30c,Igglybuff,field,2,2336,0.0008561643835616438
 0077,Nice,family,hydreigon-ex,Hydreigon,field,2,2336,0.0008561643835616438
+0077,Nice,family,mega-absol-mega-audino,Absol Audino,field,1,2336,0.0004280821917808219
 0077,Nice,family,yanmega-ex,Yanmega,field,1,2336,0.0004280821917808219
 0077,Nice,family,hop-zacian,Hop's Zacian,field,1,2336,0.0004280821917808219
 0077,Nice,family,palafin-ex,Palafin,field,1,2336,0.0004280821917808219
 0077,Nice,family,mega-darkrai-ex,Mega Darkrai,field,1,2336,0.0004280821917808219
 0077,Nice,family,azumarill-ssp,Azumarill,field,1,2336,0.0004280821917808219
 0077,Nice,family,doublade-por,Doublade,field,1,2336,0.0004280821917808219
+0077,Nice,family,relicanth-pbl,Relicanth,field,1,2336,0.0004280821917808219
 0077,Nice,family,mega-camerupt-ex,Mega Camerupt,field,1,2336,0.0004280821917808219
 0077,Nice,family,flareon-ex,Flareon,field,1,2336,0.0004280821917808219
 0077,Nice,family,froslass-munkidori,Froslass Munkidori,field,1,2336,0.0004280821917808219
@@ -1410,9 +1442,9 @@ tid,event,level,key,name,phase,count,n_phase,share
 0077,Nice,family,mimikyu-ogerpon,Mimikyu Ogerpon,field,1,2336,0.0004280821917808219
 0077,Nice,family,paldean-tauros-pfl,Paldean Tauros,field,1,2336,0.0004280821917808219
 0077,Nice,family,gengar-ex,Gengar,field,1,2336,0.0004280821917808219
-0077,Nice,archetype,dragapult-ex,Dragapult,field,459,2336,0.19648972602739725
+0077,Nice,archetype,dragapult-ex,Dragapult,field,461,2336,0.1973458904109589
 0077,Nice,archetype,slowking-scr,Slowking,field,170,2336,0.07277397260273973
-0077,Nice,archetype,basic-box-m,Basic Box,field,163,2336,0.06977739726027397
+0077,Nice,archetype,basic-box-m,Basic Box,field,166,2336,0.07106164383561644
 0077,Nice,archetype,dhelmise-pbl,Dhelmise,field,128,2336,0.0547945205479452
 0077,Nice,archetype,festival-lead,Festival Lead,field,122,2336,0.052226027397260275
 0077,Nice,archetype,dragapult-blaziken,Dragapult Blaziken,field,116,2336,0.04965753424657534
@@ -1428,8 +1460,8 @@ tid,event,level,key,name,phase,count,n_phase,share
 0077,Nice,archetype,lopunny-dudunsparce,Lopunny Dudunsparce,field,41,2336,0.0175513698630137
 0077,Nice,archetype,crustle-dri,Crustle,field,39,2336,0.016695205479452056
 0077,Nice,archetype,rockets-honchkrow,Rocket's Honchkrow,field,33,2336,0.014126712328767123
-0077,Nice,archetype,other,Other,field,28,2336,0.011986301369863013
 0077,Nice,archetype,cynthia-garchomp-ex,Cynthia's Garchomp,field,27,2336,0.011558219178082191
+0077,Nice,archetype,other,Other,field,24,2336,0.010273972602739725
 0077,Nice,archetype,mega-lucario-ex,Mega Lucario,field,23,2336,0.009845890410958904
 0077,Nice,archetype,ogerpon-meganium-arboliva,Ogerpon Meganium Arboliva,field,21,2336,0.00898972602739726
 0077,Nice,archetype,seaking-pre,Seaking Festival Lead,field,20,2336,0.008561643835616438
@@ -1441,17 +1473,16 @@ tid,event,level,key,name,phase,count,n_phase,share
 0077,Nice,archetype,mega-chandelure-ex,Mega Chandelure,field,11,2336,0.004708904109589041
 0077,Nice,archetype,ethan-typhlosion,Ethan's Typhlosion,field,11,2336,0.004708904109589041
 0077,Nice,archetype,greninja-ex,Greninja,field,10,2336,0.004280821917808219
-0077,Nice,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,field,9,2336,0.003852739726027397
 0077,Nice,archetype,hops-trevenant,Hop's Trevenant,field,9,2336,0.003852739726027397
 0077,Nice,archetype,mega-starmie-ex,Mega Starmie,field,8,2336,0.003424657534246575
 0077,Nice,archetype,toucannon-pbl,Toucannon,field,8,2336,0.003424657534246575
 0077,Nice,archetype,ceruledge-ex,Ceruledge,field,8,2336,0.003424657534246575
+0077,Nice,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,field,7,2336,0.0029965753424657533
 0077,Nice,archetype,mega-absol-box,Mega Absol Box,field,7,2336,0.0029965753424657533
 0077,Nice,archetype,beedrill-ex-cri,Beedrill,field,6,2336,0.0025684931506849314
 0077,Nice,archetype,mega-venusaur-ex,Mega Venusaur,field,6,2336,0.0025684931506849314
 0077,Nice,archetype,alakazam-meg,Alakazam,field,6,2336,0.0025684931506849314
 0077,Nice,archetype,toxtricity-box,Toxtricity Box,field,5,2336,0.0021404109589041095
-0077,Nice,archetype,kangaskhan-bouffalant,Kangaskhan Bouffalant,field,5,2336,0.0021404109589041095
 0077,Nice,archetype,tera-box,Tera Box,field,5,2336,0.0021404109589041095
 0077,Nice,archetype,stevens-metagross,Steven's Metagross,field,4,2336,0.0017123287671232876
 0077,Nice,archetype,starmie-dusknoir,Starmie Dusknoir,field,4,2336,0.0017123287671232876
@@ -1469,8 +1500,11 @@ tid,event,level,key,name,phase,count,n_phase,share
 0077,Nice,archetype,mega-lopunny-ex,Mega Lopunny,field,2,2336,0.0008561643835616438
 0077,Nice,archetype,mega-dragonite-ex,Mega Dragonite,field,2,2336,0.0008561643835616438
 0077,Nice,archetype,lillie-clefairy,Lillie's Clefairy,field,2,2336,0.0008561643835616438
+0077,Nice,archetype,kangaskhan-bouffalant,Kangaskhan Bouffalant,field,2,2336,0.0008561643835616438
+0077,Nice,archetype,igglybuff-30c,Igglybuff,field,2,2336,0.0008561643835616438
 0077,Nice,archetype,hydreigon-ex,Hydreigon,field,2,2336,0.0008561643835616438
 0077,Nice,archetype,mega-froslass-dudunsparce,Froslass Dudunsparce,field,2,2336,0.0008561643835616438
+0077,Nice,archetype,mega-absol-mega-audino,Absol Audino,field,1,2336,0.0004280821917808219
 0077,Nice,archetype,archaludon-zoroark,Archaludon Zoroark,field,1,2336,0.0004280821917808219
 0077,Nice,archetype,yanmega-ex,Yanmega,field,1,2336,0.0004280821917808219
 0077,Nice,archetype,hop-zacian,Hop's Zacian,field,1,2336,0.0004280821917808219
@@ -1479,6 +1513,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0077,Nice,archetype,azumarill-ssp,Azumarill,field,1,2336,0.0004280821917808219
 0077,Nice,archetype,marnie-grimmsnarl-ex,Marnie's Grimmsnarl,field,1,2336,0.0004280821917808219
 0077,Nice,archetype,doublade-por,Doublade,field,1,2336,0.0004280821917808219
+0077,Nice,archetype,relicanth-pbl,Relicanth,field,1,2336,0.0004280821917808219
 0077,Nice,archetype,mega-froslass-ex,Mega Froslass,field,1,2336,0.0004280821917808219
 0077,Nice,archetype,mega-camerupt-ex,Mega Camerupt,field,1,2336,0.0004280821917808219
 0077,Nice,archetype,flareon-ex,Flareon,field,1,2336,0.0004280821917808219
@@ -1506,9 +1541,9 @@ tid,event,level,key,name,phase,count,n_phase,share
 0077,Nice,family,mew-ex-30c,Mew Box,day2,6,429,0.013986013986013986
 0077,Nice,family,cynthia-garchomp-ex,Cynthia's Garchomp,day2,4,429,0.009324009324009324
 0077,Nice,family,rockets-honchkrow,Rocket's Honchkrow,day2,4,429,0.009324009324009324
-0077,Nice,family,other,Other,day2,2,429,0.004662004662004662
 0077,Nice,family,greninja-ex,Greninja,day2,2,429,0.004662004662004662
 0077,Nice,family,archaludon-ex,Archaludon,day2,2,429,0.004662004662004662
+0077,Nice,family,mega-absol-mega-audino,Absol Audino,day2,1,429,0.002331002331002331
 0077,Nice,family,hops-trevenant,Hop's Trevenant,day2,1,429,0.002331002331002331
 0077,Nice,family,rocket-mewtwo-ex,Rocket's Mewtwo,day2,1,429,0.002331002331002331
 0077,Nice,family,marnie-grimmsnarl-ex,Marnie's Grimmsnarl,day2,1,429,0.002331002331002331
@@ -1519,9 +1554,10 @@ tid,event,level,key,name,phase,count,n_phase,share
 0077,Nice,family,mega-chandelure-ex,Mega Chandelure,day2,1,429,0.002331002331002331
 0077,Nice,family,mega-starmie-ex,Mega Starmie,day2,1,429,0.002331002331002331
 0077,Nice,family,mega-manectric-ex-meg,Mega Manectric,day2,1,429,0.002331002331002331
+0077,Nice,family,other,Other,day2,1,429,0.002331002331002331
 0077,Nice,family,mega-absol-box,Mega Absol Box,day2,1,429,0.002331002331002331
 0077,Nice,family,yanmega-ex,Yanmega,day2,1,429,0.002331002331002331
-0077,Nice,archetype,dragapult-ex,Dragapult,day2,109,429,0.2540792540792541
+0077,Nice,archetype,dragapult-ex,Dragapult,day2,110,429,0.2564102564102564
 0077,Nice,archetype,basic-box-m,Basic Box,day2,42,429,0.0979020979020979
 0077,Nice,archetype,festival-lead,Festival Lead,day2,31,429,0.07226107226107226
 0077,Nice,archetype,n-zoroark,N's Zoroark,day2,31,429,0.07226107226107226
@@ -1543,9 +1579,9 @@ tid,event,level,key,name,phase,count,n_phase,share
 0077,Nice,archetype,cynthia-garchomp-ex,Cynthia's Garchomp,day2,4,429,0.009324009324009324
 0077,Nice,archetype,rockets-honchkrow,Rocket's Honchkrow,day2,4,429,0.009324009324009324
 0077,Nice,archetype,lopunny-dusknoir,Lopunny Dusknoir,day2,3,429,0.006993006993006993
-0077,Nice,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,day2,2,429,0.004662004662004662
-0077,Nice,archetype,other,Other,day2,2,429,0.004662004662004662
 0077,Nice,archetype,greninja-ex,Greninja,day2,2,429,0.004662004662004662
+0077,Nice,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,day2,1,429,0.002331002331002331
+0077,Nice,archetype,mega-absol-mega-audino,Absol Audino,day2,1,429,0.002331002331002331
 0077,Nice,archetype,hops-trevenant,Hop's Trevenant,day2,1,429,0.002331002331002331
 0077,Nice,archetype,rocket-mewtwo-ex,Rocket's Mewtwo,day2,1,429,0.002331002331002331
 0077,Nice,archetype,grimmsnarl-froslass,Grimmsnarl Froslass,day2,1,429,0.002331002331002331
@@ -1559,6 +1595,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0077,Nice,archetype,archaludon-dudunsparce,Archaludon Dudunsparce,day2,1,429,0.002331002331002331
 0077,Nice,archetype,starmie-dusknoir,Starmie Dusknoir,day2,1,429,0.002331002331002331
 0077,Nice,archetype,manectric-eelektrik,Manectric Eelektrik,day2,1,429,0.002331002331002331
+0077,Nice,archetype,other,Other,day2,1,429,0.002331002331002331
 0077,Nice,archetype,mega-absol-box,Mega Absol Box,day2,1,429,0.002331002331002331
 0077,Nice,archetype,yanmega-ex,Yanmega,day2,1,429,0.002331002331002331
 0077,Nice,family,dragapult-ex,Dragapult,top64,29,64,0.453125
@@ -1570,7 +1607,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0077,Nice,family,ogerpon-meganium,Ogerpon Meganium,top64,3,64,0.046875
 0077,Nice,family,alakazam-meg,Alakazam,top64,3,64,0.046875
 0077,Nice,family,seaking-pre,Seaking Festival Lead,top64,2,64,0.03125
-0077,Nice,family,other,Other,top64,1,64,0.015625
+0077,Nice,family,mega-absol-mega-audino,Absol Audino,top64,1,64,0.015625
 0077,Nice,family,mega-sharpedo-ex,Mega Sharpedo,top64,1,64,0.015625
 0077,Nice,family,mega-lucario-ex,Mega Lucario,top64,1,64,0.015625
 0077,Nice,archetype,dragapult-ex,Dragapult,top64,22,64,0.34375
@@ -1585,7 +1622,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0077,Nice,archetype,seaking-pre,Seaking Festival Lead,top64,2,64,0.03125
 0077,Nice,archetype,alakazam-dusknoir,Alakazam Dusknoir,top64,2,64,0.03125
 0077,Nice,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,top64,1,64,0.015625
-0077,Nice,archetype,other,Other,top64,1,64,0.015625
+0077,Nice,archetype,mega-absol-mega-audino,Absol Audino,top64,1,64,0.015625
 0077,Nice,archetype,alakazam-dudunsparce,Alakazam Dudunsparce,top64,1,64,0.015625
 0077,Nice,archetype,sharpedo-toxtricity,Sharpedo Toxtricity,top64,1,64,0.015625
 0077,Nice,archetype,lucario-hariyama,Lucario Hariyama,top64,1,64,0.015625
@@ -1594,7 +1631,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0077,Nice,family,ogerpon-meganium,Ogerpon Meganium,top16,2,16,0.125
 0077,Nice,family,dhelmise-pbl,Dhelmise,top16,1,16,0.0625
 0077,Nice,family,seaking-pre,Seaking Festival Lead,top16,1,16,0.0625
-0077,Nice,family,other,Other,top16,1,16,0.0625
+0077,Nice,family,mega-absol-mega-audino,Absol Audino,top16,1,16,0.0625
 0077,Nice,family,slowking-scr,Slowking,top16,1,16,0.0625
 0077,Nice,family,alakazam-meg,Alakazam,top16,1,16,0.0625
 0077,Nice,family,festival-lead,Festival Lead,top16,1,16,0.0625
@@ -1604,7 +1641,7 @@ tid,event,level,key,name,phase,count,n_phase,share
 0077,Nice,archetype,dhelmise-pbl,Dhelmise,top16,1,16,0.0625
 0077,Nice,archetype,seaking-pre,Seaking Festival Lead,top16,1,16,0.0625
 0077,Nice,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,top16,1,16,0.0625
-0077,Nice,archetype,other,Other,top16,1,16,0.0625
+0077,Nice,archetype,mega-absol-mega-audino,Absol Audino,top16,1,16,0.0625
 0077,Nice,archetype,slowking-scr,Slowking,top16,1,16,0.0625
 0077,Nice,archetype,alakazam-dusknoir,Alakazam Dusknoir,top16,1,16,0.0625
 0077,Nice,archetype,festival-lead,Festival Lead,top16,1,16,0.0625
@@ -1613,14 +1650,14 @@ tid,event,level,key,name,phase,count,n_phase,share
 0077,Nice,family,basic-box-m,Basic Box,top8,1,8,0.125
 0077,Nice,family,dhelmise-pbl,Dhelmise,top8,1,8,0.125
 0077,Nice,family,seaking-pre,Seaking Festival Lead,top8,1,8,0.125
-0077,Nice,family,other,Other,top8,1,8,0.125
+0077,Nice,family,mega-absol-mega-audino,Absol Audino,top8,1,8,0.125
 0077,Nice,archetype,ogerpon-meganium-hydrapple,Ogerpon Meganium Hydrapple,top8,2,8,0.25
 0077,Nice,archetype,basic-box-m,Basic Box,top8,1,8,0.125
 0077,Nice,archetype,dhelmise-pbl,Dhelmise,top8,1,8,0.125
 0077,Nice,archetype,seaking-pre,Seaking Festival Lead,top8,1,8,0.125
 0077,Nice,archetype,dragapult-ex,Dragapult,top8,1,8,0.125
 0077,Nice,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,top8,1,8,0.125
-0077,Nice,archetype,other,Other,top8,1,8,0.125
+0077,Nice,archetype,mega-absol-mega-audino,Absol Audino,top8,1,8,0.125
 0078,Puebla,family,dragapult-ex,Dragapult,field,678,2234,0.3034914950760967
 0078,Puebla,family,basic-box-m,Basic Box,field,172,2234,0.07699194270367055
 0078,Puebla,family,alakazam-meg,Alakazam,field,171,2234,0.076544315129812
@@ -3238,10 +3275,10 @@ tid,event,level,key,name,phase,count,n_phase,share
 0083,Las Vegas,archetype,dragapult-ex,Dragapult,top8,1,8,0.125
 0083,Las Vegas,archetype,mega-rayquaza-ex,Mega Rayquaza,top8,1,8,0.125
 rest,Other events,family,dragapult-ex,Dragapult,field,6714,24076,0.27886692141551755
-rest,Other events,family,basic-box-m,Basic Box,field,1716,24076,0.07127429805615551
-rest,Other events,family,alakazam-meg,Alakazam,field,1631,24076,0.06774381126432963
+rest,Other events,family,basic-box-m,Basic Box,field,1722,24076,0.07152350888851969
+rest,Other events,family,alakazam-meg,Alakazam,field,1634,24076,0.06786841668051172
 rest,Other events,family,n-zoroark,N's Zoroark,field,1583,24076,0.06575012460541618
-rest,Other events,family,slowking-scr,Slowking,field,1463,24076,0.06076590795813258
+rest,Other events,family,slowking-scr,Slowking,field,1460,24076,0.06064130254195049
 rest,Other events,family,ogerpon-meganium,Ogerpon Meganium,field,1171,24076,0.048637647449742485
 rest,Other events,family,mega-excadrill-ex,Mega Excadrill,field,1096,24076,0.04552251204519023
 rest,Other events,family,dhelmise-pbl,Dhelmise,field,905,24076,0.03758930054826383
@@ -3253,7 +3290,7 @@ rest,Other events,family,rockets-honchkrow,Rocket's Honchkrow,field,446,24076,0.
 rest,Other events,family,mega-sharpedo-ex,Mega Sharpedo,field,423,24076,0.017569363681674697
 rest,Other events,family,mega-rayquaza-ex,Mega Rayquaza,field,344,24076,0.014288087722212992
 rest,Other events,family,cynthia-garchomp-ex,Cynthia's Garchomp,field,278,24076,0.01154676856620701
-rest,Other events,family,other,Other,field,253,24076,0.010508390098022928
+rest,Other events,family,other,Other,field,240,24076,0.009968433294567204
 rest,Other events,family,rocket-mewtwo-ex,Rocket's Mewtwo,field,220,24076,0.009137730520019937
 rest,Other events,family,marnie-grimmsnarl-ex,Marnie's Grimmsnarl,field,211,24076,0.008763914271473668
 rest,Other events,family,mega-starmie-ex,Mega Starmie,field,201,24076,0.008348562884200033
@@ -3270,14 +3307,15 @@ rest,Other events,family,hops-trevenant,Hop's Trevenant,field,93,24076,0.0038627
 rest,Other events,family,mega-chandelure-ex,Mega Chandelure,field,91,24076,0.003779697624190065
 rest,Other events,family,ceruledge-ex,Ceruledge,field,90,24076,0.0037381624854627015
 rest,Other events,family,toucannon-pbl,Toucannon,field,77,24076,0.0031982056820069778
-rest,Other events,family,kangaskhan-bouffalant,Kangaskhan Bouffalant,field,64,24076,0.0026582488785512545
 rest,Other events,family,mega-manectric-ex-meg,Mega Manectric,field,61,24076,0.002533643462369164
+rest,Other events,family,kangaskhan-bouffalant,Kangaskhan Bouffalant,field,58,24076,0.002409038046187074
 rest,Other events,family,toxtricity-pfl,Toxtricity,field,58,24076,0.002409038046187074
 rest,Other events,family,lillie-clefairy,Lillie's Clefairy,field,50,24076,0.0020767569363681674
 rest,Other events,family,okidogi-twm,Okidogi,field,43,24076,0.001786010965276624
 rest,Other events,family,stevens-metagross,Steven's Metagross,field,36,24076,0.0014952649941850807
-rest,Other events,family,mega-absol-box,Mega Absol Box,field,36,24076,0.0014952649941850807
 rest,Other events,family,cinccino-ex,Cinccino,field,35,24076,0.0014537298554577172
+rest,Other events,family,mega-absol-box,Mega Absol Box,field,32,24076,0.0013291244392756273
+rest,Other events,family,mega-absol-mega-audino,Absol Audino,field,26,24076,0.0010799136069114472
 rest,Other events,family,mega-charizard-y-ex,Mega Charizard Y,field,25,24076,0.0010383784681840837
 rest,Other events,family,archaludon-ex,Archaludon,field,22,24076,0.0009137730520019936
 rest,Other events,family,tera-box,Tera Box,field,22,24076,0.0009137730520019936
@@ -3285,7 +3323,6 @@ rest,Other events,family,metagross-cri,Metagross,field,22,24076,0.00091377305200
 rest,Other events,family,rocket-spidops,Rocket's Spidops,field,21,24076,0.0008722379132746304
 rest,Other events,family,flareon-ex,Flareon,field,21,24076,0.0008722379132746304
 rest,Other events,family,doublade-por,Doublade,field,20,24076,0.000830702774547267
-rest,Other events,family,mega-absol-mega-audino,Absol Audino,field,19,24076,0.0007891676358199037
 rest,Other events,family,mega-froslass-ex,Mega Froslass,field,18,24076,0.0007476324970925403
 rest,Other events,family,mega-charizard-x-ex,Mega Charizard X,field,18,24076,0.0007476324970925403
 rest,Other events,family,joltik-box,Joltik Box,field,17,24076,0.000706097358365177
@@ -3293,6 +3330,7 @@ rest,Other events,family,hop-zacian,Hop's Zacian,field,16,24076,0.00066456221963
 rest,Other events,family,mega-diancie-ex,Mega Diancie,field,16,24076,0.0006645622196378136
 rest,Other events,family,mega-golisopod-ex,Mega Golisopod,field,16,24076,0.0006645622196378136
 rest,Other events,family,mega-dragonite-ex,Mega Dragonite,field,15,24076,0.0006230270809104503
+rest,Other events,family,igglybuff-30c,Igglybuff,field,15,24076,0.0006230270809104503
 rest,Other events,family,yanmega-ex,Yanmega,field,14,24076,0.0005814919421830869
 rest,Other events,family,mega-abomasnow-ex,Mega Abomasnow,field,14,24076,0.0005814919421830869
 rest,Other events,family,bloodmoon-ursaluna-sfa,Bloodmoon Ursaluna,field,11,24076,0.0004568865260009968
@@ -3301,7 +3339,6 @@ rest,Other events,family,palafin-ex,Palafin,field,10,24076,0.0004153513872736335
 rest,Other events,family,gengar-ex,Gengar,field,10,24076,0.0004153513872736335
 rest,Other events,family,hydreigon-ex,Hydreigon,field,9,24076,0.00037381624854627017
 rest,Other events,family,mega-darkrai-ex,Mega Darkrai,field,9,24076,0.00037381624854627017
-rest,Other events,family,igglybuff-30c,Igglybuff,field,8,24076,0.0003322811098189068
 rest,Other events,family,decidueye-ex,Decidueye,field,8,24076,0.0003322811098189068
 rest,Other events,family,mega-camerupt-ex,Mega Camerupt,field,8,24076,0.0003322811098189068
 rest,Other events,family,azumarill-ssp,Azumarill,field,6,24076,0.0002492108323641801
@@ -3320,6 +3357,7 @@ rest,Other events,family,mamoswine-ex,Mamoswine,field,3,24076,0.0001246054161820
 rest,Other events,family,mega-malamar-ex,Mega Malamar,field,3,24076,0.00012460541618209006
 rest,Other events,family,bronzong-tef,Bronzong,field,3,24076,0.00012460541618209006
 rest,Other events,family,hydrapple-ex,Hydrapple,field,3,24076,0.00012460541618209006
+rest,Other events,family,relicanth-pbl,Relicanth,field,3,24076,0.00012460541618209006
 rest,Other events,family,slaking-ex,Slaking,field,2,24076,8.30702774547267e-05
 rest,Other events,family,milotic-ex,Milotic,field,2,24076,8.30702774547267e-05
 rest,Other events,family,meowscarada-ex,Meowscarada,field,2,24076,8.30702774547267e-05
@@ -3336,10 +3374,10 @@ rest,Other events,family,conkeldurr-twm,Conkeldurr,field,1,24076,4.1535138727363
 rest,Other events,family,cornerstone-mask-ogerpon-ex,Cornerstone Mask Ogerpon,field,1,24076,4.153513872736335e-05
 rest,Other events,family,blissey-ex,Blissey,field,1,24076,4.153513872736335e-05
 rest,Other events,family,mimikyu-ogerpon,Mimikyu Ogerpon,field,1,24076,4.153513872736335e-05
-rest,Other events,archetype,dragapult-ex,Dragapult,field,4314,24076,0.1791825884698455
-rest,Other events,archetype,basic-box-m,Basic Box,field,1716,24076,0.07127429805615551
+rest,Other events,archetype,dragapult-ex,Dragapult,field,4317,24076,0.1793071938860276
+rest,Other events,archetype,basic-box-m,Basic Box,field,1722,24076,0.07152350888851969
 rest,Other events,archetype,n-zoroark,N's Zoroark,field,1583,24076,0.06575012460541618
-rest,Other events,archetype,slowking-scr,Slowking,field,1463,24076,0.06076590795813258
+rest,Other events,archetype,slowking-scr,Slowking,field,1460,24076,0.06064130254195049
 rest,Other events,archetype,alakazam-dudunsparce,Alakazam Dudunsparce,field,1249,24076,0.051877388270476825
 rest,Other events,archetype,mega-excadrill-ex,Mega Excadrill,field,1096,24076,0.04552251204519023
 rest,Other events,archetype,dragapult-dusknoir,Dragapult Dusknoir,field,1031,24076,0.042822728027911615
@@ -3352,13 +3390,13 @@ rest,Other events,archetype,lucario-hariyama,Lucario Hariyama,field,559,24076,0.
 rest,Other events,archetype,rockets-honchkrow,Rocket's Honchkrow,field,446,24076,0.018524671872404055
 rest,Other events,archetype,sharpedo-toxtricity,Sharpedo Toxtricity,field,422,24076,0.017527828542947335
 rest,Other events,archetype,lopunny-dudunsparce,Lopunny Dudunsparce,field,396,24076,0.016447914936035885
-rest,Other events,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,field,384,24076,0.015949493271307527
+rest,Other events,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,field,371,24076,0.015409536467851802
 rest,Other events,archetype,alakazam-dusknoir,Alakazam Dusknoir,field,365,24076,0.015160325635487623
 rest,Other events,archetype,mega-rayquaza-ex,Mega Rayquaza,field,344,24076,0.014288087722212992
 rest,Other events,archetype,cynthia-garchomp-ex,Cynthia's Garchomp,field,278,24076,0.01154676856620701
 rest,Other events,archetype,mega-lucario-ex,Mega Lucario,field,278,24076,0.01154676856620701
 rest,Other events,archetype,lopunny-dusknoir,Lopunny Dusknoir,field,261,24076,0.010840671207841834
-rest,Other events,archetype,other,Other,field,253,24076,0.010508390098022928
+rest,Other events,archetype,other,Other,field,240,24076,0.009968433294567204
 rest,Other events,archetype,rocket-mewtwo-ex,Rocket's Mewtwo,field,220,24076,0.009137730520019937
 rest,Other events,archetype,grimmsnarl-froslass,Grimmsnarl Froslass,field,205,24076,0.008514703439109487
 rest,Other events,archetype,ethan-typhlosion,Ethan's Typhlosion,field,184,24076,0.007642465525834856
@@ -3377,21 +3415,21 @@ rest,Other events,archetype,ceruledge-ex,Ceruledge,field,90,24076,0.003738162485
 rest,Other events,archetype,starmie-froslass,Starmie Froslass,field,89,24076,0.003696627346735338
 rest,Other events,archetype,mega-starmie-ex,Mega Starmie,field,81,24076,0.003364346236916431
 rest,Other events,archetype,toucannon-pbl,Toucannon,field,77,24076,0.0031982056820069778
-rest,Other events,archetype,kangaskhan-bouffalant,Kangaskhan Bouffalant,field,64,24076,0.0026582488785512545
+rest,Other events,archetype,kangaskhan-bouffalant,Kangaskhan Bouffalant,field,58,24076,0.002409038046187074
 rest,Other events,archetype,manectric-eelektrik,Manectric Eelektrik,field,55,24076,0.0022844326300049842
 rest,Other events,archetype,okidogi-barbaracle,Okidogi Barbaracle,field,41,24076,0.0017029406878218973
 rest,Other events,archetype,toxtricity-box,Toxtricity Box,field,41,24076,0.0017029406878218973
 rest,Other events,archetype,stevens-metagross,Steven's Metagross,field,36,24076,0.0014952649941850807
-rest,Other events,archetype,mega-absol-box,Mega Absol Box,field,36,24076,0.0014952649941850807
 rest,Other events,archetype,cinccino-ex,Cinccino,field,35,24076,0.0014537298554577172
+rest,Other events,archetype,mega-absol-box,Mega Absol Box,field,32,24076,0.0013291244392756273
 rest,Other events,archetype,clefairy-ogerpon,Clefairy Ogerpon,field,31,24076,0.0012875893005482638
 rest,Other events,archetype,starmie-dusknoir,Starmie Dusknoir,field,31,24076,0.0012875893005482638
+rest,Other events,archetype,mega-absol-mega-audino,Absol Audino,field,26,24076,0.0010799136069114472
 rest,Other events,archetype,mega-charizard-y-ex,Mega Charizard Y,field,25,24076,0.0010383784681840837
 rest,Other events,archetype,tera-box,Tera Box,field,22,24076,0.0009137730520019936
 rest,Other events,archetype,metagross-cri,Metagross,field,22,24076,0.0009137730520019936
 rest,Other events,archetype,rocket-spidops,Rocket's Spidops,field,21,24076,0.0008722379132746304
 rest,Other events,archetype,doublade-por,Doublade,field,20,24076,0.000830702774547267
-rest,Other events,archetype,mega-absol-mega-audino,Absol Audino,field,19,24076,0.0007891676358199037
 rest,Other events,archetype,lillie-clefairy,Lillie's Clefairy,field,19,24076,0.0007891676358199037
 rest,Other events,archetype,mega-charizard-x-ex,Mega Charizard X,field,18,24076,0.0007476324970925403
 rest,Other events,archetype,joltik-box,Joltik Box,field,17,24076,0.000706097358365177
@@ -3399,13 +3437,14 @@ rest,Other events,archetype,alakazam-meg,Alakazam,field,16,24076,0.0006645622196
 rest,Other events,archetype,hop-zacian,Hop's Zacian,field,16,24076,0.0006645622196378136
 rest,Other events,archetype,flareon-noctowl,Flareon Noctowl,field,16,24076,0.0006645622196378136
 rest,Other events,archetype,mega-golisopod-ex,Mega Golisopod,field,16,24076,0.0006645622196378136
+rest,Other events,archetype,dragapult-toucannon,Dragapult Toucannon,field,15,24076,0.0006230270809104503
+rest,Other events,archetype,igglybuff-30c,Igglybuff,field,15,24076,0.0006230270809104503
 rest,Other events,archetype,mega-dragonite-ex,Mega Dragonite,field,14,24076,0.0005814919421830869
 rest,Other events,archetype,diancie-dusknoir,Diancie Dusknoir,field,14,24076,0.0005814919421830869
 rest,Other events,archetype,yanmega-ex,Yanmega,field,14,24076,0.0005814919421830869
 rest,Other events,archetype,mega-abomasnow-ex,Mega Abomasnow,field,14,24076,0.0005814919421830869
 rest,Other events,archetype,toxtricity-pfl,Toxtricity,field,14,24076,0.0005814919421830869
 rest,Other events,archetype,ogerpon-meganium,Ogerpon Meganium,field,12,24076,0.0004984216647283602
-rest,Other events,archetype,dragapult-toucannon,Dragapult Toucannon,field,11,24076,0.0004568865260009968
 rest,Other events,archetype,mega-froslass-ex,Mega Froslass,field,11,24076,0.0004568865260009968
 rest,Other events,archetype,archaludon-dudunsparce,Archaludon Dudunsparce,field,11,24076,0.0004568865260009968
 rest,Other events,archetype,archaludon-ex,Archaludon,field,10,24076,0.0004153513872736335
@@ -3415,7 +3454,6 @@ rest,Other events,archetype,gengar-ex,Gengar,field,10,24076,0.000415351387273633
 rest,Other events,archetype,ursaluna-lunatone,Ursaluna Lunatone,field,10,24076,0.0004153513872736335
 rest,Other events,archetype,hydreigon-ex,Hydreigon,field,9,24076,0.00037381624854627017
 rest,Other events,archetype,mega-darkrai-ex,Mega Darkrai,field,9,24076,0.00037381624854627017
-rest,Other events,archetype,igglybuff-30c,Igglybuff,field,8,24076,0.0003322811098189068
 rest,Other events,archetype,decidueye-ex,Decidueye,field,8,24076,0.0003322811098189068
 rest,Other events,archetype,mega-camerupt-ex,Mega Camerupt,field,8,24076,0.0003322811098189068
 rest,Other events,archetype,mega-lopunny-ex,Mega Lopunny,field,8,24076,0.0003322811098189068
@@ -3425,6 +3463,7 @@ rest,Other events,archetype,azumarill-ssp,Azumarill,field,6,24076,0.000249210832
 rest,Other events,archetype,marnie-grimmsnarl-ex,Marnie's Grimmsnarl,field,6,24076,0.0002492108323641801
 rest,Other events,archetype,iron-thorns-ex,Iron Thorns,field,6,24076,0.0002492108323641801
 rest,Other events,archetype,mega-manectric-ex-meg,Mega Manectric,field,6,24076,0.0002492108323641801
+rest,Other events,archetype,dragapult-alakazam,Dragapult Alakazam,field,6,24076,0.0002492108323641801
 rest,Other events,archetype,sinistcha-ogerpon,Sinistcha Ogerpon,field,5,24076,0.00020767569363681676
 rest,Other events,archetype,misty-gyarados,Misty's Gyarados,field,5,24076,0.00020767569363681676
 rest,Other events,archetype,froslass-munkidori,Froslass Munkidori,field,5,24076,0.00020767569363681676
@@ -3434,6 +3473,7 @@ rest,Other events,archetype,wailord-ex-pbl,Wailord,field,5,24076,0.0002076756936
 rest,Other events,archetype,paldean-tauros-pfl,Paldean Tauros,field,4,24076,0.0001661405549094534
 rest,Other events,archetype,mega-feraligatr-ex,Mega Feraligatr,field,4,24076,0.0001661405549094534
 rest,Other events,archetype,blaziken-ex-jtg,Blaziken,field,4,24076,0.0001661405549094534
+rest,Other events,archetype,alakazam-slowking,Alakazam Slowking,field,4,24076,0.0001661405549094534
 rest,Other events,archetype,jellicent-dusknoir,Jellicent Dusknoir,field,3,24076,0.00012460541618209006
 rest,Other events,archetype,zygarde-barbaracle,Zygarde Barbaracle,field,3,24076,0.00012460541618209006
 rest,Other events,archetype,toxtricity-brute-bonnet,Toxtricity Brute Bonnet,field,3,24076,0.00012460541618209006
@@ -3441,6 +3481,7 @@ rest,Other events,archetype,mamoswine-ex,Mamoswine,field,3,24076,0.0001246054161
 rest,Other events,archetype,mega-malamar-ex,Mega Malamar,field,3,24076,0.00012460541618209006
 rest,Other events,archetype,bronzong-tef,Bronzong,field,3,24076,0.00012460541618209006
 rest,Other events,archetype,hydrapple-ogerpon,Hydrapple Ogerpon,field,3,24076,0.00012460541618209006
+rest,Other events,archetype,relicanth-pbl,Relicanth,field,3,24076,0.00012460541618209006
 rest,Other events,archetype,slaking-ex,Slaking,field,2,24076,8.30702774547267e-05
 rest,Other events,archetype,mega-diancie-ex,Mega Diancie,field,2,24076,8.30702774547267e-05
 rest,Other events,archetype,milotic-ex,Milotic,field,2,24076,8.30702774547267e-05
@@ -3458,7 +3499,6 @@ rest,Other events,archetype,okidogi-twm,Okidogi,field,2,24076,8.30702774547267e-
 rest,Other events,archetype,heatran-metang,Heatran Metang,field,2,24076,8.30702774547267e-05
 rest,Other events,archetype,luxray-ex,Luxray,field,1,24076,4.153513872736335e-05
 rest,Other events,archetype,mega-sharpedo-ex,Mega Sharpedo,field,1,24076,4.153513872736335e-05
-rest,Other events,archetype,alakazam-slowking,Alakazam Slowking,field,1,24076,4.153513872736335e-05
 rest,Other events,archetype,raging-bolt-ex,Raging Bolt,field,1,24076,4.153513872736335e-05
 rest,Other events,archetype,miraidon-ex,Miraidon,field,1,24076,4.153513872736335e-05
 rest,Other events,archetype,mega-zygarde-ex,Mega Zygarde,field,1,24076,4.153513872736335e-05
@@ -3471,10 +3511,10 @@ rest,Other events,archetype,archaludon-zoroark,Archaludon Zoroark,field,1,24076,
 rest,Other events,archetype,bloodmoon-ursaluna-sfa,Bloodmoon Ursaluna,field,1,24076,4.153513872736335e-05
 rest,Other events,archetype,mimikyu-ogerpon,Mimikyu Ogerpon,field,1,24076,4.153513872736335e-05
 rest,Other events,family,dragapult-ex,Dragapult,day2,1419,4350,0.32620689655172413
-rest,Other events,family,basic-box-m,Basic Box,day2,393,4350,0.09034482758620689
+rest,Other events,family,basic-box-m,Basic Box,day2,394,4350,0.09057471264367815
 rest,Other events,family,n-zoroark,N's Zoroark,day2,344,4350,0.07908045977011494
-rest,Other events,family,slowking-scr,Slowking,day2,320,4350,0.0735632183908046
-rest,Other events,family,alakazam-meg,Alakazam,day2,238,4350,0.05471264367816092
+rest,Other events,family,slowking-scr,Slowking,day2,319,4350,0.07333333333333333
+rest,Other events,family,alakazam-meg,Alakazam,day2,239,4350,0.054942528735632185
 rest,Other events,family,ogerpon-meganium,Ogerpon Meganium,day2,224,4350,0.05149425287356322
 rest,Other events,family,mega-excadrill-ex,Mega Excadrill,day2,172,4350,0.03954022988505747
 rest,Other events,family,crustle-dri,Crustle,day2,162,4350,0.037241379310344824
@@ -3498,26 +3538,26 @@ rest,Other events,family,lillie-clefairy,Lillie's Clefairy,day2,15,4350,0.003448
 rest,Other events,family,ethan-typhlosion,Ethan's Typhlosion,day2,13,4350,0.002988505747126437
 rest,Other events,family,hops-trevenant,Hop's Trevenant,day2,12,4350,0.002758620689655172
 rest,Other events,family,mega-venusaur-ex,Mega Venusaur,day2,11,4350,0.002528735632183908
-rest,Other events,family,other,Other,day2,10,4350,0.0022988505747126436
 rest,Other events,family,beedrill-ex-cri,Beedrill,day2,10,4350,0.0022988505747126436
-rest,Other events,family,kangaskhan-bouffalant,Kangaskhan Bouffalant,day2,10,4350,0.0022988505747126436
 rest,Other events,family,mega-chandelure-ex,Mega Chandelure,day2,9,4350,0.0020689655172413794
+rest,Other events,family,kangaskhan-bouffalant,Kangaskhan Bouffalant,day2,9,4350,0.0020689655172413794
+rest,Other events,family,other,Other,day2,8,4350,0.0018390804597701149
 rest,Other events,family,mega-greninja-ex,Mega Greninja,day2,7,4350,0.0016091954022988506
+rest,Other events,family,mega-absol-mega-audino,Absol Audino,day2,6,4350,0.001379310344827586
 rest,Other events,family,ceruledge-ex,Ceruledge,day2,6,4350,0.001379310344827586
 rest,Other events,family,okidogi-twm,Okidogi,day2,5,4350,0.0011494252873563218
 rest,Other events,family,toucannon-pbl,Toucannon,day2,5,4350,0.0011494252873563218
 rest,Other events,family,toxtricity-pfl,Toxtricity,day2,4,4350,0.0009195402298850574
 rest,Other events,family,joltik-box,Joltik Box,day2,3,4350,0.000689655172413793
 rest,Other events,family,archaludon-ex,Archaludon,day2,3,4350,0.000689655172413793
-rest,Other events,family,mega-absol-mega-audino,Absol Audino,day2,3,4350,0.000689655172413793
 rest,Other events,family,metagross-cri,Metagross,day2,3,4350,0.000689655172413793
-rest,Other events,family,mega-absol-box,Mega Absol Box,day2,3,4350,0.000689655172413793
 rest,Other events,family,tera-box,Tera Box,day2,3,4350,0.000689655172413793
 rest,Other events,family,mega-manectric-ex-meg,Mega Manectric,day2,3,4350,0.000689655172413793
 rest,Other events,family,stevens-metagross,Steven's Metagross,day2,3,4350,0.000689655172413793
 rest,Other events,family,jellicent-dusknoir,Jellicent Dusknoir,day2,2,4350,0.0004597701149425287
 rest,Other events,family,mega-charizard-y-ex,Mega Charizard Y,day2,2,4350,0.0004597701149425287
 rest,Other events,family,cinccino-ex,Cinccino,day2,2,4350,0.0004597701149425287
+rest,Other events,family,mega-absol-box,Mega Absol Box,day2,2,4350,0.0004597701149425287
 rest,Other events,family,eelektrik-blk,Eelektrik,day2,1,4350,0.00022988505747126436
 rest,Other events,family,mega-froslass-ex,Mega Froslass,day2,1,4350,0.00022988505747126436
 rest,Other events,family,mega-golisopod-ex,Mega Golisopod,day2,1,4350,0.00022988505747126436
@@ -3529,9 +3569,9 @@ rest,Other events,family,mega-darkrai-ex,Mega Darkrai,day2,1,4350,0.000229885057
 rest,Other events,family,flareon-ex,Flareon,day2,1,4350,0.00022988505747126436
 rest,Other events,family,yanmega-ex,Yanmega,day2,1,4350,0.00022988505747126436
 rest,Other events,archetype,dragapult-ex,Dragapult,day2,978,4350,0.22482758620689655
-rest,Other events,archetype,basic-box-m,Basic Box,day2,393,4350,0.09034482758620689
+rest,Other events,archetype,basic-box-m,Basic Box,day2,394,4350,0.09057471264367815
 rest,Other events,archetype,n-zoroark,N's Zoroark,day2,344,4350,0.07908045977011494
-rest,Other events,archetype,slowking-scr,Slowking,day2,320,4350,0.0735632183908046
+rest,Other events,archetype,slowking-scr,Slowking,day2,319,4350,0.07333333333333333
 rest,Other events,archetype,ogerpon-meganium-hydrapple,Ogerpon Meganium Hydrapple,day2,197,4350,0.04528735632183908
 rest,Other events,archetype,dragapult-blaziken,Dragapult Blaziken,day2,179,4350,0.04114942528735632
 rest,Other events,archetype,dragapult-dusknoir,Dragapult Dusknoir,day2,176,4350,0.04045977011494253
@@ -3540,7 +3580,7 @@ rest,Other events,archetype,mega-excadrill-ex,Mega Excadrill,day2,172,4350,0.039
 rest,Other events,archetype,crustle-dri,Crustle,day2,162,4350,0.037241379310344824
 rest,Other events,archetype,dhelmise-pbl,Dhelmise,day2,149,4350,0.03425287356321839
 rest,Other events,archetype,festival-lead,Festival Lead,day2,149,4350,0.03425287356321839
-rest,Other events,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,day2,84,4350,0.019310344827586208
+rest,Other events,archetype,dragapult-dudunsparce,Dragapult Dudunsparce,day2,83,4350,0.01908045977011494
 rest,Other events,archetype,lucario-hariyama,Lucario Hariyama,day2,75,4350,0.017241379310344827
 rest,Other events,archetype,rockets-honchkrow,Rocket's Honchkrow,day2,71,4350,0.01632183908045977
 rest,Other events,archetype,sharpedo-toxtricity,Sharpedo Toxtricity,day2,71,4350,0.01632183908045977
@@ -3562,12 +3602,13 @@ rest,Other events,archetype,ethan-typhlosion,Ethan's Typhlosion,day2,13,4350,0.0
 rest,Other events,archetype,clefairy-ogerpon,Clefairy Ogerpon,day2,12,4350,0.002758620689655172
 rest,Other events,archetype,hops-trevenant,Hop's Trevenant,day2,12,4350,0.002758620689655172
 rest,Other events,archetype,mega-venusaur-ex,Mega Venusaur,day2,11,4350,0.002528735632183908
-rest,Other events,archetype,other,Other,day2,10,4350,0.0022988505747126436
 rest,Other events,archetype,beedrill-ex-cri,Beedrill,day2,10,4350,0.0022988505747126436
-rest,Other events,archetype,kangaskhan-bouffalant,Kangaskhan Bouffalant,day2,10,4350,0.0022988505747126436
 rest,Other events,archetype,mega-chandelure-ex,Mega Chandelure,day2,9,4350,0.0020689655172413794
+rest,Other events,archetype,kangaskhan-bouffalant,Kangaskhan Bouffalant,day2,9,4350,0.0020689655172413794
+rest,Other events,archetype,other,Other,day2,8,4350,0.0018390804597701149
 rest,Other events,archetype,mega-greninja-ex,Mega Greninja,day2,7,4350,0.0016091954022988506
 rest,Other events,archetype,mega-starmie-ex,Mega Starmie,day2,6,4350,0.001379310344827586
+rest,Other events,archetype,mega-absol-mega-audino,Absol Audino,day2,6,4350,0.001379310344827586
 rest,Other events,archetype,starmie-dusknoir,Starmie Dusknoir,day2,6,4350,0.001379310344827586
 rest,Other events,archetype,ceruledge-ex,Ceruledge,day2,6,4350,0.001379310344827586
 rest,Other events,archetype,starmie-froslass,Starmie Froslass,day2,5,4350,0.0011494252873563218
@@ -3575,16 +3616,15 @@ rest,Other events,archetype,okidogi-barbaracle,Okidogi Barbaracle,day2,5,4350,0.
 rest,Other events,archetype,toucannon-pbl,Toucannon,day2,5,4350,0.0011494252873563218
 rest,Other events,archetype,toxtricity-box,Toxtricity Box,day2,4,4350,0.0009195402298850574
 rest,Other events,archetype,joltik-box,Joltik Box,day2,3,4350,0.000689655172413793
-rest,Other events,archetype,mega-absol-mega-audino,Absol Audino,day2,3,4350,0.000689655172413793
 rest,Other events,archetype,lillie-clefairy,Lillie's Clefairy,day2,3,4350,0.000689655172413793
 rest,Other events,archetype,metagross-cri,Metagross,day2,3,4350,0.000689655172413793
-rest,Other events,archetype,mega-absol-box,Mega Absol Box,day2,3,4350,0.000689655172413793
 rest,Other events,archetype,tera-box,Tera Box,day2,3,4350,0.000689655172413793
 rest,Other events,archetype,manectric-eelektrik,Manectric Eelektrik,day2,3,4350,0.000689655172413793
 rest,Other events,archetype,stevens-metagross,Steven's Metagross,day2,3,4350,0.000689655172413793
 rest,Other events,archetype,jellicent-dusknoir,Jellicent Dusknoir,day2,2,4350,0.0004597701149425287
 rest,Other events,archetype,mega-charizard-y-ex,Mega Charizard Y,day2,2,4350,0.0004597701149425287
 rest,Other events,archetype,cinccino-ex,Cinccino,day2,2,4350,0.0004597701149425287
+rest,Other events,archetype,mega-absol-box,Mega Absol Box,day2,2,4350,0.0004597701149425287
 rest,Other events,archetype,archaludon-ex,Archaludon,day2,1,4350,0.00022988505747126436
 rest,Other events,archetype,eelektrik-blk,Eelektrik,day2,1,4350,0.00022988505747126436
 rest,Other events,archetype,mega-froslass-dudunsparce,Froslass Dudunsparce,day2,1,4350,0.00022988505747126436
@@ -3599,7 +3639,9 @@ rest,Other events,archetype,ogerpon-meganium,Ogerpon Meganium,day2,1,4350,0.0002
 rest,Other events,archetype,marnie-grimmsnarl-ex,Marnie's Grimmsnarl,day2,1,4350,0.00022988505747126436
 rest,Other events,archetype,diancie-dusknoir,Diancie Dusknoir,day2,1,4350,0.00022988505747126436
 rest,Other events,archetype,mega-darkrai-ex,Mega Darkrai,day2,1,4350,0.00022988505747126436
+rest,Other events,archetype,dragapult-alakazam,Dragapult Alakazam,day2,1,4350,0.00022988505747126436
 rest,Other events,archetype,flareon-noctowl,Flareon Noctowl,day2,1,4350,0.00022988505747126436
+rest,Other events,archetype,alakazam-slowking,Alakazam Slowking,day2,1,4350,0.00022988505747126436
 rest,Other events,archetype,archaludon-zoroark,Archaludon Zoroark,day2,1,4350,0.00022988505747126436
 rest,Other events,archetype,archaludon-dudunsparce,Archaludon Dudunsparce,day2,1,4350,0.00022988505747126436
 rest,Other events,archetype,yanmega-ex,Yanmega,day2,1,4350,0.00022988505747126436
@@ -3635,8 +3677,8 @@ rest,Other events,family,greninja-ex,Greninja,top64,1,704,0.0014204545454545455
 rest,Other events,family,ceruledge-ex,Ceruledge,top64,1,704,0.0014204545454545455
 rest,Other events,family,toucannon-pbl,Toucannon,top64,1,704,0.0014204545454545455
 rest,Other events,family,raging-bolt-ex,Raging Bolt,top64,1,704,0.0014204545454545455
-rest,Other events,family,other,Other,top64,1,704,0.0014204545454545455
-rest,Other events,archetype,dragapult-ex,Dragapult,top64,194,704,0.2755681818181818
+rest,Other events,family,mega-absol-mega-audino,Absol Audino,top64,1,704,0.0014204545454545455
+rest,Other events,archetype,dragapult-ex,Dragapult,top64,193,704,0.2741477272727273
 rest,Other events,archetype,basic-box-m,Basic Box,top64,67,704,0.09517045454545454
 rest,Other events,archetype,n-zoroark,N's Zoroark,top64,58,704,0.08238636363636363
 rest,Other events,archetype,slowking-scr,Slowking,top64,52,704,0.07386363636363637
@@ -3673,9 +3715,10 @@ rest,Other events,archetype,mega-starmie-ex,Mega Starmie,top64,1,704,0.001420454
 rest,Other events,archetype,toxtricity-box,Toxtricity Box,top64,1,704,0.0014204545454545455
 rest,Other events,archetype,greninja-ex,Greninja,top64,1,704,0.0014204545454545455
 rest,Other events,archetype,ceruledge-ex,Ceruledge,top64,1,704,0.0014204545454545455
+rest,Other events,archetype,dragapult-alakazam,Dragapult Alakazam,top64,1,704,0.0014204545454545455
 rest,Other events,archetype,toucannon-pbl,Toucannon,top64,1,704,0.0014204545454545455
 rest,Other events,archetype,raging-bolt-ogerpon,Raging Bolt Ogerpon,top64,1,704,0.0014204545454545455
-rest,Other events,archetype,other,Other,top64,1,704,0.0014204545454545455
+rest,Other events,archetype,mega-absol-mega-audino,Absol Audino,top64,1,704,0.0014204545454545455
 rest,Other events,family,dragapult-ex,Dragapult,top16,66,176,0.375
 rest,Other events,family,basic-box-m,Basic Box,top16,25,176,0.14204545454545456
 rest,Other events,family,slowking-scr,Slowking,top16,16,176,0.09090909090909091
@@ -3696,7 +3739,7 @@ rest,Other events,family,lillie-clefairy,Lillie's Clefairy,top16,1,176,0.0056818
 rest,Other events,family,mega-sharpedo-ex,Mega Sharpedo,top16,1,176,0.005681818181818182
 rest,Other events,family,mew-ex-30c,Mew Box,top16,1,176,0.005681818181818182
 rest,Other events,family,seaking-pre,Seaking Festival Lead,top16,1,176,0.005681818181818182
-rest,Other events,family,other,Other,top16,1,176,0.005681818181818182
+rest,Other events,family,mega-absol-mega-audino,Absol Audino,top16,1,176,0.005681818181818182
 rest,Other events,archetype,dragapult-ex,Dragapult,top16,51,176,0.2897727272727273
 rest,Other events,archetype,basic-box-m,Basic Box,top16,25,176,0.14204545454545456
 rest,Other events,archetype,slowking-scr,Slowking,top16,16,176,0.09090909090909091
@@ -3722,7 +3765,7 @@ rest,Other events,archetype,clefairy-ogerpon,Clefairy Ogerpon,top16,1,176,0.0056
 rest,Other events,archetype,sharpedo-toxtricity,Sharpedo Toxtricity,top16,1,176,0.005681818181818182
 rest,Other events,archetype,mew-ex-30c,Mew Box,top16,1,176,0.005681818181818182
 rest,Other events,archetype,seaking-pre,Seaking Festival Lead,top16,1,176,0.005681818181818182
-rest,Other events,archetype,other,Other,top16,1,176,0.005681818181818182
+rest,Other events,archetype,mega-absol-mega-audino,Absol Audino,top16,1,176,0.005681818181818182
 rest,Other events,family,dragapult-ex,Dragapult,top8,39,88,0.4431818181818182
 rest,Other events,family,basic-box-m,Basic Box,top8,7,88,0.07954545454545454
 rest,Other events,family,alakazam-meg,Alakazam,top8,6,88,0.06818181818181818
@@ -3742,7 +3785,7 @@ rest,Other events,family,rockets-honchkrow,Rocket's Honchkrow,top8,1,88,0.011363
 rest,Other events,family,mega-sharpedo-ex,Mega Sharpedo,top8,1,88,0.011363636363636364
 rest,Other events,family,mew-ex-30c,Mew Box,top8,1,88,0.011363636363636364
 rest,Other events,family,seaking-pre,Seaking Festival Lead,top8,1,88,0.011363636363636364
-rest,Other events,family,other,Other,top8,1,88,0.011363636363636364
+rest,Other events,family,mega-absol-mega-audino,Absol Audino,top8,1,88,0.011363636363636364
 rest,Other events,archetype,dragapult-ex,Dragapult,top8,30,88,0.3409090909090909
 rest,Other events,archetype,basic-box-m,Basic Box,top8,7,88,0.07954545454545454
 rest,Other events,archetype,slowking-scr,Slowking,top8,5,88,0.056818181818181816
@@ -3767,4 +3810,4 @@ rest,Other events,archetype,rockets-honchkrow,Rocket's Honchkrow,top8,1,88,0.011
 rest,Other events,archetype,sharpedo-toxtricity,Sharpedo Toxtricity,top8,1,88,0.011363636363636364
 rest,Other events,archetype,mew-ex-30c,Mew Box,top8,1,88,0.011363636363636364
 rest,Other events,archetype,seaking-pre,Seaking Festival Lead,top8,1,88,0.011363636363636364
-rest,Other events,archetype,other,Other,top8,1,88,0.011363636363636364
+rest,Other events,archetype,mega-absol-mega-audino,Absol Audino,top8,1,88,0.011363636363636364

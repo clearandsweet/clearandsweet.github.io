@@ -1,9 +1,10 @@
 """Monte Carlo 'access' simulator for a 60-card list.
 
 For each simulated game: shuffle, mulligan until a Basic is in the opening 7, set aside 6 Prizes,
-then by the end of your turn t you have 'seen' the opening hand plus the top (draws_t + DIG[t]) cards
-of the remaining deck, where draws_t = t (going second) or t-1 (going first) and DIG is the cumulative
-extra digging from draw Supporters/Abilities. A target card is *accessible* at turn t if a copy is seen,
+then by the end of your turn t you have 'seen' the opening hand plus the top (t + DIG[t]) cards of the remaining
+deck: one draw at the start of every turn (the player going first draws on turn 1 too) plus DIG, the cumulative extra
+digging from draw Supporters/Abilities. The player going first can't play a Supporter on turn 1, so they are
+PARAMS["first_lag"] cards behind at the same own turn. A target card is *accessible* at turn t if a copy is seen,
 or an eligible searcher is seen and is 'free' (Bernoulli alpha: searchers also have other jobs).
 All knobs live in PARAMS so they can be calibrated against the eye test.
 """
@@ -11,6 +12,7 @@ import numpy as np
 
 PARAMS = {
     "dig": [4, 8, 12, 15, 18, 21, 24, 27],   # cumulative extra cards seen by end of own turn 1..8
+    "first_lag": 1,                          # cards the player going first is behind (a missed turn-1 Supporter would be ~3)
     "n_sims": 600,
 }
 
@@ -45,8 +47,9 @@ def build_deck(rows, attrs):
     return keys
 
 def simulate(rows, attrs, targets, rng, n=None, max_turn=6):
-    """Returns {target_name: dict(prized_all, acc_first[t], acc_second[t], acc_np_first[t], acc_np_second[t],
-    count_first[t], count_second[t])} for t = 1..max_turn. Target identified by card_key."""
+    """Returns {label: dict(prized_all, acc_first[t], acc_second[t], acc_np_first[t], acc_np_second[t],
+    count_first[t], count_second[t])} for t = 1..max_turn. targets: {label: [card_key, ...]}; the prints in one
+    entry count as one card."""
     n = n or PARAMS["n_sims"]
     keys = build_deck(rows, attrs)
     A = [attrs.get(k, {"is_pokemon": False, "is_basic": False, "name": k}) for k in keys]
@@ -64,15 +67,15 @@ def simulate(rows, attrs, targets, rng, n=None, max_turn=6):
     pos_rank = np.concatenate([np.zeros(7, np.int16), np.full(6, 99, np.int16), np.arange(1, 48, dtype=np.int16)])
     rank[rows_idx, perm] = pos_rank[None, :]
     dig = PARAMS["dig"]
-    horizon_first = np.array([(t - 1) + dig[t - 1] for t in range(1, max_turn + 1)])
+    horizon_first = np.array([t + dig[t - 1] - PARAMS["first_lag"] for t in range(1, max_turn + 1)])
     horizon_second = np.array([t + dig[t - 1] for t in range(1, max_turn + 1)])
     deck_names = set(names.tolist())
     out = {}
-    for tk in targets:
-        ta = attrs.get(tk)
+    for tk, prints in targets.items():
+        ta = attrs.get(prints[0])
         if ta is None:
             continue
-        copies = np.array([k == tk for k in keys])
+        copies = np.array([k in prints for k in keys])
         ncop = int(copies.sum())
         if ncop == 0:
             continue

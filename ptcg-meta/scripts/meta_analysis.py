@@ -59,7 +59,7 @@ def wilson(k, n, z=1.96):
     if n == 0: return (np.nan, np.nan)
     p = k / n; d = 1 + z * z / n
     c = (p + z * z / (2 * n)) / d; h = z * np.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
-    return (c - h, c + h)
+    return (max(0.0, c - h), min(1.0, c + h))
 def arche_table(pl, gm, key="deck_id", name="deck_name"):
     n_all = len(pl)
     g = pl.groupby(key).agg(name=(name, "first"), players=("tp_id", "size"), day2=("day2", "sum"),
@@ -141,6 +141,8 @@ def inventory(df, nlists, nday2, ntop):
     g["inclusion_topcut"] = g["lists_topcut"] / max(ntop, 1)
     g["day2_lift"] = g["inclusion_day2"] / g["inclusion"]
     g = g.join(cm[["name", "cat", "set", "number", "marks", "legal_post", "subtypes", "jp_prints"]])
+    nm = df.drop_duplicates(["name", "tid", "tp_id"]).groupby("name").size()
+    g["inclusion_name"] = g["name"].map(nm) / nlists          # lists with any card of this name (several prints can differ)
     return g.sort_values("lists", ascending=False)
 for win in WINS:
     sub = lc[lc["window"] == win]
@@ -170,7 +172,8 @@ per_list = sub.groupby(["tid", "tp_id"]).apply(lambda d: pd.Series({
 }), include_groups=False).reset_index()
 per_list = per_list.merge(pls[["tid", "tp_id", "deck_id", "deck_name", "day2", "topcut"]], on=["tid", "tp_id"])
 per_list.to_csv(os.path.join(O, f"rotation_per_list_{win}.csv"), index=False)
-arch_cards = sub.groupby(["deck_id", "card_key"]).agg(lists=("tp_id", "nunique"), copies=("count", "sum")).reset_index()
+sub = sub.assign(uid=sub["tid"] + ":" + sub["tp_id"].astype(str))          # tp_id is only unique within an event
+arch_cards = sub.groupby(["deck_id", "card_key"]).agg(lists=("uid", "nunique"), copies=("count", "sum")).reset_index()
 nl = pls.groupby("deck_id").size()
 arch_cards["n_lists"] = arch_cards["deck_id"].map(nl)
 arch_cards["inclusion"] = arch_cards["lists"] / arch_cards["n_lists"]

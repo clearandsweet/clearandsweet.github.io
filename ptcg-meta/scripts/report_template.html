@@ -1,4 +1,5 @@
 <title>H Rotation Meta Ledger</title>
+<meta name="claude:search" content="A statistical report on the Pokémon TCG Standard metagame and what the rotation of H regulation-mark cards changes. Sortable tables and charts of archetype shares, win rates, rotating cards, card and deck power, event breakdowns and Japanese City League trends, with a section index on the side. Also known as a meta report or tournament data dashboard.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Semi+Condensed:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -181,7 +182,7 @@ footer { color: var(--ink-3); font-size: var(--step--1); border-top: 1px solid v
       <div class="figs" id="figs"></div>
       <div class="callout warn">
         <h3>What "rotation" means here</h3>
-        <p>Every card whose <em>only</em> legal printings carry the <span class="mk h">H</span> mark leaves Standard. Cards with an <span class="mk">I</span> or <span class="mk">J</span> print stay. No <span class="mk k">K</span> card has been revealed yet: Japan's newest set, Aura Seeker (M7), and the newest English set, Delta Reign (6 Nov 2026), both carry the <span class="mk">J</span> mark. No rotation date is announced; the pattern points to late January 2027 in Japan and roughly April 2027 internationally. I checked all <span id="nJpRe">289</span> Japanese Mega-era reprints of rotating cards, including the "Battle Collection" starter reprints. Every one is still <span class="mk h">H</span>, so nothing that rotates has an I/J lifeline yet.</p>
+        <p>Every card whose <em>only</em> legal printings carry the <span class="mk h">H</span> mark leaves Standard. Cards with an <span class="mk">I</span> or <span class="mk">J</span> print stay. No <span class="mk k">K</span> card has been revealed yet: Japan's newest set, Aura Seeker (M7), and the newest English set, Delta Reign (6 Nov 2026), both carry the <span class="mk">J</span> mark, and so do the four cards shown so far from Japan's next set, MEGA x MEGA Parade (reported for 19 Feb 2027). No rotation date is announced (checked 22 Dec 2026). In 2026 the G mark left on 23 January in Japan and on 10 April elsewhere. With no K card in sight, Japan may be later this time; roughly April 2027 remains the best guess internationally. I checked all <span id="nJpRe">289</span> Japanese Mega-era reprints of rotating cards, including the "Battle Collection" starter reprints. <span id="jpReText">Every one is still <span class="mk h">H</span>, so nothing that rotates has an I/J lifeline yet.</span></p>
       </div>
     </section>
 
@@ -203,7 +204,7 @@ footer { color: var(--ink-3); font-size: var(--step--1); border-top: 1px solid v
       <div class="tscroll" id="survTable"></div>
       <div class="cols">
         <div class="callout"><h3>A naive survivor projection</h3><p class="small muted">Survivors only, re-weighted by current share × shrunk Day 2 lift. This is a starting prior to argue with. It knows nothing about new K cards or decks that don't exist yet.</p><div class="tscroll" id="projTable" style="max-height:420px"></div></div>
-        <div class="callout"><h3>Reading this</h3><ul class="tight small"><li>The top deck by a wide margin, Dragapult ex, is H-only, along with Dreepy, Drakloak and every Dusknoir variant partner.</li><li>The universal engine package (Fezandipiti ex, Budew, Munkidori, Buddy-Buddy Poffin, Night Stretcher, Crispin, Unfair Stamp) rotates together, so even "Intact" archetypes lose consistency cards.</li><li>Teal Mask Ogerpon ex rotates, which takes the Basic Box and Ogerpon Grass engines with it.</li><li>Decks built on I/J Megas (Kangaskhan, Excadrill, Lucario, Lopunny, Greninja, Starmie) and N's Zoroark keep their attackers.</li><li><b>Every ACE SPEC in Standard is <span class="mk h">H</span>.</b> After rotation the ACE SPEC slot is empty unless K adds new ones. Among ACE SPECs the regression ranks Secret Box, Precious Trolley and Unfair Stamp highest. How much an ACE SPEC is worth compared with any other card is poorly measured, because almost every list plays exactly one.</li></ul></div>
+        <div class="callout"><h3>Reading this</h3><ul class="tight small"><li>The top deck by a wide margin, Dragapult ex, is H-only, along with Dreepy, Drakloak and every Dusknoir variant partner.</li><li>The universal engine package (Fezandipiti ex, Budew, Munkidori, Buddy-Buddy Poffin, Night Stretcher, Crispin, Unfair Stamp) rotates together, so even "Intact" archetypes lose consistency cards.</li><li>Teal Mask Ogerpon ex rotates, which takes the Basic Box and Ogerpon Grass engines with it.</li><li>Decks built on I/J Megas (Kangaskhan, Excadrill, Lucario, Lopunny, Greninja, Starmie) and N's Zoroark keep their attackers.</li><li><b>Every ACE SPEC in Standard is <span class="mk h">H</span>.</b> After rotation the ACE SPEC slot is empty unless K adds new ones. <span id="aceTop"></span> How much an ACE SPEC is worth compared with any other card is poorly measured, because almost every list plays exactly one.</li></ul></div>
       </div>
     </section>
 
@@ -239,7 +240,7 @@ footer { color: var(--ink-3); font-size: var(--step--1); border-top: 1px solid v
       <div class="eyebrow">06 · The Advantage stat</div>
       <h2>Card-equivalents per game</h2>
       <div class="cols">
-        <div class="callout"><h3>Definition</h3><p class="small">One unit, a <b>card-equivalent (CE)</b>, is the value of drawing one random card. Every Ability, attack effect and Trainer in this report is priced from one price list (below): count what the card does in units (cards drawn, cards searched, extra attachments…), multiply by the price, subtract the costs the text imposes. 1 Prize = 10 CE, the rate the deck-level test picked. Damage and healing convert through Prizes: <span id="hpPrize"></span> HP of the current meta ≈ 1 Prize, and about 60% of damage progress ever turns into a KO, so 100 HP ≈ 4.3 CE.</p><p class="small">Advantage per game = expected uses × CE per use. Expected uses come from the same simulation: when the card is reachable, how many copies are in play each turn (evolution lag, bench caps, survival), the chance the game is still going, and how often the trigger is live (Grass in hand for Teal Dance, a KO last turn for Flip the Script…).</p></div>
+        <div class="callout"><h3>Definition</h3><p class="small">One unit, a <b>card-equivalent (CE)</b>, is the value of drawing one random card. Every Ability, attack effect and Trainer in this report is priced from one price list (below): count what the card does in units (cards drawn, cards searched, extra attachments…), multiply by the price, subtract the costs the text imposes. 1 Prize = <span class="kPrize"></span> CE, the rate the deck-level test picked. Damage and healing convert through Prizes: the current field averages <span id="hpPrize"></span> HP per Prize (the price list uses a rounded 140), and about 60% of damage progress ever turns into a KO, so 100 HP ≈ <span class="kDmg"></span> CE.</p><p class="small">Advantage per game = expected uses × CE per use. Expected uses come from the same simulation: when the card is reachable, how many copies are in play each turn (evolution lag, bench caps, survival), the chance the game is still going, and how often the trigger is live (Grass in hand for Teal Dance, a KO last turn for Flip the Script…).</p></div>
         <div class="callout"><h3>Turns of acceleration</h3><div id="accelBox" class="small"></div></div>
       </div>
       <h3>The price list</h3>
@@ -265,7 +266,7 @@ footer { color: var(--ink-3); font-size: var(--step--1); border-top: 1px solid v
         <div class="callout"><h3>How the weights are fit</h3><ul class="tight small">
           <li><b>Stage 1:</b> the win-rate and Day 2 change per extra copy of each common card, within its archetype. Evolution lines that always move together are merged.</li>
           <li><b>Stage 2:</b> those per-copy effects are explained by what <em>one more copy</em> adds. For Items that's its draw, search, acceleration and so on, with mild diminishing returns. For Supporters it's the same <em>minus the Supporter it displaces</em>, because you play one per turn. For engines it's the simulated marginal uses of the last copy.</li>
-          <li>Search, the best-measured resource, anchors the scale at 1.5 CE per card. A prior centred on my hand-set weights (±1 CE) keeps thinly identified components (look-and-pick, item lock, evolution tempo) from swinging wildly. The "data only" column drops the prior.</li>
+          <li>Search, the best-measured resource, anchors the scale at 1.5 CE per card. A prior centred on my hand-set weights (±<span class="kTau"></span> CE) pulls thinly identified components (look-and-pick, item lock, evolution tempo) back toward those weights. The "data only" column drops the prior.</li>
           <li>Marginal is not average. These weights price the next copy at the counts people actually play, so they come out lower for resources decks already have plenty of.</li></ul></div>
         <div class="callout"><h3>Headline</h3><div id="cHead" class="small"></div></div>
       </div>
@@ -281,14 +282,14 @@ footer { color: var(--ink-3); font-size: var(--step--1); border-top: 1px solid v
       </div>
       <div class="tscroll" id="dnTable"></div>
       <h3>Which weights answer which question</h3>
-      <p class="small muted">Both tests are out of sample. "Next copy" leaves each card out of the stage-2 fit and predicts its measured value. "Whole deck" leaves each archetype out and predicts its win rate and Day 2 rate from Deck Power (section 08). The score is the reduction in squared error compared with predicting the average; 0% is no better than guessing the average, and negative is worse.</p>
+      <p class="small muted">Both tests are out of sample. "Next copy" leaves each card out of the stage-2 fit and predicts its measured value. "Whole deck" leaves each archetype out and predicts its win rate and Day 2 rate from Deck Power (section 08). The score is the reduction in squared error compared with predicting the average; 0% is no better than guessing the average, and negative is worse. <span id="wtNote"></span></p>
       <div class="tscroll" id="wtTest"></div>
       <h3>Measured value of one more copy</h3>
-      <p class="small muted">Within-archetype, skill- and event-controlled. Values are relative to the card the slot would otherwise hold (usually a basic Energy or a one-of tech), so 0 means "as good as what it replaced". ±1.96 SE shown. ACE SPEC rows share a common level that is barely identified, since nearly every list plays exactly one; compare them with each other, not with other cards. That level moved by about 3 points when Louisville was added.</p>
+      <p class="small muted">Within-archetype, skill- and event-controlled. Values are relative to the card the slot would otherwise hold (usually a basic Energy or a one-of tech), so 0 means "as good as what it replaced". ±1.96 SE shown. ACE SPEC rows share a common level that is barely identified, since nearly every list plays exactly one; compare them with each other, not with other cards. That level once moved by about 3 points when a single event was added.</p>
       <div class="tbar"><input id="cvQ" type="search" placeholder="Filter cards" aria-label="Filter measured card values"><select id="cvType" aria-label="Card type"><option value="">All cards</option><option value="Trainer/Energy">Trainers &amp; Energy</option><option value="Pokémon">Pokémon</option></select><span class="count" id="cvCount"></span></div>
       <div class="tscroll" id="cvTable" style="max-height:520px"></div>
       <h3>Copy counts inside an archetype</h3>
-      <p class="small muted">Each row compares lists running that many copies with lists running the archetype's most common count (the baseline row), controlling for event and pilot skill. q is the false-discovery-adjusted p-value across all 695 archetype-card pairs. Big effects for cards that define a sub-variant (for example a Slowking list with no Metagross) are build differences, not the card itself.</p>
+      <p class="small muted">Each row compares lists running that many copies with lists running the archetype's most common count (the baseline row), controlling for event and pilot skill. q is the false-discovery-adjusted p-value across all <span id="nPairs"></span> archetype-card pairs. Big effects for cards that define a sub-variant (for example a Slowking list with no Metagross) are build differences, not the card itself.</p>
       <div class="tbar"><select id="ccArch" aria-label="Archetype"></select><select id="ccCard" aria-label="Card"></select></div>
       <div class="tscroll" id="ccTable" style="max-height:360px"></div>
       <h3>Diminishing returns by simulation</h3>
@@ -315,7 +316,7 @@ footer { color: var(--ink-3); font-size: var(--step--1); border-top: 1px solid v
       <div class="tbar"><input id="pcQ" type="search" placeholder="Filter cards" aria-label="Filter cards by name"><select id="pcCat" aria-label="Card type"><option value="">All cards</option><option value="pokemon">Pokémon</option><option value="trainer">Trainers</option><option value="energy">Energy</option></select><select id="pcSort" aria-label="Rank by"><option value="power_hand">Rank by Power / game</option><option value="power_per_copy">Rank by Power / copy</option><option value="offense">Rank by Prizes taken</option><option value="liability">Rank by Prizes given up</option><option value="power_fitted">Rank by Power (fitted weights)</option></select><span class="count" id="pcCount"></span></div>
       <div class="tscroll" id="pcTable"></div>
       <h3>Validation detail</h3>
-      <p class="small muted">Each archetype × format pair with 30+ lists and 300+ non-mirror games, with format averages removed. Leave-one-archetype-out score versus predicting the average, under three weightings (by games, games capped at 2,000, capped at 500) so Dragapult's sample doesn't decide everything. The exchange-rate rows show how 10 CE per Prize was picked.</p>
+      <p class="small muted">Each archetype × format pair with 30+ lists and 300+ non-mirror games, with format averages removed. Leave-one-archetype-out score versus predicting the average, under three weightings (by games, games capped at 2,000, capped at 500) so Dragapult's sample doesn't decide everything. The exchange-rate rows are the test behind <span class="kPrize"></span> CE per Prize.<span id="pvNote"></span></p>
       <div class="tscroll" id="pvTable"></div>
     </section>
 
@@ -355,8 +356,10 @@ footer { color: var(--ink-3); font-size: var(--step--1); border-top: 1px solid v
     <section id="japan">
       <div class="eyebrow">11 · Japan preview</div>
       <h2>Aura Seeker is already legal in Japan</h2>
-      <p class="muted">Japan has Standard sets through M7 (Aura Seeker), which has no English release yet; Storm Emeralda reached English as Delta Reign in November. The City League numbers use only the latest three weeks of results, so they show the format with Aura Seeker legal. Champions League Chiba (22 Nov) is the latest major. Japan's rotation (expected late January 2027) will be the first real post-H data, about three months before international.</p>
-      <div class="cols"><div><h3>Most-played cards not yet in English</h3><div class="tscroll" id="jpNew" style="max-height:420px"></div></div><div><h3>City League archetypes</h3><div class="tscroll" id="jpArch" style="max-height:420px"></div></div></div>
+      <p class="muted">Japan has Standard sets through M7 (Aura Seeker), which has no English release yet; Storm Emeralda reached English as Delta Reign in November. The City League numbers start when Aura Seeker first turned up in the lists (<span id="jpSpan"></span>). Champions League Chiba (22 Nov) is the latest major and was still played without it. Japan's rotation will be the first real post-H data: in 2026 it came 11 weeks before the international one.</p>
+      <div class="cols"><div><h3>Most-played cards not yet in English</h3><div class="tscroll" id="jpNew" style="max-height:420px"></div></div><div><h3>City League archetypes, before and since Aura Seeker</h3><div class="tscroll" id="jpArch" style="max-height:420px"></div></div></div>
+      <h3>Cards whose play rate moved most since Aura Seeker</h3>
+      <div class="tscroll" id="jpCards" style="max-height:420px"></div>
       <h3 id="jpMajorH">Latest Champions League: top lists</h3>
       <div class="tscroll" id="jpMajor" style="max-height:360px"></div>
       <p class="small muted" id="jpNote"></p>
@@ -377,7 +380,7 @@ footer { color: var(--ink-3); font-size: var(--step--1); border-top: 1px solid v
         <div><h3>Skill-adjusted deck strength</h3><p class="small">Fit a Bradley–Terry / logistic model on all <span class="num" id="nMatches"></span> recorded matches with a term for each player and each archetype. Players recur across events, so this separates "good deck" from "good pilots". The output is a deck-strength number that won't be fooled by one strong team piloting a rogue list.</p></div>
         <div><h3>Matchup engine and meta forecasting</h3><p class="small">Turn the pairings into a shrunk matchup matrix, compute expected win rate against any assumed field, then run replicator dynamics or a Nash solver to see where the meta drifts. Re-run on the survivor set (plus K decks as they appear) for a post-rotation forecast.</p></div>
         <div><h3>Rotation-loss in CE, not card counts</h3><p class="small">Started: section 08 shows the Power each deck carries in H cards. Next, refill each rotating slot with the best legal replacement from the replacement map and re-score, so the drop measures what a rebuilt deck loses rather than an empty slot.</p></div>
-        <div><h3>Fit the exchange rates to results</h3><p class="small">Done in 07b and tested in 08. The marginal fit beats the hand-set weights for "one more copy"; the hand-set weights win for summing a deck. Next: let retreat and acceleration vary by archetype, since Basic Box's Latias result contradicts the single pooled retreat weight.</p></div>
+        <div><h3>Fit the exchange rates to results</h3><p class="small">Done and tested in 07b. For one more copy of a card, the fitted prices beat guessing the average on both outcomes, now that the prior is ±4 CE instead of ±1; for a whole deck only the hand-set prices do. Next: let retreat and acceleration vary by archetype, since Basic Box's Latias result contradicts the single pooled retreat weight.</p></div>
         <div><h3>Card-level effects within an archetype</h3><p class="small">Inside one archetype, regress Day 2 on card counts (2 Budew vs 1, Latias vs none). Classify cards as core (≥90% inclusion, stable count), flex, or tech, and report each tech's lift with intervals. This turns "list optimization" into numbers.</p></div>
         <div><h3>Calibrate play-down with real logs</h3><p class="small">TCG Live battle logs (your own, or exports like Trainer Hill's battle journal) record which Pokémon were benched on which turn. A few hundred logs would replace my dig-rate and desire guesses with measured rates per archetype and matchup.</p></div>
         <div><h3>Recency, region and Day 2 weighting</h3><p class="small">Weight events with a half-life (newer counts more), split NA / EU / LATAM / OCE, and offer a "quality share" weighted to Day 2. These views differ a lot here: Japan's City League field is already a different shape from the international one.</p></div>
@@ -403,7 +406,7 @@ footer { color: var(--ink-3); font-size: var(--step--1); border-top: 1px solid v
           <li>Archetype labels are Limitless Labs' own. "Other" groups rogue lists.</li>
           <li>Top cut flags cover few players (top 8 to 16 per event), so top-cut columns are directional only.</li>
           <li>Labs standings are computed outside the official software and can contain small errors. A few players have no published list.</li>
-          <li>Trainer Hill's multi-deck matchup endpoint returned server errors, so matchups come from Labs pairings. Trainer Hill's archetype counts (17,292 decks from in-person and online events with 50+ players since 17 Sep, all divisions) were used as a cross-check. They show the same top six archetypes, with Dragapult at 12.1% there vs 17.4% at Masters Regionals.</li>
+          <li>Trainer Hill's multi-deck matchup endpoint returned server errors, so matchups come from Labs pairings. Trainer Hill's archetype counts (one snapshot from 8 October 2026: 17,292 decks from in-person and online events with 50+ players since 17 September, all divisions) were used as a cross-check. They show the same top six archetypes as the four Masters Regionals played by then, with Dragapult at 12.1% there vs 17.4% at those Regionals.</li>
           <li>The Advantage and play-down numbers are model outputs. The CE weights are now partly fitted to results (section 07b), but the uses-per-game side is still simulated.</li>
           <li><b>Battle logs:</b> Trainer Hill publishes no battle-log data. Its Battle Journal (free, stored in your browser) and Battle Journal+ (Patreon, login) are personal match trackers. They record deck, opponent, result, turn order and tags, not turn-by-turn logs, and nothing is shared publicly. TCG Live's own Battle Log text is the right source. <code>scripts/tcgl_logs.py</code> parses it (first turn each Pokémon hits the board, Abilities used, attacks, Items per turn, item-locked turns) and outputs the same quantities the simulations predict. Drop exported logs in <code>data/logs/</code> to calibrate.</li>
         </ul></div>
@@ -421,7 +424,7 @@ const DATA = /*__DATA__*/null;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const pct = (v, d = 1) => v == null ? "–" : (v * 100).toFixed(d) + "%";
-const fx = (v, d = 2) => v == null ? "–" : Number(v).toFixed(d);
+const fx = (v, d = 2) => v == null ? "–" : Number(v).toFixed(d).replace(/^-(0\.?0*)$/, "$1");      // no "-0.0"
 const int = v => v == null ? "–" : Math.round(v).toLocaleString("en-US");
 let MARKS = {};
 const mark = (legal, marks, name) => {
@@ -490,15 +493,17 @@ document.addEventListener("scroll", () => { tip.hidden = true; }, { passive: tru
 (function init() {
   const D = DATA, W = D.windows;
   MARKS = D.marks_by_name || {};
+  for (const [c, v] of [["kPrize", fx(D.knobs.PRIZE_TO_CE, 0)], ["kDmg", fx(D.knobs.CE.dmg * 100, 1)], ["kTau", fx((D.ce_meta || {}).prior_tau_ce, 0)]]) document.querySelectorAll("." + c).forEach(e => { e.textContent = v; });
   const cur = W.CUR || {};
   const nLists = D.archetypes.reduce((s, a) => s + (a.players || 0), 0);
   $("#gen").textContent = D.generated;
-  $("#nJpRe").textContent = int(D.jp_reprints_H);
+  $("#nJpRe").textContent = int((D.jp_reprints_H || 0) + (D.jp_reprints_legal || 0));
+  if (D.jp_reprints_legal) $("#jpReText").textContent = `${int(D.jp_reprints_legal)} of them carry a later mark, so those cards may get an English reprint that keeps them legal.`;
   const lastEv = (cur.events || [])[cur.events.length - 1] || {};
-  $("#thru").textContent = `Pokémon TCG Standard · data through Regional ${lastEv.city || ""}, ${lastEv.date || ""}`;
+  $("#thru").textContent = `Pokémon TCG Standard · data through Regional ${lastEv.city || ""}, ${lastEv.date || ""}${D.jp.cityleague_to ? `, and Japanese City Leagues to ${D.jp.cityleague_to}` : ""}`;
   $("#curEvents").textContent = `${cur.events.length} events since Delta Reign became legal (${cur.events.map(e => e.city).join(", ")}); the earlier 2027-season events are in the selector below`;
   document.querySelectorAll(".nEv").forEach(e => e.textContent = D.events.length);
-  $("#scope").innerHTML = `Current format (Delta Reign legal): ${int(cur.players)} players across ${cur.events.map(e => esc(e.city)).join(", ")}, with ${int(cur.day2)} Day 2 runs and ${cur.archetypes} labeled archetypes. Context: ${int((W.S27 || {}).players)} players from the earlier 2027-season events, Worlds 2026 (${int((W.WORLDS || {}).players)}) and ${int(((W.POR || {}).players || 0) + ((W.CRI || {}).players || 0))} players from the 2026-season Regionals after the G rotation, plus ${int(((D.jp.cityleague || {}).lists || 0) + ((D.jp.major || {}).lists || 0))} Japanese lists. Every list is checked card by card against every international print for rotation.`;
+  $("#scope").innerHTML = `Current format (Delta Reign legal): ${int(cur.players)} players across ${cur.events.map(e => esc(e.city)).join(", ")}, with ${int(cur.day2)} Day 2 runs and ${cur.archetypes} labeled archetypes. Context: ${int((W.S27 || {}).players)} players from the earlier 2027-season events, Worlds 2026 (${int((W.WORLDS || {}).players)}) and ${int(((W.POR || {}).players || 0) + ((W.CRI || {}).players || 0))} players from the 2026-season Regionals after the G rotation, plus ${int(["cityleague", "cityleague_earlier", "major"].reduce((s, k) => s + ((D.jp[k] || {}).lists || 0), 0))} Japanese lists. Every list is checked card by card against every international print for rotation.`;
   const tiers = Object.fromEntries((D.tiers || []).map(t => [t.tier, t]));
   const dies = (tiers.Dies || {}).share || 0, loses = (tiers.Loses || {}).share || 0;
   const bud = (D.budew_CUR || {}), bm = bud.model || {};
@@ -648,13 +653,13 @@ document.addEventListener("scroll", () => { tip.hidden = true; }, { passive: tru
   // ---- pokemon advantage
   $("#hpPrize").textContent = Math.round((D.damage_meta || {}).hp_per_prize_meta || 134);
   (function priceList() {
-    const K = (D.knobs || {}).CE || {};
+    const K = (D.knobs || {}).CE || {}, fitW = g => ((D.ce_weights || []).find(r => r.group === g) || {}).fitted_weight;
     const L = { draw: ["Draw a card", "per card"], select2: ["Look at 2, keep 1", "per pick"], tutor: ["Search a specific card", "per card"],
       recover: ["Card back from the discard", "per card"], accel: ["Extra Energy attachment (tempo)", "per attachment beyond your one per turn"],
       energy_card: ["Energy into play not from your hand", "per Energy (the card itself)"], retreat_energy: ["Retreat cost saved", "per Energy (card + re-attaching = 2)"],
-      gust: ["Gust", "per use (the regression prices it at ~1.4 searches)"], opp_card: ["Opponent's hand disrupted", "per card"],
+      gust: ["Gust", `per use (the regression prices it at ~${fx(fitW("gust") / fitW("tutor"), 1)} searches)`], opp_card: ["Opponent's hand disrupted", "per card"],
       energy_denial: ["Opposing Energy removed", "per Energy (their card + their attachment)"], item_lock: ["Item lock", "per locked turn"],
-      evo_tempo: ["Evolution turn skipped", "per Rare Candy-style skip"], dmg: ["Damage", "per 100 HP (0.71 Prize × 60% realized × 10)"],
+      evo_tempo: ["Evolution turn skipped", "per Rare Candy-style skip"], dmg: ["Damage", `per 100 HP (0.71 Prize × 60% realized × ${fx(D.knobs.PRIZE_TO_CE, 0)})`],
       heal: ["Healing / extra HP", "per 100 HP (same rate as damage)"], prize: ["Extra Prize", "per Prize"], turn_end: ["Your turn ends", "per expected Prize your skipped attack would have taken"],
       discard: ["Discard as a cost", "per card"], hand_reset: ["Your hand shuffled away", "per card"] };
     const rows = Object.entries(K).filter(([k]) => L[k]).map(([k, v]) => ({ k, what: L[k][0], unit: L[k][1], ce: (k === "dmg" || k === "heal") ? v * 100 : v }));
@@ -720,9 +725,10 @@ document.addEventListener("scroll", () => { tip.hidden = true; }, { passive: tru
     $("#cHead").innerHTML = `<ul class="tight">
       <li>Scale: one CE per game from one more copy is worth about <b>${(wrPerCe * 100).toFixed(2)}</b> match-win points and <b>${(d2PerCe * 100).toFixed(2)}</b> Day 2 points. The scale is anchored on search (1 card searched = 1.5 CE, the best-identified resource).</li>
       <li>Fit quality (weighted correlation with measured per-copy value): hand-set weights ${fx(M.corr_hand_wr, 2)} → fitted ${fx(M.corr_fit_wr, 2)} on win rate; ${fx(M.corr_hand_d2, 2)} → ${fx(M.corr_fit_d2, 2)} on Day 2.</li>
-      <li>Search: <b>${fx((W.tutor || {}).fitted_weight, 2)}</b> CE per card searched (hand-set 1.5). Draw: <b>${fx((W.draw || {}).fitted_weight, 2)}</b> (hand-set 1.0). Acceleration: <b>${fx((W.accel || {}).fitted_weight, 2)}</b> per extra attachment (hand-set 2.0).</li>
+      <li>Search: <b>${fx((W.tutor || {}).fitted_weight, 2)}</b> CE per card searched (hand-set ${fx((W.tutor || {}).hand_weight, 1)}). Draw: <b>${fx((W.draw || {}).fitted_weight, 2)}</b> (hand-set ${fx((W.draw || {}).hand_weight, 1)}). Acceleration: <b>${fx((W.accel || {}).fitted_weight, 2)}</b> per extra attachment (hand-set ${fx((W.accel || {}).hand_weight, 1)}).</li>
       <li>The average Supporter play is worth <b>${fx(Object.entries(M.avg_supporter_components || {}).reduce((s, [g, x]) => s + x * ((W[g] || {}).fitted_weight || 0), 0), 2)}</b> fitted CE. That's the bar a Supporter has to clear on the turn you play it.</li>
-      <li>Discards and hand shuffles come out <em>positive</em> at the margin, not as costs. Ultra Ball fodder fuels recursion, and Lillie's / Unfair Stamp reshuffles refresh dead hands.</li></ul>`;
+      ${(W.cost || {}).fitted_weight > 0 ? "<li>Discards and hand shuffles come out <em>positive</em> at the margin, not as costs. Ultra Ball fodder fuels recursion, and Lillie's / Unfair Stamp reshuffles refresh dead hands.</li>" : ""}</ul>`;
+    $("#nPairs").textContent = int(new Set((D.count_effects || []).map(r => r.deck_id + "|" + r.card)).size);
     const LBL = { draw: "Draw (per card)", select: "Look-and-pick (per pick)", tutor: "Search (per card)", recover: "Recover from discard (per card)", accel: "Energy acceleration (per extra attachment)", energy_card: "Energy into play not from hand (per card)", energy_denial: "Opposing Energy removed (per Energy)", prize: "Prizes (extra taken / lost to an ended turn)", retreat: "Retreat saved (per Energy)", gust: "Gust (per use)", disruption: "Opponent hand disruption (per card)", item_lock: "Item lock (per locked turn)", evo_tempo: "Evolution turn skipped", damage_100hp: "Damage (per 100 HP)", heal_100hp: "Healing / HP added (per 100 HP)", cost: "Costs (per card discarded or shuffled away)", ace: "Being an ACE SPEC (level poorly identified)" };
     table($("#ceTable"), D.ce_weights || [], [
       { k: "group", l: "Resource", nm: 1, f: v => esc(LBL[v] || v) },
@@ -785,12 +791,15 @@ document.addEventListener("scroll", () => { tip.hidden = true; }, { passive: tru
       return { ...r, sig: lo > 0 ? "above 0" : hi < 0 ? "below 0" : "no", drivers: (drv[r.group] || []).length };
     });
     const sig = rows.filter(r => r.sig !== "no");
-    const d = g => (drv[g] || []).map(x => `${esc(x.name)} ${x.measured_pts_per_copy >= 0 ? "+" : ""}${fx(x.measured_pts_per_copy, 1)}`).slice(0, 3).join(", ");
+    const one = x => `${esc(x.name)} ${x.measured_pts_per_copy >= 0 ? "+" : ""}${fx(x.measured_pts_per_copy, 1)}`;
+    const d = g => (drv[g] || []).map(one).slice(0, 3).join(", ");
+    const many = g => ["no card", "one card", "two cards", "three cards"][(drv[g] || []).length] || "several cards";
+    const state = g => ({ "above 0": "clearly positive", "below 0": "clearly negative" })[(rows.find(r => r.group === g) || {}).sig] || "indistinguishable from zero";
     $("#dnHow").innerHTML = [
       `Only <b>${sig.length} of ${rows.length}</b> resources are clear of zero at 95%: ${sig.map(r => `${esc((LBL[r.group] || r.group).split(" (")[0].toLowerCase())} (${r.sig === "above 0" ? "+" : "−"})`).join(", ")}. The rest are noise around zero, not evidence of a cost.`,
-      `Evolution tempo rests on two cards (${d("evo_tempo")}) and item lock on one (${d("item_lock")}). Those "weights" are really those cards' own measurements.`,
-      `Acceleration: ${d("accel")}. Crispin and Rosa's pull it below zero, Janine's and Glass Trumpet pull it up. Net: indistinguishable from zero.`,
-      `Retreat is the one resource that is clearly negative: ${d("retreat")}. Decks already have enough ways to switch, so another one loses to whatever it replaced.`,
+      `Evolution tempo rests on ${many("evo_tempo")} (${d("evo_tempo")}) and item lock on ${many("item_lock")} (${d("item_lock")}). Those "weights" are really those cards' own measurements.`,
+      `Acceleration is ${state("accel")}: ${(drv.accel || []).map(one).join(", ")}.`,
+      `Retreat is ${state("retreat")}: ${d("retreat")}.${(rows.find(r => r.group === "retreat") || {}).sig === "below 0" ? " Decks already have enough ways to switch, so another one loses to whatever it replaced." : ""}`,
       `Healing and damage are set mostly by one-of matchup techs (${d("heal_100hp")}; ${d("damage_100hp")}). They're measured against the whole field, so they look weak on average.`,
     ].map(x => `<li>${x}</li>`).join("");
     table($("#dnTable"), rows, [
@@ -805,12 +814,15 @@ document.addEventListener("scroll", () => { tip.hidden = true; }, { passive: tru
     const g = (m, k) => (pv[m] || {})[k];
     const sk = v => v == null ? "–" : `${v >= 0 ? "+" : "−"}${Math.abs(v * 100).toFixed(0)}%`;
     const best = r => { const xs = [r.hand, r.fit, r.data]; const m = Math.max(...xs.map(x => x ?? -9)); return k => (r[k] === m ? `<b>${sk(r[k])}</b>` : sk(r[k])); };
+    const tauKey = Number((D.ce_meta || {}).prior_tau_ce || 0).toFixed(1);
     const tRows = [
-      { q: "Next copy of a card (within archetype)", o: "Win rate", hand: cv["wr|hand"], fit: cv["wr|1.0"], data: cv["wr|data"] },
-      { q: "Next copy of a card (within archetype)", o: "Day 2", hand: cv["d2|hand"], fit: cv["d2|1.0"], data: cv["d2|data"] },
+      { q: "Next copy of a card (within archetype)", o: "Win rate", hand: cv["wr|hand"], fit: cv["wr|" + tauKey], data: cv["wr|data"] },
+      { q: "Next copy of a card (within archetype)", o: "Day 2", hand: cv["d2|hand"], fit: cv["d2|" + tauKey], data: cv["d2|data"] },
       { q: "Whole deck, summed over 60 (between archetypes)", o: "Win rate", hand: g("Power, hand-set weights", "skill_wr_cap2000"), fit: g("Power, fitted weights", "skill_wr_cap2000"), data: g("Power, data-only weights", "skill_wr_cap2000") },
       { q: "Whole deck, summed over 60 (between archetypes)", o: "Day 2", hand: g("Power, hand-set weights", "skill_day2_cap2000"), fit: g("Power, fitted weights", "skill_day2_cap2000"), data: g("Power, data-only weights", "skill_day2_cap2000") },
     ];
+    const say = r => { const ok = [["hand", "hand-set"], ["fit", "fitted"], ["data", "data-only"]].filter(k => r[k[0]] >= 0.01).sort((a, b) => r[b[0]] - r[a[0]]); return ok.length ? ok.map(k => `${k[1]} (${sk(r[k[0]])})`).join(", ") : "none by 1% or more"; };
+    $("#wtNote").innerHTML = `<b>What beats guessing the average</b>: for one more copy, ${say(tRows[0])} on win rate and ${say(tRows[1])} on Day 2; for a whole deck, ${say(tRows[2])} on win rate and ${say(tRows[3])} on Day 2.`;
     table($("#wtTest"), tRows, [
       { k: "q", l: "Question", nm: 1 }, { k: "o", l: "Outcome" },
       { k: "hand", l: "Hand-set", n: 1, f: (v, r) => best(r)("hand") },
@@ -839,11 +851,11 @@ document.addEventListener("scroll", () => { tip.hidden = true; }, { passive: tru
       [fx((byP[0] || {}).power_hand, 0), `Deck Power of ${esc((byP[0] || {}).name || "")}, the highest with 30+ lists`],
     ].map(([v, l]) => `<div class="fig"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("");
     $("#powDef").innerHTML = [
-      `<b>Effect</b>: uses or plays per game × CE per use, at the hand-set weights (they won the deck-level test). Damage and healing convert through Prizes the same way attacks do: 100 HP ≈ 0.71 Prize of progress, of which ~60% turns into KOs, so ≈ 4.3 CE.`,
+      `<b>Effect</b>: uses or plays per game × CE per use, at the hand-set weights (they won the deck-level test). Damage and healing convert through Prizes the same way attacks do: 100 HP ≈ 0.71 Prize of progress, of which ~60% turns into KOs, so ≈ ${fx(D.knobs.CE.dmg * 100, 1)} CE.`,
       `<b>Prizes taken</b>: the card's share of its deck's attacks × attacks per game × Prizes per attack. Prizes per attack is measured against 1,500 real lists from the same format. Each attack hits the Active (Weakness and Resistance applied), or the best gust target on the field's ${pct(cm.p_gust, 0)} of gusted attacks, plus spread and snipe KOs.`,
       `<b>Prizes given up</b>: the field's attack pool (${fx(cm.attacks_per_game, 1)} attacks per game) hitting the card as the Active, as the best gust target (sure KOs first), or with spread. Self-KOs such as Cursed Blast count too. A copy can only be KO'd once, and a deck gives up at most 6 Prizes.`,
       `Raw Prize progress counts 2-hit damage that never cashes in (heals, retreats, games ending), so it is scaled by ${fx(cm.kappa, 2)}. That makes the average deck take ${fx(PC.prizes_taken_per_game, 1)} Prizes per game.`,
-      `<b>Power = Effect + ${fx(PC.ce_per_prize, 0)} × (Prizes taken − Prizes given up)</b>. A deck generates about ${fx(avgEff, 0)} CE of resources per game to take ${fx(PC.prizes_taken_per_game, 1)} Prizes, so the 3 CE per Prize I started with was far too cheap. Every table in the report now uses 10.`,
+      `<b>Power = Effect + ${fx(PC.ce_per_prize, 0)} × (Prizes taken − Prizes given up)</b>. A deck generates about ${fx(avgEff, 0)} CE of resources per game to take ${fx(PC.prizes_taken_per_game, 1)} Prizes, so the 3 CE per Prize I started with was far too cheap. Every table in the report uses ${fx(PC.ce_per_prize, 0)}.`,
     ].map(x => `<li>${x}</li>`).join("");
     $("#powVal").innerHTML = [
       `Across ${int(PC.n_units)} archetype × format pairs (${int(PC.n_archetypes)} archetypes), Deck Power ranks win rate at Spearman <b>${fx(hp.spearman_wr, 2)}</b> and Day 2 rate at <b>${fx(hp.spearman_day2, 2)}</b>.`,
@@ -938,6 +950,9 @@ document.addEventListener("scroll", () => { tip.hidden = true; }, { passive: tru
     $("#pcQ").addEventListener("input", e => { pcQ = e.target.value.toLowerCase(); pcT.render(); });
     $("#pcCat").addEventListener("change", e => { pcCat = e.target.value; pcT.render(); });
     $("#pcSort").addEventListener("change", e => pcT.set({ sort: e.target.value }));
+    const rate = r => +((r.model.match(/^Hand-set, (\d+) CE/) || [])[1]);
+    const bestR = (D.power_valid || []).filter(rate).sort((a, b) => b.skill_wr_cap2000 - a.skill_wr_cap2000)[0];
+    if (bestR && rate(bestR) !== PC.ce_per_prize) $("#pvNote").textContent = ` On the current data ${rate(bestR)} CE scores slightly better (${sk(bestR.skill_wr_cap2000)} against ${sk(hp.skill_wr_cap2000)} on win rate with games capped at 2,000).`;
     table($("#pvTable"), D.power_valid || [], [
       { k: "model", l: "Model", nm: 1 },
       { k: "spearman_wr", l: "Spearman, win %", n: 1, f: v => fx(v, 2) },
@@ -1110,9 +1125,19 @@ document.addEventListener("scroll", () => { tip.hidden = true; }, { passive: tru
     { k: "name", l: "Card" }, { k: "set", l: "Set" }, { k: "inclusion", l: "City League inclusion", bar: 1, f: (v, r, m) => barCell(v, m) }, { k: "avg_copies", l: "Copies", n: 1, f: v => fx(v, 2) },
   ], { sort: "inclusion" });
   const cl = (D.jp.cityleague || {});
-  table($("#jpArch"), Object.entries(cl.archetypes || {}).map(([k, v]) => ({ deck: k, ...v })), [
+  const chg = (v, r) => v == null ? "–" : `<b>${v >= 0 ? "+" : "−"}${fx(Math.abs(v) * 100, 1)}</b> <span class="muted small">±${fx(196 * r.change_se, 1)}</span>`;
+  if ((D.jp_trend || []).length) table($("#jpArch"), D.jp_trend, [
+    { k: "name", l: "Archetype (by icons)", nm: 1 }, { k: "lists_now", l: "Lists", n: 1, f: int }, { k: "now", l: "Share now", bar: 1, f: (v, r, m) => barCell(v, m) },
+    { k: "before", l: "Before", n: 1, f: v => pct(v) }, { k: "change", l: "Change (pts)", n: 1, f: chg },
+  ], { sort: "now" });
+  else table($("#jpArch"), Object.entries(cl.archetypes || {}).map(([k, v]) => ({ deck: k, ...v })), [
     { k: "deck", l: "Archetype (by icons)" }, { k: "lists", l: "Lists", n: 1, f: int }, { k: "share", l: "Share", bar: 1, f: (v, r, m) => barCell(v, m) },
   ], { sort: "lists" });
+  table($("#jpCards"), (D.jp_trend_cards || []).slice().sort((a, b) => Math.abs(b.change) - Math.abs(a.change)).slice(0, 40), [
+    { k: "name", l: "Card", nm: 1, f: (v, r) => `${mark(r.legal_post, r.marks, v)} ${esc(v)}` }, { k: "now", l: "In lists now", bar: 1, f: (v, r, m) => barCell(v, m) },
+    { k: "before", l: "Before", n: 1, f: v => pct(v) }, { k: "change", l: "Change (pts)", n: 1, f: chg },
+  ], { sort: "change" });
+  $("#jpSpan").textContent = `${D.jp.cityleague_from || ""} to ${D.jp.cityleague_to || ""}`;
   const mj = (D.jp.major_latest || {});
   if (mj.lists) {
     $("#jpMajorH").textContent = `${(mj.event_names || ["Latest Champions League"])[0]}: top ${mj.lists} lists`;
@@ -1120,7 +1145,7 @@ document.addEventListener("scroll", () => { tip.hidden = true; }, { passive: tru
       { k: "deck", l: "Archetype" }, { k: "lists", l: "Lists", n: 1, f: int }, { k: "share", l: "Share", bar: 1, f: (v, r, m) => barCell(v, m) },
     ], { sort: "lists" });
   } else { $("#jpMajorH").hidden = true; }
-  $("#jpNote").textContent = `${int(cl.lists)} City League top lists from ${int(cl.events)} events between ${D.jp.cityleague_from || ""} and ${D.jp.cityleague_to || ""} (top 16 each); Budew is in ${pct(cl.budew_inclusion, 0)} of them, and the average Japanese list has ${fx(cl.avg_rotating_cards_per_list, 1)} rotating cards. Earlier majors (CL Aichi, JCS 2026, CL Yokohama) and the late-September City Leagues are in the data folder.`;
+  $("#jpNote").textContent = `${int(cl.lists)} City League top lists from ${int(cl.events)} events between ${D.jp.cityleague_from || ""} and ${D.jp.cityleague_to || ""} (up to 16 each, so these are top finishers, not the whole field); Budew is in ${pct(cl.budew_inclusion, 0)} of them, and the average list has ${fx(cl.avg_rotating_cards_per_list, 1)} rotating cards. "Before" is ${int((D.jp.cityleague_earlier || {}).lists)} lists from ${int((D.jp.cityleague_earlier || {}).events)} events, ${D.jp.before_from || ""} to ${D.jp.before_to || ""}; no City Leagues were held from 16 November to 4 December. Changes are shown with ±1.96 standard errors, counting each City League as one draw. Two Pokémon in either icon order count as one archetype. Earlier majors (CL Aichi, JCS 2026, CL Yokohama) are in the data folder.`;
 
   // ---- cards
   $("#nCards").textContent = int(D.n_cards_seen);
@@ -1160,27 +1185,29 @@ document.addEventListener("scroll", () => { tip.hidden = true; }, { passive: tru
   const PWc = Object.fromEntries((D.power_cards || []).map(c => [c.name, c]));
   const pwc = n => PWc[n] ? fx(PWc[n].power_hand, 1) : "–";
   const gap = a => `${esc(a.name)} ${a.wr_vs_pred >= 0 ? "+" : "−"}${Math.abs(a.wr_vs_pred * 100).toFixed(0)}`;
+  const aces = (D.card_values || []).filter(r => (D.ace_names || []).includes(r.name)).sort((a, b) => b.wr_per_copy - a.wr_per_copy);
+  $("#aceTop").textContent = aces.length >= 3 ? `Among the ACE SPECs that vary enough within archetypes to measure, the regression ranks ${aces[0].name}, ${aces[1].name} and ${aces[2].name} highest.` : "";
   const qs = [
-    [`Deck Power, highest with 30+ lists: ${PWs.slice(0, 5).map(a => `${esc(a.name)} ${fx(a.power_hand, 0)}`).join(", ")}. Lowest: ${PWs.slice(-4).reverse().map(a => `${esc(a.name)} ${fx(a.power_hand, 0)}`).join(", ")}. Does the top read like the decks with the most going on per turn?`, "Power model (section 08), 10 CE per Prize"],
+    [`Deck Power, highest with 30+ lists: ${PWs.slice(0, 5).map(a => `${esc(a.name)} ${fx(a.power_hand, 0)}`).join(", ")}. Lowest: ${PWs.slice(-4).reverse().map(a => `${esc(a.name)} ${fx(a.power_hand, 0)}`).join(", ")}. Does the top read like the decks with the most going on per turn?`, `Power model (section 08), ${fx(D.knobs.PRIZE_TO_CE, 0)} CE per Prize`],
     [`Furthest below their Power (win-rate points vs predicted): ${PWg.slice(0, 5).map(gap).join(", ")}. Furthest above: ${PWg.slice(-3).reverse().map(gap).join(", ")}. Are the underperformers decks that look strong on paper but have bad matchups or brick, or is the model overrating something they share?`, "Gap = actual − predicted win rate"],
     [`Card Power per game: Dragapult ex ${pwc("Dragapult ex")}, N's Zoroark ex ${pwc("N's Zoroark ex")}, Munkidori ${pwc("Munkidori")}, Teal Mask Ogerpon ex ${pwc("Teal Mask Ogerpon ex")}, Lillie's Determination ${pwc("Lillie's Determination")}. Support Pokémon that give up more than they produce: Meowth ex ${pwc("Meowth ex")}, Budew ${pwc("Budew")}, Mew ex ${pwc("Mew ex")}, Pecharunt ex ${pwc("Pecharunt ex")}. Budew's cost is mostly Phantom Dive sniping it for a Prize. Does that match how often it actually happens?`, "Liability targeting: Active / best gust target / spread"],
-    [`Fitted exchange rates: one card searched ≈ <b>${fx((Wt.tutor || {}).fitted_weight, 2)}</b> CE, one card drawn ≈ <b>${fx((Wt.draw || {}).fitted_weight, 2)}</b>, one extra Energy attachment ≈ <b>${fx((Wt.accel || {}).fitted_weight, 2)}</b>, one retreat Energy saved ≈ <b>${fx((Wt.retreat || {}).fitted_weight, 2)}</b>, one gust ≈ <b>${fx((Wt.gust || {}).fitted_weight, 2)}</b>. Does searching beating drawing at the margin match how these decks feel?`, "Regression (section 07b); prior width τ = 1 CE"],
-    [`Measured value of one more copy (win-rate points): Gwynn ${wpc("Gwynn")}, Lillie's Determination ${wpc("Lillie's Determination")}, Judge ${wpc("Judge")}, Dawn ${wpc("Dawn")}, Hilda ${wpc("Hilda")}. Dawn trails Lillie's and Gwynn, in line with your read.`, "Measured, not modeled"],
-    [`Search Items measure strongly: Ultra Ball ${wpc("Ultra Ball")}, Buddy-Buddy Poffin ${wpc("Buddy-Buddy Poffin")}, Poké Pad ${wpc("Poké Pad")} per copy. Rare Candy ${wpc("Rare Candy")} and Switch ${wpc("Switch")} come out negative at current counts.`, "Measured; negative means the marginal copy underperforms a typical flex card"],
+    [`Fitted exchange rates: one card searched ≈ <b>${fx((Wt.tutor || {}).fitted_weight, 2)}</b> CE, one card drawn ≈ <b>${fx((Wt.draw || {}).fitted_weight, 2)}</b>, one extra Energy attachment ≈ <b>${fx((Wt.accel || {}).fitted_weight, 2)}</b>, one retreat Energy saved ≈ <b>${fx((Wt.retreat || {}).fitted_weight, 2)}</b>, one gust ≈ <b>${fx((Wt.gust || {}).fitted_weight, 2)}</b>. Does searching beating drawing at the margin match how these decks feel?`, `Regression (section 07b); prior width ±${fx((D.ce_meta || {}).prior_tau_ce, 0)} CE`],
+    [`Measured value of one more copy (win-rate points): Gwynn ${wpc("Gwynn")}, Lillie's Determination ${wpc("Lillie's Determination")}, Judge ${wpc("Judge")}, Dawn ${wpc("Dawn")}, Hilda ${wpc("Hilda")}.${["Gwynn", "Lillie's Determination"].every(n => CV[n] && CV.Dawn && CV.Dawn.wr_per_copy < CV[n].wr_per_copy) ? " Dawn trails Lillie's and Gwynn, in line with your read." : ""}`, "Measured, not modeled"],
+    [`Search Items measure strongly: Ultra Ball ${wpc("Ultra Ball")}, Buddy-Buddy Poffin ${wpc("Buddy-Buddy Poffin")}, Poké Pad ${wpc("Poké Pad")} per copy.${(() => { const neg = ["Rare Candy", "Switch"].filter(n => CV[n] && CV[n].wr_per_copy < 0); return neg.length ? ` ${neg.map(n => `${n} ${wpc(n)}`).join(" and ")} ${neg.length > 1 ? "come" : "comes"} out negative at current counts.` : ""; })()}`, "Measured; negative means the marginal copy underperforms a typical flex card"],
     [`Teal Mask Ogerpon ex copies. Simulated Teal Dances per game in Basic Box at 1/2/3/4 copies: ${[1, 2, 3, 4].map(k => fx(TC["Teal Mask Ogerpon ex|" + k], 1)).join(" / ")}, so the 3rd and 4th copies add almost nothing once Grass in hand binds. Measured: Raging Bolt Ogerpon ${ccTxt("Raging Bolt Ogerpon", "Teal Mask")}; Basic Box ${ccTxt("Basic Box", "Teal Mask")}.`, "Grass-in-hand cap; copy curves"],
     [`Latias ex: the simulation says the 2nd copy adds ~${fx((TC["Latias ex|2"] || 0) - (TC["Latias ex|1"] || 0), 1)} uses (Prize insurance). Measured: Basic Box ${ccTxt("Basic Box", "Latias")}; Slowking ${ccTxt("Slowking", "Latias")}.`, "Copy curves; count effects"],
     [`Budew in Dragapult: ${ccTxt("Dragapult", "Budew")}. The simulation now credits the 2nd Budew through better turn-1 access (${fx(TC["Budew|1"], 2)} → ${fx(TC["Budew|2"], 2)} lock turns per game).`, "Budew early-turn weights [0.95, 0.6, 0.25]"],
-    [`ACE SPECs measure at Secret Box ${wpc("Secret Box")}, Unfair Stamp ${wpc("Unfair Stamp")}, Enriching Energy ${wpc("Enriching Energy")}, Prime Catcher ${wpc("Prime Catcher")}, Hero's Cape ${wpc("Hero's Cape")}, and every one of them rotates. Does losing the ACE slot feel like the biggest single change?`, "Measured; compare ACE SPECs with each other, since their shared level is poorly identified"],
-    [`Fezandipiti ex reaches the board in ${pct((S["Fezandipiti ex"] || {}).p_played_if_in_deck, 0)} of games when listed; Latias ex ${pct((S["Latias ex"] || {}).p_played_if_in_deck, 0)}; Meowth ex ${pct((S["Meowth ex"] || {}).p_played_if_in_deck, 0)}. Unchanged from round 1 except the prized-search fix.`, "Play-down model"],
+    [`ACE SPECs measure at ${aces.slice(0, 6).map(r => `${esc(r.name)} ${wpc(r.name)}`).join(", ")}, and every one of them rotates. Does losing the ACE slot feel like the biggest single change?`, "Measured; compare ACE SPECs with each other, since their shared level is poorly identified"],
+    [`Fezandipiti ex reaches the board in ${pct((S["Fezandipiti ex"] || {}).p_played_if_in_deck, 0)} of games when listed; Latias ex ${pct((S["Latias ex"] || {}).p_played_if_in_deck, 0)}; Meowth ex ${pct((S["Meowth ex"] || {}).p_played_if_in_deck, 0)}.`, "Play-down model"],
   ];
   $("#eyeQs").innerHTML = qs.map((q, i) => `<div class="q"><span class="qn">${i + 1}</span><div><p>${q[0]}</p><p class="small muted">Knob: ${q[1]}</p></div></div>`).join("");
 
   // ---- sources & events
   $("#sourceList").innerHTML = [
     `<b>Limitless Labs</b> (labs.limitlesstcg.com): standings, Day 2 / top-cut flags, round-by-round pairings and full decklists for ${D.events.length} events (${int(D.events.reduce((s, e) => s + (e.n_lists || 0), 0))} lists, ${int(D.n_matches)} matches).`,
-    `<b>Limitless TCG</b>: card pages and every international and Japanese print of ${int(D.n_cards_seen)}+ cards for regulation marks; Champions League Yokohama, JCS 2026, CL Aichi and current Japanese City League top lists.`,
-    `<b>pokemon-tcg-data</b>: structured card text (HP, attacks, abilities, Weakness, retreat) through 30th Celebration.`,
-    `<b>Trainer Hill</b>: archetype counts across in-person and online events (50+ players) as a cross-check.`,
+    `<b>Limitless TCG</b>: card pages and every international and Japanese print of ${int(D.n_cards_all)} cards for regulation marks; top lists of Champions League Yokohama, JCS 2026, CL Aichi and CL Chiba, and the top 16 of ${int(["cityleague", "cityleague_earlier"].reduce((s, k) => s + ((D.jp[k] || {}).events || 0), 0))} Japanese City Leagues (${D.jp.before_from || D.jp.cityleague_from || ""} to ${D.jp.cityleague_to || ""}).`,
+    `<b>pokemon-tcg-data</b>: structured card text (HP, attacks, abilities, Weakness, retreat) through Delta Reign; cards it lacks are read from their Limitless page.`,
+    `<b>Trainer Hill</b>: archetype counts across in-person and online events (50+ players), one snapshot from 8 October 2026, as a cross-check.`,
   ].map(x => `<li>${x}</li>`).join("");
   table($("#evTable"), D.events, [
     { k: "tid", l: "Labs id" }, { k: "city", l: "Event" }, { k: "type", l: "Type" }, { k: "date", l: "Date" }, { k: "players", l: "Players", n: 1, f: int }, { k: "n_lists", l: "Lists", n: 1, f: int }, { k: "window", l: "Window" },

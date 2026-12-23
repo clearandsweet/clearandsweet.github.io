@@ -183,11 +183,10 @@ FIT = ce_weights.load(D)
 eng_rows = []
 for _, r in S.iterrows():
     eng = C.ENGINES.get(r["name"])
-    if not eng: continue
+    if not eng or not r["engine_copies"]: continue
     uses = engine_uses(eng, r, opp_avg)
-
     v = eng["value"]
-    eng_rows.append({"uid": r["uid"], "deck_id": r["deck_id"], "name": r["name"], "copies": r["copies"], "uses_per_game": uses,
+    eng_rows.append({"uid": r["uid"], "deck_id": r["deck_id"], "name": r["name"], "copies": r["engine_copies"], "uses_per_game": uses,
                      "ce_per_use": value_ce(v), "ce_per_game": uses * value_ce(v),
                      "ce_per_use_fitted": ce_weights.price(v, FIT) if FIT else np.nan,
                      "ce_per_game_fitted": uses * ce_weights.price(v, FIT) if FIT else np.nan,
@@ -212,10 +211,12 @@ eng_sum = E.groupby("name").apply(lambda g: pd.Series({
     "item_lock_turns_per_game": np.average(g["item_lock_turns_per_game"], weights=g["w"]),
     "damage_hp_per_game": np.average(g["damage_hp_per_game"], weights=g["w"]),
     "heal_hp_per_game": np.average(g["heal_hp_per_game"], weights=g["w"])}), include_groups=False)
-eng_sum["field_inclusion"] = [pl["uid"].map(lambda u: n in names_of[u]).mean() for n in eng_sum.index]
+ok_lc = lc[lc["uid"].isin(pl["uid"]) & lc["card_key"].map(lambda k: attrs.get(k, {}).get("engine_ok", False))]      # prints with the Ability / attack
+eng_sum["field_inclusion"] = ok_lc.groupby("name")["uid"].nunique().reindex(eng_sum.index).fillna(0) / N
 eng_sum["meta_advantage_ce_per_100_games"] = eng_sum["advantage_ce_per_game"] * eng_sum["field_inclusion"] * 100
-top_key = lc.groupby(["name", "card_key"])["uid"].nunique().reset_index().sort_values("uid", ascending=False).drop_duplicates("name").set_index("name")["card_key"]
-eng_sum["legal_post_rotation"] = [int(attrs.get(top_key.get(n), {}).get("legal_post", 0)) for n in eng_sum.index]
+def top_print(d): return d.groupby(["name", "card_key"])["uid"].nunique().reset_index().sort_values("uid", ascending=False).drop_duplicates("name").set_index("name")["card_key"]
+top_key, top_ok = top_print(lc), top_print(ok_lc)
+eng_sum["legal_post_rotation"] = [int(attrs.get(top_ok.get(n), {}).get("legal_post", 0)) for n in eng_sum.index]
 eng_sum.sort_values("advantage_ce_per_game", ascending=False).to_csv(os.path.join(O, f"advantage_pokemon_{TAG}.csv"))
 
 # ---------- trainers ----------

@@ -6,19 +6,22 @@ import csv, json, os, re, sys, time, urllib.request
 D = sys.argv[1]
 cache_p = os.path.join(D, "cards", "jp_print_marks.json")
 cache = json.load(open(cache_p)) if os.path.exists(cache_p) else {}
-lc = json.load(open(os.path.join(D, "cards", "limitless_cache.json")))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from carddb import CardDB
+lc = CardDB(D).lcache
 rows = list(csv.DictReader(open(os.path.join(D, "processed", "cards.csv"))))
-MEGA = re.compile(r"^(M\d|M\d[a-zA-Z]|MA|MBD|MBG|MC|MEE|MEM|MEZ|MF|MP|MP1|M\d+[a-z]?)$")
-todo = set()
+MEGA = re.compile(r"^(M\d+[a-zA-Z]?|MA|MBD|MBG|MC|MEE|MEM|MEZ|MF|MG|MP|MP1)$")     # every Mega-era Japanese set code
+todo, wanted = set(), set()
 for r in rows:
     if r["legal_post"] == "1":
         continue
-    l = lc.get(f'{"en" if r["lang"]=="en" else "jp"}|{r["set"]}|{r["number"]}')
+    l = lc.get(f'{r["lang"]}|{r["set"]}|{r["number"]}')
     if not l:
         continue
     for p in l["prints"]["jp"]:
-        if p.get("set") and MEGA.match(p["set"]) and f'{p["set"]}|{p["number"]}' not in cache:
-            todo.add((p["set"], p["number"]))
+        if p.get("set") and MEGA.match(p["set"]):
+            wanted.add(f'{p["set"]}|{p["number"]}')
+            if not cache.get(f'{p["set"]}|{p["number"]}'): todo.add((p["set"], p["number"]))
 print(len(todo), "jp prints to check", flush=True)
 for i, (s, n) in enumerate(sorted(todo)):
     for k in range(4):
@@ -33,6 +36,7 @@ for i, (s, n) in enumerate(sorted(todo)):
     time.sleep(0.4)
     if i % 40 == 39:
         json.dump(cache, open(cache_p, "w")); print(i + 1, flush=True)
+cache = {k: v for k, v in sorted(cache.items()) if k in wanted}
 json.dump(cache, open(cache_p, "w"))
 from collections import Counter
 print(Counter(cache.values()))

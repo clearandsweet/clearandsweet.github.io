@@ -29,8 +29,12 @@ F["has_hist"] = (F["n_other"] > 0).astype(int)
 F = F.drop(columns=["sum", "count"])
 big = F["arch_win"].map(F["arch_win"].value_counts()) >= 30
 F = F[big].copy()
+# Every event belongs to one format, so a dummy for each event next to archetype x format dummies would be redundant (the
+# design loses rank and the clustered standard errors come out as rounding noise). One event per format is the baseline.
+F["ev"] = np.where(F["tid"] == F.groupby("window")["tid"].transform("min"), "base", F["tid"])
+EVENT_FE = ' + C(ev, Treatment("base"))'
 # standardize resource groups within the sample for numerical stability, keep raw scale for weights
-fmla_rhs = " + ".join(G) + " + skill + has_hist + C(arch_win) + C(tid)"
+fmla_rhs = " + ".join(G) + " + skill + has_hist + C(arch_win)" + EVENT_FE
 out = {"n_lists": int(len(F)), "n_archetype_windows": int(F["arch_win"].nunique()),
        "skill_coverage": float(F["has_hist"].mean())}
 res = {}
@@ -82,13 +86,14 @@ keep = [c for c in keep if c not in drop]
 X = X[keep]
 X.columns = [f"c{i}" for i in range(len(keep))]
 cmap = dict(zip(X.columns, keep))
-FX = pd.concat([F.set_index("uid")[["wr", "n", "day2", "skill", "has_hist", "arch_win", "tid", "player_id"]], X], axis=1)
-# within-archetype: absorb arch_win & tid by including dummies; cards that never vary within archetype get absorbed (NaN se)
-rhs = " + ".join(X.columns) + " + skill + has_hist + C(arch_win) + C(tid)"
+FX = pd.concat([F.set_index("uid")[["wr", "n", "day2", "skill", "has_hist", "arch_win", "ev", "player_id"]], X], axis=1)
+# within-archetype: absorb arch_win & event by including dummies; cards that never vary within archetype get absorbed (NaN se)
+rhs = " + ".join(X.columns) + " + skill + has_hist + C(arch_win)" + EVENT_FE
 mB = smf.wls("wr ~ " + rhs, data=FX, weights=FX["n"]).fit(cov_type="cluster", cov_kwds={"groups": FX["player_id"].fillna(-1).astype(int)})
 mBd = smf.ols("day2 ~ " + rhs, data=FX).fit(cov_type="cluster", cov_kwds={"groups": FX["player_id"].fillna(-1).astype(int)})
 # per-copy resource components for stage 2 (per game, per copy)
 eng_uses = F.set_index("uid")[[c for c in F.columns if c.startswith("uses::")]]
+ok_copies = lc[lc["card_key"].map(lambda k: attrs.get(k, {}).get("engine_ok", False))].groupby(["name", "uid"])["count"].sum()
 card_rows = []
 for col, cid in cmap.items():
     lists_with = (FX[col] > 0)
@@ -100,10 +105,10 @@ for col, cid in cmap.items():
         sup = a.get("is_supporter", False)
         for k, x in MC.TRAINER_COMPONENTS[name].items():
             comp[k] = comp.get(k, 0) + x * 0.68 * (0.8 if sup else 1.0)
-    elif name in MC.ENGINES and f"uses::{name}" in eng_uses.columns:
+    elif a.get("engine_ok") and f"uses::{name}" in eng_uses.columns:
         # average uses per game per copy among lists that run it
         u = eng_uses.loc[lists_with[lists_with].index, f"uses::{name}"]
-        per_copy = float((u / FX.loc[u.index, col]).mean()) if len(u) else 0
+        per_copy = float((u / ok_copies.loc[name].reindex(u.index)).mean()) if len(u) else 0
         for k, x in MC.ENGINES[name]["value"].items():
             comp[k] = comp.get(k, 0) + x * per_copy
     card_rows.append({"card": cid, "name": name, "merged_with": "; ".join(merged.get(cid, [])), "lists": int(lists_with.sum()), "avg_copies": float(FX.loc[lists_with, col].mean()),
@@ -139,7 +144,7 @@ def marginal_vec(name, a_, n):
             return {g: 0.68 * (comp[g] - U_DISPLACE * AVG_SUP[g]) for g in G}
         r = max(0.3, 1 - 0.1 * (n - 1))
         return {g: 0.68 * r * comp[g] for g in G}
-    if name in MC.ENGINES:
+    if a_.get("engine_ok"):                # a print without the Ability / attack has no modelled effect
         k = int(min(4, max(1, round(n))))
         cc = curves[(curves["card"] == name) & (curves["copies"] == k)]
         mu = float(cc["marginal_uses"].mean()) if len(cc) else np.nan
@@ -161,7 +166,7 @@ for _, r in CB.iterrows():
     marg_rows.append({"card": r["card"], "name": r["name"], **mv})
 MV = pd.DataFrame(marg_rows).set_index("card")
 MV.to_csv(os.path.join(O, "card_marginal_components.csv"))
-ANCHOR, ANCHOR_CE, TAU = "tutor", 1.5, 1.0
+ANCHOR, ANCHOR_CE, TAU = "tutor", 1.5, MC.FIT_PRIOR_CE
 for ycol, secol, tag in (("wr_per_copy", "wr_per_copy_se", "wr"), ("d2_pp_per_copy", "d2_se", "d2")):
     d = CB.set_index("card").join(MV[G2], how="inner")
     d = d[np.isfinite(d[ycol]) & np.isfinite(d[secol]) & (d[secol] > 0)]

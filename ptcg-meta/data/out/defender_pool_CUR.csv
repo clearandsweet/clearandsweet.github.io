@@ -1,265 +1,265 @@
-deck_id,defender,share,hp,types,mark,weak,res,prizes,dragon
-dragapult-ex,Dragapult ex,0.1677457183752316,320,['Dragon'],H,[],[],2,True
-dragapult-ex,Munkidori,0.006555002279465883,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-basic-box-m,Fezandipiti ex,0.0024781883977803777,210,['Darkness'],H,['Fighting'],[],2,False
-basic-box-m,Lillie's Clefairy ex,0.0082484261787274,190,['Psychic'],I,['Metal'],[],2,False
-basic-box-m,Mega Kangaskhan ex,0.056797003220030035,300,['Colorless'],I,['Fighting'],[],3,False
-basic-box-m,Teal Mask Ogerpon ex,0.011488007762236458,210,['Grass'],H,['Fire'],[],2,False
-basic-box-m,Wellspring Mask Ogerpon ex,0.0033140126481395896,210,['Water'],H,['Lightning'],[],2,False
-n-zoroark,Munkidori,0.0016629621054564823,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-n-zoroark,N's Zekrom,0.003898390574565355,130,['Dragon'],I,[],[],1,True
-n-zoroark,N's Zoroark ex,0.06369478509938493,280,['Darkness'],I,['Grass'],[],2,False
-slowking-scr,Kyurem,0.004634078869991725,130,['Dragon'],H,[],[],1,True
-slowking-scr,Lillie's Clefairy ex,0.0019327536505667675,190,['Psychic'],I,['Metal'],[],2,False
-slowking-scr,Mega Kangaskhan ex,0.010980456677282448,300,['Colorless'],I,['Fighting'],[],3,False
-slowking-scr,Metagross,0.007882010981217597,180,['Metal'],J,['Fire'],['Grass'],1,False
-slowking-scr,Slowking,0.03710887009088194,130,['Water'],H,['Lightning'],[],1,False
-ogerpon-meganium-hydrapple,Dipplin,0.01682792233397566,90,['Grass'],I,['Fire'],[],1,False
-ogerpon-meganium-hydrapple,Hydrapple ex,0.012779032878880265,330,['Grass'],H,['Fire'],[],2,False
-ogerpon-meganium-hydrapple,Teal Mask Ogerpon ex,0.029633303734255673,210,['Grass'],H,['Fire'],[],2,False
-mega-excadrill-ex,Mega Excadrill ex,0.036084917018632416,340,['Metal'],J,['Fire'],['Grass'],3,False
-mega-excadrill-ex,Metagross,0.008864392862887274,180,['Metal'],J,['Fire'],['Grass'],1,False
-alakazam-dudunsparce,Alakazam,0.04063023448601169,140,['Psychic'],I,['Darkness'],['Fighting'],1,False
-alakazam-dudunsparce,Lillie's Clefairy ex,0.002975481893614748,190,['Psychic'],I,['Metal'],[],2,False
-mega-rayquaza-ex,Mega Kangaskhan ex,0.04201783315011621,300,['Colorless'],I,['Fighting'],[],3,False
-dragapult-dudunsparce,Dragapult ex,0.03075261518692195,320,['Dragon'],H,[],[],2,True
-dragapult-dudunsparce,Dudunsparce ex,0.0024644039450730294,270,['Colorless'],I,['Fighting'],[],2,False
-dragapult-dudunsparce,Munkidori,0.0012278324619956055,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-dhelmise-pbl,Dhelmise,0.03229352888309867,140,['Psychic'],J,['Darkness'],['Fighting'],1,False
-dhelmise-pbl,Lillie's Clefairy ex,0.0020291778470834885,190,['Psychic'],I,['Metal'],[],2,False
-crustle-dri,Crustle,0.02362144600236621,150,['Grass'],I,['Fire'],[],1,False
-crustle-dri,Mega Kangaskhan ex,0.00764763913260403,300,['Colorless'],I,['Fighting'],[],3,False
-dragapult-blaziken,Dragapult ex,0.025811362615890385,320,['Dragon'],H,[],[],2,True
-dragapult-blaziken,Fezandipiti ex,0.0011170692936612182,210,['Darkness'],H,['Fighting'],[],2,False
-dragapult-blaziken,Munkidori,0.0014091764940151572,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-festival-lead,Dipplin,0.02271894466837676,90,['Grass'],I,['Fire'],[],1,False
-dragapult-dusknoir,Dragapult ex,0.021497496030292038,320,['Dragon'],H,[],[],2,True
-lucario-hariyama,Hariyama,0.002064248198363271,150,['Fighting'],I,['Psychic'],[],1,False
-lucario-hariyama,Mega Lucario ex,0.01857823378526944,340,['Fighting'],I,['Psychic'],[],3,False
-rockets-honchkrow,Team Rocket's Honchkrow,0.01978746793697328,130,['Darkness'],I,['Lightning'],['Fighting'],1,False
-sharpedo-toxtricity,Mega Sharpedo ex,0.01457067046824904,330,['Darkness'],I,['Grass'],[],3,False
-sharpedo-toxtricity,Munkidori,0.0005161754220298352,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-sharpedo-toxtricity,Toxtricity,0.0010362761324401257,130,['Lightning'],J,['Fighting'],[],1,False
-talonflame-dusknoir,Mega Kangaskhan ex,0.01465738365701731,300,['Colorless'],I,['Fighting'],[],3,False
-lopunny-dudunsparce,Mega Lopunny ex,0.012508699077323748,330,['Colorless'],I,['Fighting'],[],3,False
-lopunny-dudunsparce,Mew ex,0.0016601051244596327,160,['Psychic'],J,['Darkness'],['Fighting'],2,False
-mega-lucario-ex,Mega Lucario ex,0.012580920972273157,340,['Fighting'],I,['Psychic'],[],3,False
-ethan-typhlosion,Ethan's Typhlosion,0.011115182606571366,170,['Fire'],I,['Water'],[],1,False
-other,Mega Kangaskhan ex,0.01038231342372057,300,['Colorless'],I,['Fighting'],[],3,False
-cynthia-garchomp-ex,Cynthia's Garchomp ex,0.008916575058018779,330,['Fighting'],I,['Grass'],[],2,False
-greninja-ex,Greninja ex,0.008794430194210346,300,['Water'],J,['Lightning'],[],2,False
-alakazam-dusknoir,Alakazam,0.007939416147551018,140,['Psychic'],I,['Darkness'],['Fighting'],1,False
-rocket-mewtwo-ex,Team Rocket's Mewtwo ex,0.005412361644642612,280,['Psychic'],I,['Darkness'],['Fighting'],2,False
-rocket-mewtwo-ex,Team Rocket's Spidops,0.0022827647752914413,130,['Grass'],I,['Fire'],[],1,False
-mega-greninja-ex,Greninja ex,0.002147249212198434,300,['Water'],J,['Lightning'],[],2,False
-mega-greninja-ex,Mega Greninja ex,0.003046772530822102,350,['Water'],J,['Lightning'],[],3,False
-mega-greninja-ex,Mega Kangaskhan ex,0.0005467868559778952,300,['Colorless'],I,['Fighting'],[],3,False
-raging-bolt-ogerpon,Lillie's Clefairy ex,0.00026040822016020236,190,['Psychic'],I,['Metal'],[],2,False
-raging-bolt-ogerpon,Mega Kangaskhan ex,0.0012603757855753797,300,['Colorless'],I,['Fighting'],[],3,False
-raging-bolt-ogerpon,Raging Bolt ex,0.0025554726671721192,240,['Dragon'],H,[],[],2,True
-raging-bolt-ogerpon,Teal Mask Ogerpon ex,0.0009316827432398352,210,['Grass'],H,['Fire'],[],2,False
-seaking-pre,Seaking,0.004885794552339103,110,['Water'],J,['Lightning'],[],1,False
-mega-venusaur-ex,Mega Venusaur ex,0.003189198443455647,380,['Grass'],I,['Fire'],[],3,False
-mega-venusaur-ex,Teal Mask Ogerpon ex,0.001330161517457959,210,['Grass'],H,['Fire'],[],2,False
-mew-ex-30c,Fezandipiti ex,0.00013973708124389317,210,['Darkness'],H,['Fighting'],[],2,False
-mew-ex-30c,Lillie's Clefairy ex,0.0004299602499812099,190,['Psychic'],I,['Metal'],[],2,False
-mew-ex-30c,Mega Kangaskhan ex,0.0014941118686847043,300,['Colorless'],I,['Fighting'],[],3,False
-mew-ex-30c,Mew ex,0.002140246577684245,160,['Psychic'],J,['Darkness'],['Fighting'],2,False
-mew-ex-30c,Wellspring Mask Ogerpon ex,0.0003153041833195539,210,['Water'],H,['Lightning'],[],2,False
-grimmsnarl-froslass,Marnie's Grimmsnarl ex,0.0041282615027576205,320,['Darkness'],I,['Grass'],[],2,False
-grimmsnarl-froslass,Munkidori,0.0003910984581559851,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-ogerpon-meganium-arboliva,Arboliva ex,0.001155207727487416,310,['Grass'],I,['Fire'],[],2,False
-ogerpon-meganium-arboliva,Fezandipiti ex,0.00017328115912311237,210,['Darkness'],H,['Fighting'],[],2,False
-ogerpon-meganium-arboliva,Teal Mask Ogerpon ex,0.003190871074303078,210,['Grass'],H,['Fire'],[],2,False
-beedrill-ex-cri,Beedrill ex,0.004152925369488207,310,['Grass'],J,['Fire'],[],2,False
-mega-starmie-ex,Mega Froslass ex,0.0009588942579356987,310,['Water'],I,['Metal'],[],3,False
-mega-starmie-ex,Mega Starmie ex,0.0023972356448392464,330,['Water'],J,['Lightning'],[],3,False
-mega-starmie-ex,Mew ex,0.0003082160114793317,160,['Psychic'],J,['Darkness'],['Fighting'],2,False
-starmie-froslass,Mega Froslass ex,0.0010326248332063574,310,['Water'],I,['Metal'],[],3,False
-starmie-froslass,Mega Starmie ex,0.0023432640445836565,330,['Water'],J,['Lightning'],[],3,False
-starmie-froslass,Munkidori,0.00016631217265583158,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-lopunny-dusknoir,Mega Kangaskhan ex,0.0009266710416193857,300,['Colorless'],I,['Fighting'],[],3,False
-lopunny-dusknoir,Mega Lopunny ex,0.002137187267158223,330,['Colorless'],I,['Fighting'],[],3,False
-lopunny-dusknoir,Mew ex,0.0003561978778597038,160,['Psychic'],J,['Darkness'],['Fighting'],2,False
-toucannon-pbl,Toucannon,0.00329791132282888,150,['Colorless'],J,['Lightning'],['Fighting'],1,False
-manectric-eelektrik,Mega Manectric ex,0.0030536215952119143,330,['Lightning'],I,['Fighting'],[],3,False
-mega-charizard-y-ex,Mega Charizard X ex,0.0014923013293644055,360,['Fire'],I,['Water'],[],3,False
-mega-charizard-y-ex,Mega Kangaskhan ex,0.0015613202658475093,300,['Colorless'],I,['Fighting'],[],3,False
-hops-trevenant,Hop's Trevenant,0.0024380598558206585,140,['Psychic'],I,['Darkness'],['Fighting'],1,False
-hops-trevenant,Lillie's Clefairy ex,0.00012698228415732594,190,['Psychic'],I,['Metal'],[],2,False
-ceruledge-ex,Ceruledge ex,0.0023207524123610187,270,['Fire'],H,['Water'],[],2,False
-okidogi-barbaracle,Okidogi,0.0023207524123610187,140,['Fighting'],I,['Psychic'],[],1,False
-mega-golisopod-ex,Munkidori,0.0019543178209356213,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-stevens-metagross,Lillie's Clefairy ex,9.850392242618757e-05,190,['Psychic'],I,['Metal'],[],2,False
-stevens-metagross,Steven's Metagross ex,0.0017336690347009012,340,['Metal'],I,['Fire'],['Grass'],2,False
-kangaskhan-bouffalant,Mega Kangaskhan ex,0.0014095182640035439,300,['Colorless'],I,['Fighting'],[],3,False
-kangaskhan-bouffalant,Munkidori,5.622010169814705e-05,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-mega-chandelure-ex,Mega Chandelure ex,0.001343593501893158,350,['Psychic'],J,['Darkness'],['Fighting'],3,False
-mega-absol-mega-audino,Mega Absol ex,0.0010222152291060338,280,['Darkness'],I,['Grass'],[],3,False
-mega-absol-mega-audino,Munkidori,0.00015875312270207344,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-mega-absol-mega-audino,Yveltal,0.00016262515008505084,120,['Darkness'],J,['Lightning'],['Fighting'],1,False
-mega-charizard-x-ex,Mega Charizard X ex,0.0009037307842476583,360,['Fire'],I,['Water'],[],3,False
-mega-charizard-x-ex,Mega Kangaskhan ex,0.00031771785383706737,300,['Colorless'],I,['Fighting'],[],3,False
-cinccino-ex,Metagross,0.0012214486380847257,180,['Metal'],J,['Fire'],['Grass'],1,False
-mega-absol-box,Mega Absol ex,0.0006240462949899588,280,['Darkness'],I,['Grass'],[],3,False
-mega-absol-box,Mega Kangaskhan ex,0.0002730202540581069,300,['Colorless'],I,['Fighting'],[],3,False
-mega-absol-box,Munkidori,7.222758043865265e-05,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-mega-absol-box,Yveltal,0.00013000964478957476,120,['Darkness'],J,['Lightning'],['Fighting'],1,False
-dragapult-toucannon,Dragapult ex,0.0006451146205029874,320,['Dragon'],H,[],[],2,True
-dragapult-toucannon,Fezandipiti ex,2.846093913983768e-05,210,['Darkness'],H,['Fighting'],[],2,False
-dragapult-toucannon,Toucannon,0.0003035833508249353,150,['Colorless'],J,['Lightning'],['Fighting'],1,False
-joltik-box,Fezandipiti ex,0.00011632844172235244,210,['Darkness'],H,['Fighting'],[],2,False
-joltik-box,Iron Leaves ex,0.00015510458896313655,220,['Grass'],H,['Fire'],[],2,False
-joltik-box,Lillie's Clefairy ex,0.00019388073620392072,190,['Psychic'],I,['Metal'],[],2,False
-joltik-box,Mega Kangaskhan ex,0.00027918826013364584,300,['Colorless'],I,['Fighting'],[],3,False
-joltik-box,Wellspring Mask Ogerpon ex,0.00023265688344470487,210,['Water'],H,['Lightning'],[],2,False
-igglybuff-30c,Budew,0.0006107243190423628,30,['Grass'],H,['Fire'],[],1,False
-eelektrik-blk,Mega Dragonite ex,0.0006107243190423628,370,['Dragon'],I,[],[],3,True
-rocket-spidops,Team Rocket's Spidops,0.0006107243190423628,130,['Grass'],I,['Fire'],[],1,False
-starmie-dusknoir,Mega Starmie ex,0.0005938534814997561,330,['Water'],J,['Lightning'],[],3,False
-starmie-dusknoir,Munkidori,1.687083754260671e-05,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-iron-thorns-ex,Iron Thorns ex,0.0006107243190423628,230,['Lightning'],H,['Fighting'],[],2,False
-toxtricity-box,Fezandipiti ex,3.4569301077869586e-05,210,['Darkness'],H,['Fighting'],[],2,False
-toxtricity-box,Mega Absol ex,0.00013827720431147834,280,['Darkness'],I,['Grass'],[],3,False
-toxtricity-box,Munkidori,6.91386021557392e-05,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-toxtricity-box,Toxtricity,0.0003687392114972757,130,['Lightning'],J,['Fighting'],[],1,False
-mega-abomasnow-ex,Mega Abomasnow ex,0.0004885794552338301,350,['Water'],I,['Metal'],[],3,False
-tera-box,Fezandipiti ex,4.441631411216636e-05,210,['Darkness'],H,['Fighting'],[],2,False
-tera-box,Lillie's Clefairy ex,9.253398773367993e-05,190,['Psychic'],I,['Metal'],[],2,False
-tera-box,Mega Kangaskhan ex,0.00013324894233649907,300,['Colorless'],I,['Fighting'],[],3,False
-tera-box,Teal Mask Ogerpon ex,0.0001295475828271519,210,['Grass'],H,['Fire'],[],2,False
-tera-box,Wellspring Mask Ogerpon ex,8.883262822433274e-05,210,['Water'],H,['Lightning'],[],2,False
-mega-froslass-ex,Mega Froslass ex,0.0004709199568518843,310,['Water'],I,['Metal'],[],3,False
-mega-froslass-ex,Munkidori,1.765949838194567e-05,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-toxtricity-pfl,Fezandipiti ex,3.221403001541736e-05,210,['Darkness'],H,['Fighting'],[],2,False
-toxtricity-pfl,Mega Sharpedo ex,0.00017180816008222595,330,['Darkness'],I,['Grass'],[],3,False
-toxtricity-pfl,Munkidori,2.6845025012847802e-05,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-toxtricity-pfl,Toxtricity,0.0002577122401233389,130,['Lightning'],J,['Fighting'],[],1,False
-mega-froslass-dudunsparce,Mega Froslass ex,0.00035533051289733094,310,['Water'],I,['Metal'],[],3,False
-mega-froslass-dudunsparce,Mega Lopunny ex,0.0001332489423364991,330,['Colorless'],I,['Fighting'],[],3,False
-mega-camerupt-ex,Fezandipiti ex,1.5760627588188064e-05,210,['Darkness'],H,['Fighting'],[],2,False
-mega-camerupt-ex,Mega Camerupt ex,0.00033097317935194934,340,['Fire'],I,['Water'],[],3,False
-mega-camerupt-ex,Mega Kangaskhan ex,0.0001418456482936926,300,['Colorless'],I,['Fighting'],[],3,False
-ursaluna-lunatone,Munkidori,0.0004885794552338301,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-archaludon-ex,Fezandipiti ex,9.771589104676599e-05,210,['Darkness'],H,['Fighting'],[],2,False
-archaludon-ex,Metagross,0.00039086356418706396,180,['Metal'],J,['Fire'],['Grass'],1,False
-mega-dragonite-ex,Mega Dragonite ex,0.0004885794552338301,370,['Dragon'],I,[],[],3,True
-mamoswine-ex,Mega Kangaskhan ex,0.0003664345914253976,300,['Colorless'],I,['Fighting'],[],3,False
-clefairy-ogerpon,Fezandipiti ex,1.3035222619875803e-05,210,['Darkness'],H,['Fighting'],[],2,False
-clefairy-ogerpon,Iron Leaves ex,2.1725371033126338e-05,220,['Grass'],H,['Fire'],[],2,False
-clefairy-ogerpon,Lillie's Clefairy ex,0.00013035222619875805,190,['Psychic'],I,['Metal'],[],2,False
-clefairy-ogerpon,Mega Kangaskhan ex,0.00013035222619875805,300,['Colorless'],I,['Fighting'],[],3,False
-clefairy-ogerpon,Teal Mask Ogerpon ex,7.096954537487936e-05,210,['Grass'],H,['Fire'],[],2,False
-gengar-ex,Gengar ex,0.0002586597115943984,280,['Darkness'],J,['Fighting'],[],2,False
-gengar-ex,Mega Gengar ex,8.621990386479945e-05,350,['Darkness'],I,['Fighting'],[],3,False
-gengar-ex,Munkidori,7.184991988733285e-06,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-gengar-ex,Toxtricity,1.436998397746657e-05,130,['Lightning'],J,['Fighting'],[],1,False
-froslass-munkidori,Mega Froslass ex,0.00029072496509783614,310,['Water'],I,['Metal'],[],3,False
-froslass-munkidori,Munkidori,3.0283850531024595e-05,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-froslass-munkidori,Yveltal,4.5425775796536895e-05,120,['Darkness'],J,['Lightning'],['Fighting'],1,False
-doublade-por,Fezandipiti ex,0.0003664345914253976,210,['Darkness'],H,['Fighting'],[],2,False
-flareon-noctowl,Mega Kangaskhan ex,0.0003664345914253976,300,['Colorless'],I,['Fighting'],[],3,False
-ogerpon-meganium,Fezandipiti ex,1.585534289821432e-05,210,['Darkness'],H,['Fighting'],[],2,False
-ogerpon-meganium,Mega Kangaskhan ex,7.92767144910716e-05,300,['Colorless'],I,['Fighting'],[],3,False
-ogerpon-meganium,Teal Mask Ogerpon ex,0.0002713025340361117,210,['Grass'],H,['Fire'],[],2,False
-mega-malamar-ex,Fezandipiti ex,8.043686153240436e-05,210,['Darkness'],H,['Fighting'],[],2,False
-mega-malamar-ex,Munkidori,7.149943247324832e-05,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-mega-malamar-ex,Toxtricity,0.00021449829741974492,130,['Lightning'],J,['Fighting'],[],1,False
-metagross-cri,Fezandipiti ex,2.1554975966199862e-05,210,['Darkness'],H,['Fighting'],[],2,False
-metagross-cri,Metagross,0.0003448796154591978,180,['Metal'],J,['Fire'],['Grass'],1,False
-mega-manectric-ex-meg,Crustle,0.00010648526588430358,150,['Grass'],I,['Fire'],[],1,False
-mega-manectric-ex-meg,Mega Kangaskhan ex,8.45618287904764e-05,300,['Colorless'],I,['Fighting'],[],3,False
-mega-manectric-ex-meg,Mega Manectric ex,0.00017538749675061768,330,['Lightning'],I,['Fighting'],[],3,False
-alakazam-meg,Alakazam,0.00017371713963865943,140,['Psychic'],I,['Darkness'],['Fighting'],1,False
-alakazam-meg,Dhelmise,6.152482028869187e-05,140,['Psychic'],J,['Darkness'],['Fighting'],1,False
-alakazam-meg,Lillie's Clefairy ex,9.04776768951351e-06,190,['Psychic'],I,['Metal'],[],2,False
-diancie-dusknoir,Lillie's Clefairy ex,0.0002442897276168648,190,['Psychic'],I,['Metal'],[],2,False
-flareon-ex,Fezandipiti ex,0.0002442897276168648,210,['Darkness'],H,['Fighting'],[],2,False
-iono-bellibolt,Iono's Bellibolt ex,0.0002442897276168648,280,['Lightning'],I,['Fighting'],[],2,False
-yanmega-ex,Fezandipiti ex,1.9543178209349186e-05,210,['Darkness'],H,['Fighting'],[],2,False
-yanmega-ex,Mega Kangaskhan ex,0.00014657383657011886,300,['Colorless'],I,['Fighting'],[],3,False
-yanmega-ex,Raging Bolt ex,7.817271283739675e-05,240,['Dragon'],H,[],[],2,True
-reging-bolt-bellibolt,Raging Bolt ex,0.0002442897276168648,240,['Dragon'],H,[],[],2,True
-palafin-ex,Fezandipiti ex,1.8321729571264858e-05,210,['Darkness'],H,['Fighting'],[],2,False
-palafin-ex,Lillie's Clefairy ex,3.05362159521081e-05,190,['Psychic'],I,['Metal'],[],2,False
-palafin-ex,Mega Starmie ex,0.0001465738365701189,330,['Water'],J,['Lightning'],[],3,False
-palafin-ex,Mew ex,4.885794552337296e-05,160,['Psychic'],J,['Darkness'],['Fighting'],2,False
-misty-gyarados,Misty's Gyarados,0.0002442897276168648,180,['Water'],I,['Lightning'],[],1,False
-dragapult-froslass,Dragapult ex,0.00023331041401610685,320,['Dragon'],H,[],[],2,True
-dragapult-froslass,Munkidori,1.097931360075797e-05,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-marnie-grimmsnarl-ex,Marnie's Grimmsnarl ex,0.00022658757344172967,320,['Darkness'],I,['Grass'],[],2,False
-marnie-grimmsnarl-ex,Munkidori,1.7702154175135133e-05,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-mega-lopunny-ex,Mega Kangaskhan ex,6.210755786869444e-05,300,['Colorless'],I,['Fighting'],[],3,False
-mega-lopunny-ex,Mega Lopunny ex,0.00013249612345321481,330,['Colorless'],I,['Fighting'],[],3,False
-mega-lopunny-ex,Mew ex,4.416537448440495e-05,160,['Psychic'],J,['Darkness'],['Fighting'],2,False
-mega-lopunny-ex,Munkidori,5.520671810550618e-06,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-meowscarada-ex,Munkidori,0.0002442897276168648,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-archaludon-dudunsparce,Dudunsparce ex,0.0002442897276168648,270,['Colorless'],I,['Fighting'],[],2,False
-blaziken-ex-jtg,Fezandipiti ex,3.574971623661435e-05,210,['Darkness'],H,['Fighting'],[],2,False
-blaziken-ex-jtg,Mega Kangaskhan ex,0.0001608737230647646,300,['Colorless'],I,['Fighting'],[],3,False
-blaziken-ex-jtg,Munkidori,4.7666288315485805e-05,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-azumarill-ssp,Lillie's Clefairy ex,0.0001221448638084324,190,['Psychic'],I,['Metal'],[],2,False
-alakazam-slowking,Alakazam,6.897592309182066e-05,140,['Psychic'],I,['Darkness'],['Fighting'],1,False
-alakazam-slowking,Fezandipiti ex,2.155497596619395e-06,210,['Darkness'],H,['Fighting'],[],2,False
-alakazam-slowking,Kyurem,4.31099519323879e-06,130,['Dragon'],H,[],[],1,True
-alakazam-slowking,Lillie's Clefairy ex,3.592495994365659e-06,190,['Psychic'],I,['Metal'],[],2,False
-alakazam-slowking,Metagross,8.62199038647758e-06,180,['Metal'],J,['Fire'],['Grass'],1,False
-alakazam-slowking,Mew ex,1.1495987181970108e-05,160,['Psychic'],J,['Darkness'],['Fighting'],2,False
-alakazam-slowking,Slowking,2.2991974363940216e-05,130,['Water'],H,['Lightning'],[],1,False
-greninja-froslass,Fezandipiti ex,3.7013595093464363e-06,210,['Darkness'],H,['Fighting'],[],2,False
-greninja-froslass,Greninja ex,7.896233619939065e-05,300,['Water'],J,['Lightning'],[],2,False
-greninja-froslass,Mega Froslass ex,1.9740584049847664e-05,310,['Water'],I,['Metal'],[],3,False
-greninja-froslass,Mega Starmie ex,1.9740584049847664e-05,330,['Water'],J,['Lightning'],[],3,False
-ethan-magcargo,Fezandipiti ex,1.2214486380843238e-05,210,['Darkness'],H,['Fighting'],[],2,False
-ethan-magcargo,Mega Kangaskhan ex,0.00010993037742758917,300,['Colorless'],I,['Fighting'],[],3,False
-bronzong-tef,Dudunsparce ex,3.619107075805404e-05,270,['Colorless'],I,['Fighting'],[],2,False
-bronzong-tef,Mega Froslass ex,3.619107075805404e-05,310,['Water'],I,['Metal'],[],3,False
-bronzong-tef,Mew ex,3.619107075805404e-05,160,['Psychic'],J,['Darkness'],['Fighting'],2,False
-bronzong-tef,Munkidori,1.3571651534270267e-05,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-decidueye-ex,Dudunsparce ex,8.883262822431447e-05,270,['Colorless'],I,['Fighting'],[],2,False
-decidueye-ex,Fezandipiti ex,3.3312235584117924e-05,210,['Darkness'],H,['Fighting'],[],2,False
-luxray-ex,Fezandipiti ex,8.521734684309237e-06,210,['Darkness'],H,['Fighting'],[],2,False
-luxray-ex,Mega Kangaskhan ex,0.00010226081621171086,300,['Colorless'],I,['Fighting'],[],3,False
-luxray-ex,Munkidori,1.1362312912412318e-05,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-greninja-blaziken,Fezandipiti ex,3.489853251669497e-06,210,['Darkness'],H,['Fighting'],[],2,False
-greninja-blaziken,Greninja ex,7.445020270228262e-05,300,['Water'],J,['Lightning'],[],2,False
-greninja-blaziken,Munkidori,2.326568834446332e-06,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-greninja-blaziken,N's Reshiram,4.653137668892664e-06,130,['Dragon'],I,[],[],1,True
-greninja-blaziken,N's Zoroark ex,3.722510135114131e-05,280,['Darkness'],I,['Grass'],[],2,False
-hop-zacian,Fezandipiti ex,4.2118918554631865e-06,210,['Darkness'],H,['Fighting'],[],2,False
-hop-zacian,Hop's Zacian ex,0.00011793297195296921,230,['Metal'],I,['Fire'],['Grass'],2,False
-hydrapple-ogerpon,Dipplin,3.9614550424356454e-05,90,['Grass'],I,['Fire'],[],1,False
-hydrapple-ogerpon,Hydrapple ex,5.942182563653467e-05,330,['Grass'],H,['Fire'],[],2,False
-hydrapple-ogerpon,Teal Mask Ogerpon ex,2.3108487747541266e-05,210,['Grass'],H,['Fire'],[],2,False
-mega-darkrai-ex,Fezandipiti ex,3.131919584831599e-06,210,['Darkness'],H,['Fighting'],[],2,False
-mega-darkrai-ex,Mega Darkrai ex,0.0001002214267146112,280,['Darkness'],J,['Grass'],[],3,False
-mega-darkrai-ex,Mega Kangaskhan ex,1.8791517508989594e-05,300,['Colorless'],I,['Fighting'],[],3,False
-mega-feraligatr-ex,Munkidori,0.0001221448638084324,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-mega-sharpedo-ex,Fezandipiti ex,4.885794552337297e-06,210,['Darkness'],H,['Fighting'],[],2,False
-mega-sharpedo-ex,Mega Sharpedo ex,0.00010423028378319566,330,['Darkness'],I,['Grass'],[],3,False
-mega-sharpedo-ex,Munkidori,3.2571963682248642e-06,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-mega-sharpedo-ex,Yveltal,9.771589104674593e-06,120,['Darkness'],J,['Lightning'],['Fighting'],1,False
-mega-gengar-ex,Gengar ex,5.354295399821694e-05,280,['Darkness'],J,['Fighting'],[],2,False
-mega-gengar-ex,Mega Gengar ex,5.354295399821694e-05,350,['Darkness'],I,['Fighting'],[],3,False
-mega-gengar-ex,Munkidori,1.6732173124442794e-06,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-mega-gengar-ex,Toxtricity,3.346434624888559e-06,130,['Lightning'],J,['Fighting'],[],1,False
-mega-gengar-ex,Yveltal,1.0039303874665676e-05,120,['Darkness'],J,['Lightning'],['Fighting'],1,False
-milotic-ex,Dudunsparce ex,1.3571651534270267e-05,270,['Colorless'],I,['Fighting'],[],2,False
-milotic-ex,Mega Froslass ex,5.428660613708107e-05,310,['Water'],I,['Metal'],[],3,False
-milotic-ex,Mega Lopunny ex,5.428660613708107e-05,330,['Colorless'],I,['Fighting'],[],3,False
-mega-zygarde-ex,Mega Zygarde ex,0.0001221448638084324,310,['Fighting'],J,['Grass'],[],3,False
-ogerpon-ex,Lillie's Clefairy ex,1.4039639518210622e-05,190,['Psychic'],I,['Metal'],[],2,False
-ogerpon-ex,Mega Kangaskhan ex,3.790702669916869e-05,300,['Colorless'],I,['Fighting'],[],3,False
-ogerpon-ex,Teal Mask Ogerpon ex,5.8966485976484604e-05,210,['Grass'],H,['Fire'],[],2,False
-ogerpon-ex,Wellspring Mask Ogerpon ex,1.1231711614568498e-05,210,['Water'],H,['Lightning'],[],2,False
-miraidon-ex,Fezandipiti ex,9.3957587544948e-06,210,['Darkness'],H,['Fighting'],[],2,False
-miraidon-ex,Mega Kangaskhan ex,0.00011274910505393761,300,['Colorless'],I,['Fighting'],[],3,False
-raging-bolt-ex,Fezandipiti ex,6.6624471168235856e-06,210,['Darkness'],H,['Fighting'],[],2,False
-raging-bolt-ex,N's Zekrom,8.883262822431449e-06,130,['Dragon'],I,[],[],1,True
-raging-bolt-ex,Raging Bolt ex,0.00010659915386917737,240,['Dragon'],H,[],[],2,True
-sinistcha-ogerpon,Fezandipiti ex,1.1820470691138621e-05,210,['Darkness'],H,['Fighting'],[],2,False
-sinistcha-ogerpon,Teal Mask Ogerpon ex,0.00011032439311729379,210,['Grass'],H,['Fire'],[],2,False
-toxtricity-brute-bonnet,Fezandipiti ex,8.937429059153587e-06,210,['Darkness'],H,['Fighting'],[],2,False
-toxtricity-brute-bonnet,Munkidori,1.7874858118307178e-05,110,['Psychic'],H,['Darkness'],['Fighting'],1,False
-toxtricity-brute-bonnet,Toxtricity,9.533257663097161e-05,130,['Lightning'],J,['Fighting'],[],1,False
-wailord-ex-pbl,Wailord ex,0.0001221448638084324,380,['Water'],J,['Lightning'],[],2,False
+deck_id,defender,share,hp,types,mark,legal_post,weak,res,prizes,dragon
+dragapult-ex,Dragapult ex,0.1677457183752306,320,['Dragon'],H,0,[],[],2,True
+dragapult-ex,Munkidori,0.006555002279465845,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+basic-box-m,Fezandipiti ex,0.002478188397780364,210,['Darkness'],H,0,['Fighting'],[],2,False
+basic-box-m,Lillie's Clefairy ex,0.008248426178727356,190,['Psychic'],I,1,['Metal'],[],2,False
+basic-box-m,Mega Kangaskhan ex,0.056797003220029715,300,['Colorless'],I,1,['Fighting'],[],3,False
+basic-box-m,Teal Mask Ogerpon ex,0.011488007762236397,210,['Grass'],H,0,['Fire'],[],2,False
+basic-box-m,Wellspring Mask Ogerpon ex,0.003314012648139571,210,['Water'],H,0,['Lightning'],[],2,False
+n-zoroark,Munkidori,0.0016629621054564728,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+n-zoroark,N's Zekrom,0.0038983905745653327,130,['Dragon'],I,1,[],[],1,True
+n-zoroark,N's Zoroark ex,0.06369478509938457,280,['Darkness'],I,1,['Grass'],[],2,False
+slowking-scr,Kyurem,0.0046340788699917,130,['Dragon'],H,0,[],[],1,True
+slowking-scr,Lillie's Clefairy ex,0.001932753650566757,190,['Psychic'],I,1,['Metal'],[],2,False
+slowking-scr,Mega Kangaskhan ex,0.010980456677282391,300,['Colorless'],I,1,['Fighting'],[],3,False
+slowking-scr,Metagross,0.007882010981217557,180,['Metal'],J,1,['Fire'],['Grass'],1,False
+slowking-scr,Slowking,0.03710887009088174,120,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+ogerpon-meganium-hydrapple,Dipplin,0.016827922333975565,80,['Grass'],H,0,['Fire'],[],1,False
+ogerpon-meganium-hydrapple,Hydrapple ex,0.012779032878880192,330,['Grass'],H,0,['Fire'],[],2,False
+ogerpon-meganium-hydrapple,Teal Mask Ogerpon ex,0.029633303734255507,210,['Grass'],H,0,['Fire'],[],2,False
+mega-excadrill-ex,Mega Excadrill ex,0.03608491701863224,340,['Metal'],J,1,['Fire'],['Grass'],3,False
+mega-excadrill-ex,Metagross,0.008864392862887233,180,['Metal'],J,1,['Fire'],['Grass'],1,False
+alakazam-dudunsparce,Alakazam,0.0406302344860115,140,['Psychic'],I,1,['Darkness'],['Fighting'],1,False
+alakazam-dudunsparce,Lillie's Clefairy ex,0.002975481893614735,190,['Psychic'],I,1,['Metal'],[],2,False
+mega-rayquaza-ex,Mega Kangaskhan ex,0.04201783315011604,300,['Colorless'],I,1,['Fighting'],[],3,False
+dragapult-dudunsparce,Dragapult ex,0.030752615186921847,320,['Dragon'],H,0,[],[],2,True
+dragapult-dudunsparce,Dudunsparce ex,0.0024644039450730216,270,['Colorless'],I,1,['Fighting'],[],2,False
+dragapult-dudunsparce,Munkidori,0.0012278324619956012,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+dhelmise-pbl,Dhelmise,0.03229352888309851,140,['Psychic'],J,1,['Darkness'],['Fighting'],1,False
+dhelmise-pbl,Lillie's Clefairy ex,0.0020291778470834794,190,['Psychic'],I,1,['Metal'],[],2,False
+crustle-dri,Crustle,0.02362144600236608,150,['Grass'],I,1,['Fire'],[],1,False
+crustle-dri,Mega Kangaskhan ex,0.007647639132603989,300,['Colorless'],I,1,['Fighting'],[],3,False
+dragapult-blaziken,Dragapult ex,0.025811362615890267,320,['Dragon'],H,0,[],[],2,True
+dragapult-blaziken,Fezandipiti ex,0.001117069293661213,210,['Darkness'],H,0,['Fighting'],[],2,False
+dragapult-blaziken,Munkidori,0.0014091764940151507,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+festival-lead,Dipplin,0.022718944668376696,80,['Grass'],H,0,['Fire'],[],1,False
+dragapult-dusknoir,Dragapult ex,0.021497496030291927,320,['Dragon'],H,0,[],[],2,True
+lucario-hariyama,Hariyama,0.002064248198363259,150,['Fighting'],I,1,['Psychic'],[],1,False
+lucario-hariyama,Mega Lucario ex,0.018578233785269332,340,['Fighting'],I,1,['Psychic'],[],3,False
+rockets-honchkrow,Team Rocket's Honchkrow,0.01978746793697325,130,['Darkness'],I,1,['Lightning'],['Fighting'],1,False
+sharpedo-toxtricity,Mega Sharpedo ex,0.014570670468248987,330,['Darkness'],I,1,['Grass'],[],3,False
+sharpedo-toxtricity,Munkidori,0.0005161754220298334,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+sharpedo-toxtricity,Toxtricity,0.001036276132440122,140,['Darkness'],I,1,['Fighting'],[],1,False
+talonflame-dusknoir,Mega Kangaskhan ex,0.014657383657017221,300,['Colorless'],I,1,['Fighting'],[],3,False
+lopunny-dudunsparce,Mega Lopunny ex,0.01250869907732369,330,['Colorless'],I,1,['Fighting'],[],3,False
+lopunny-dudunsparce,Mew ex,0.0016601051244596256,160,['Psychic'],J,1,['Darkness'],['Fighting'],2,False
+mega-lucario-ex,Mega Lucario ex,0.012580920972273115,340,['Fighting'],I,1,['Psychic'],[],3,False
+ethan-typhlosion,Ethan's Typhlosion,0.011115182606571393,170,['Fire'],I,1,['Water'],[],1,False
+other,Mega Kangaskhan ex,0.010382313423720532,300,['Colorless'],I,1,['Fighting'],[],3,False
+cynthia-garchomp-ex,Cynthia's Garchomp ex,0.00891657505801881,330,['Fighting'],I,1,['Grass'],[],2,False
+greninja-ex,Greninja ex,0.008794430194210334,310,['Fighting'],H,0,['Psychic'],[],2,False
+alakazam-dusknoir,Alakazam,0.007939416147550995,140,['Psychic'],I,1,['Darkness'],['Fighting'],1,False
+rocket-mewtwo-ex,Team Rocket's Mewtwo ex,0.005412361644642604,280,['Psychic'],I,1,['Darkness'],['Fighting'],2,False
+rocket-mewtwo-ex,Team Rocket's Spidops,0.0022827647752914383,130,['Grass'],I,1,['Fire'],[],1,False
+mega-greninja-ex,Greninja ex,0.0021472492121984267,310,['Fighting'],H,0,['Psychic'],[],2,False
+mega-greninja-ex,Mega Greninja ex,0.0030467725308220917,350,['Water'],J,1,['Lightning'],[],3,False
+mega-greninja-ex,Mega Kangaskhan ex,0.0005467868559778933,300,['Colorless'],I,1,['Fighting'],[],3,False
+raging-bolt-ogerpon,Lillie's Clefairy ex,0.00026040822016020317,190,['Psychic'],I,1,['Metal'],[],2,False
+raging-bolt-ogerpon,Mega Kangaskhan ex,0.0012603757855753834,300,['Colorless'],I,1,['Fighting'],[],3,False
+raging-bolt-ogerpon,Raging Bolt ex,0.0025554726671721266,240,['Dragon'],H,0,[],[],2,True
+raging-bolt-ogerpon,Teal Mask Ogerpon ex,0.0009316827432398377,210,['Grass'],H,0,['Fire'],[],2,False
+seaking-pre,Seaking,0.004885794552339074,110,['Water'],H,0,['Lightning'],[],1,False
+mega-venusaur-ex,Mega Venusaur ex,0.003189198443455674,380,['Grass'],I,1,['Fire'],[],3,False
+mega-venusaur-ex,Teal Mask Ogerpon ex,0.0013301615174579702,210,['Grass'],H,0,['Fire'],[],2,False
+mew-ex-30c,Fezandipiti ex,0.00013973708124389434,210,['Darkness'],H,0,['Fighting'],[],2,False
+mew-ex-30c,Lillie's Clefairy ex,0.0004299602499812135,190,['Psychic'],I,1,['Metal'],[],2,False
+mew-ex-30c,Mega Kangaskhan ex,0.0014941118686847166,300,['Colorless'],I,1,['Fighting'],[],3,False
+mew-ex-30c,Mew ex,0.0021402465776842626,160,['Psychic'],J,1,['Darkness'],['Fighting'],2,False
+mew-ex-30c,Wellspring Mask Ogerpon ex,0.0003153041833195565,210,['Water'],H,0,['Lightning'],[],2,False
+grimmsnarl-froslass,Marnie's Grimmsnarl ex,0.004128261502757654,320,['Darkness'],I,1,['Grass'],[],2,False
+grimmsnarl-froslass,Munkidori,0.00039109845815598834,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+ogerpon-meganium-arboliva,Arboliva ex,0.0011552077274874254,310,['Grass'],I,1,['Fire'],[],2,False
+ogerpon-meganium-arboliva,Fezandipiti ex,0.0001732811591231138,210,['Darkness'],H,0,['Fighting'],[],2,False
+ogerpon-meganium-arboliva,Teal Mask Ogerpon ex,0.0031908710743031045,210,['Grass'],H,0,['Fire'],[],2,False
+beedrill-ex-cri,Beedrill ex,0.004152925369488213,310,['Grass'],J,1,['Fire'],[],2,False
+mega-starmie-ex,Mega Froslass ex,0.000958894257935706,310,['Water'],I,1,['Metal'],[],3,False
+mega-starmie-ex,Mega Starmie ex,0.0023972356448392655,330,['Water'],J,1,['Lightning'],[],3,False
+mega-starmie-ex,Mew ex,0.0003082160114793341,160,['Psychic'],J,1,['Darkness'],['Fighting'],2,False
+starmie-froslass,Mega Froslass ex,0.0010326248332063524,310,['Water'],I,1,['Metal'],[],3,False
+starmie-froslass,Mega Starmie ex,0.0023432640445836452,330,['Water'],J,1,['Lightning'],[],3,False
+starmie-froslass,Munkidori,0.00016631217265583077,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+lopunny-dusknoir,Mega Kangaskhan ex,0.0009266710416193964,300,['Colorless'],I,1,['Fighting'],[],3,False
+lopunny-dusknoir,Mega Lopunny ex,0.002137187267158248,330,['Colorless'],I,1,['Fighting'],[],3,False
+lopunny-dusknoir,Mew ex,0.0003561978778597079,160,['Psychic'],J,1,['Darkness'],['Fighting'],2,False
+toucannon-pbl,Toucannon,0.003297911322828875,150,['Colorless'],J,1,['Lightning'],['Fighting'],1,False
+manectric-eelektrik,Mega Manectric ex,0.0030536215952119213,330,['Lightning'],I,1,['Fighting'],[],3,False
+mega-charizard-y-ex,Mega Charizard X ex,0.001492301329364409,360,['Fire'],I,1,['Water'],[],3,False
+mega-charizard-y-ex,Mega Kangaskhan ex,0.001561320265847513,300,['Colorless'],I,1,['Fighting'],[],3,False
+hops-trevenant,Hop's Trevenant,0.0024380598558206867,140,['Psychic'],I,1,['Darkness'],['Fighting'],1,False
+hops-trevenant,Lillie's Clefairy ex,0.0001269822841573274,190,['Psychic'],I,1,['Metal'],[],2,False
+ceruledge-ex,Ceruledge ex,0.0023207524123610604,270,['Fire'],H,0,['Water'],[],2,False
+okidogi-barbaracle,Barbaracle,0.0023207524123610604,130,['Fighting'],J,1,['Grass'],[],1,False
+mega-golisopod-ex,Munkidori,0.00195431782093563,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+stevens-metagross,Lillie's Clefairy ex,9.850392242619101e-05,190,['Psychic'],I,1,['Metal'],[],2,False
+stevens-metagross,Steven's Metagross ex,0.001733669034700962,340,['Metal'],I,1,['Fire'],['Grass'],2,False
+kangaskhan-bouffalant,Mega Kangaskhan ex,0.001409518264003574,300,['Colorless'],I,1,['Fighting'],[],3,False
+kangaskhan-bouffalant,Munkidori,5.622010169814825e-05,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+mega-chandelure-ex,Mega Chandelure ex,0.0013435935018932454,350,['Psychic'],J,1,['Darkness'],['Fighting'],3,False
+mega-absol-mega-audino,Mega Absol ex,0.0010222152291061001,280,['Darkness'],I,1,['Grass'],[],3,False
+mega-absol-mega-audino,Munkidori,0.00015875312270208377,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+mega-absol-mega-audino,Yveltal,0.0001626251500850614,110,['Darkness'],I,1,['Lightning'],['Fighting'],1,False
+mega-charizard-x-ex,Mega Charizard X ex,0.00090373078424769,360,['Fire'],I,1,['Water'],[],3,False
+mega-charizard-x-ex,Mega Kangaskhan ex,0.0003177178538370785,300,['Colorless'],I,1,['Fighting'],[],3,False
+cinccino-ex,Metagross,0.0012214486380847686,180,['Metal'],J,1,['Fire'],['Grass'],1,False
+mega-absol-box,Mega Absol ex,0.000624046294989958,280,['Darkness'],I,1,['Grass'],[],3,False
+mega-absol-box,Mega Kangaskhan ex,0.0002730202540581066,300,['Colorless'],I,1,['Fighting'],[],3,False
+mega-absol-box,Munkidori,7.222758043865254e-05,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+mega-absol-box,Yveltal,0.0001300096447895746,110,['Darkness'],I,1,['Lightning'],['Fighting'],1,False
+dragapult-toucannon,Dragapult ex,0.0006451146205030233,320,['Dragon'],H,0,[],[],2,True
+dragapult-toucannon,Fezandipiti ex,2.8460939139839265e-05,210,['Darkness'],H,0,['Fighting'],[],2,False
+dragapult-toucannon,Toucannon,0.00030358335082495216,150,['Colorless'],J,1,['Lightning'],['Fighting'],1,False
+joltik-box,Fezandipiti ex,0.00011632844172235893,210,['Darkness'],H,0,['Fighting'],[],2,False
+joltik-box,Iron Leaves ex,0.00015510458896314522,220,['Grass'],H,0,['Fire'],[],2,False
+joltik-box,Lillie's Clefairy ex,0.00019388073620393154,190,['Psychic'],I,1,['Metal'],[],2,False
+joltik-box,Mega Kangaskhan ex,0.0002791882601336614,300,['Colorless'],I,1,['Fighting'],[],3,False
+joltik-box,Wellspring Mask Ogerpon ex,0.00023265688344471786,210,['Water'],H,0,['Lightning'],[],2,False
+igglybuff-30c,Budew,0.0006107243190423843,30,['Grass'],H,0,['Fire'],[],1,False
+eelektrik-blk,Mega Dragonite ex,0.0006107243190423843,370,['Dragon'],I,1,[],[],3,True
+rocket-spidops,Team Rocket's Spidops,0.0006107243190423843,130,['Grass'],I,1,['Fire'],[],1,False
+starmie-dusknoir,Mega Starmie ex,0.000593853481499777,330,['Water'],J,1,['Lightning'],[],3,False
+starmie-dusknoir,Munkidori,1.68708375426073e-05,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+iron-thorns-ex,Iron Thorns ex,0.0006107243190423843,230,['Lightning'],H,0,['Fighting'],[],2,False
+toxtricity-box,Fezandipiti ex,3.4569301077870806e-05,210,['Darkness'],H,0,['Fighting'],[],2,False
+toxtricity-box,Mega Absol ex,0.00013827720431148322,280,['Darkness'],I,1,['Grass'],[],3,False
+toxtricity-box,Munkidori,6.913860215574162e-05,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+toxtricity-box,Toxtricity,0.0003687392114972886,140,['Darkness'],I,1,['Fighting'],[],1,False
+mega-abomasnow-ex,Mega Abomasnow ex,0.0004885794552339075,350,['Water'],I,1,['Metal'],[],3,False
+tera-box,Fezandipiti ex,4.4416314112173395e-05,210,['Darkness'],H,0,['Fighting'],[],2,False
+tera-box,Lillie's Clefairy ex,9.253398773369459e-05,190,['Psychic'],I,1,['Metal'],[],2,False
+tera-box,Mega Kangaskhan ex,0.00013324894233652019,300,['Colorless'],I,1,['Fighting'],[],3,False
+tera-box,Teal Mask Ogerpon ex,0.00012954758282717241,210,['Grass'],H,0,['Fire'],[],2,False
+tera-box,Wellspring Mask Ogerpon ex,8.88326282243468e-05,210,['Water'],H,0,['Lightning'],[],2,False
+mega-froslass-ex,Mega Froslass ex,0.0004709199568519589,310,['Water'],I,1,['Metal'],[],3,False
+mega-froslass-ex,Munkidori,1.7659498381948464e-05,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+toxtricity-pfl,Fezandipiti ex,3.221403001542246e-05,210,['Darkness'],H,0,['Fighting'],[],2,False
+toxtricity-pfl,Mega Sharpedo ex,0.00017180816008225314,330,['Darkness'],I,1,['Grass'],[],3,False
+toxtricity-pfl,Munkidori,2.684502501285205e-05,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+toxtricity-pfl,Toxtricity,0.00025771224012337973,140,['Darkness'],I,1,['Fighting'],[],1,False
+mega-froslass-dudunsparce,Mega Froslass ex,0.0003553305128973872,310,['Water'],I,1,['Metal'],[],3,False
+mega-froslass-dudunsparce,Mega Lopunny ex,0.0001332489423365202,330,['Colorless'],I,1,['Fighting'],[],3,False
+mega-camerupt-ex,Fezandipiti ex,1.576062758819056e-05,210,['Darkness'],H,0,['Fighting'],[],2,False
+mega-camerupt-ex,Mega Camerupt ex,0.00033097317935200176,340,['Fire'],I,1,['Water'],[],3,False
+mega-camerupt-ex,Mega Kangaskhan ex,0.00014184564829371505,300,['Colorless'],I,1,['Fighting'],[],3,False
+ursaluna-lunatone,Munkidori,0.0004885794552339075,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+archaludon-ex,Fezandipiti ex,9.771589104678148e-05,210,['Darkness'],H,0,['Fighting'],[],2,False
+archaludon-ex,Metagross,0.0003908635641871259,180,['Metal'],J,1,['Fire'],['Grass'],1,False
+mega-dragonite-ex,Mega Dragonite ex,0.0004885794552339075,370,['Dragon'],I,1,[],[],3,True
+mamoswine-ex,Mega Kangaskhan ex,0.00036643459142543056,300,['Colorless'],I,1,['Fighting'],[],3,False
+clefairy-ogerpon,Fezandipiti ex,1.3035222619876975e-05,210,['Darkness'],H,0,['Fighting'],[],2,False
+clefairy-ogerpon,Iron Leaves ex,2.172537103312829e-05,220,['Grass'],H,0,['Fire'],[],2,False
+clefairy-ogerpon,Lillie's Clefairy ex,0.00013035222619876973,190,['Psychic'],I,1,['Metal'],[],2,False
+clefairy-ogerpon,Mega Kangaskhan ex,0.00013035222619876973,300,['Colorless'],I,1,['Fighting'],[],3,False
+clefairy-ogerpon,Teal Mask Ogerpon ex,7.096954537488575e-05,210,['Grass'],H,0,['Fire'],[],2,False
+gengar-ex,Gengar ex,0.0002586597115944216,280,['Darkness'],J,1,['Fighting'],[],2,False
+gengar-ex,Mega Gengar ex,8.621990386480719e-05,350,['Darkness'],I,1,['Fighting'],[],3,False
+gengar-ex,Munkidori,7.18499198873393e-06,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+gengar-ex,Toxtricity,1.436998397746786e-05,140,['Darkness'],I,1,['Fighting'],[],1,False
+froslass-munkidori,Mega Froslass ex,0.0002907249650978622,310,['Water'],I,1,['Metal'],[],3,False
+froslass-munkidori,Munkidori,3.0283850531027323e-05,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+froslass-munkidori,Yveltal,4.542577579654098e-05,110,['Darkness'],I,1,['Lightning'],['Fighting'],1,False
+doublade-por,Fezandipiti ex,0.00036643459142543056,210,['Darkness'],H,0,['Fighting'],[],2,False
+flareon-noctowl,Mega Kangaskhan ex,0.00036643459142543056,300,['Colorless'],I,1,['Fighting'],[],3,False
+ogerpon-meganium,Fezandipiti ex,1.585534289821575e-05,210,['Darkness'],H,0,['Fighting'],[],2,False
+ogerpon-meganium,Mega Kangaskhan ex,7.927671449107872e-05,300,['Colorless'],I,1,['Fighting'],[],3,False
+ogerpon-meganium,Teal Mask Ogerpon ex,0.00027130253403613607,210,['Grass'],H,0,['Fire'],[],2,False
+mega-malamar-ex,Fezandipiti ex,8.043686153241159e-05,210,['Darkness'],H,0,['Fighting'],[],2,False
+mega-malamar-ex,Munkidori,7.149943247325475e-05,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+mega-malamar-ex,Toxtricity,0.0002144982974197642,140,['Darkness'],I,1,['Fighting'],[],1,False
+metagross-cri,Fezandipiti ex,2.1554975966201797e-05,210,['Darkness'],H,0,['Fighting'],[],2,False
+metagross-cri,Metagross,0.00034487961545922875,180,['Metal'],J,1,['Fire'],['Grass'],1,False
+mega-manectric-ex-meg,Crustle,0.00010648526588431315,150,['Grass'],I,1,['Fire'],[],1,False
+mega-manectric-ex-meg,Mega Kangaskhan ex,8.456182879048399e-05,300,['Colorless'],I,1,['Fighting'],[],3,False
+mega-manectric-ex-meg,Mega Manectric ex,0.00017538749675063343,330,['Lightning'],I,1,['Fighting'],[],3,False
+alakazam-meg,Alakazam,0.00017371713963872264,140,['Psychic'],I,1,['Darkness'],['Fighting'],1,False
+alakazam-meg,Dhelmise,6.152482028871426e-05,140,['Psychic'],J,1,['Darkness'],['Fighting'],1,False
+alakazam-meg,Lillie's Clefairy ex,9.047767689516804e-06,190,['Psychic'],I,1,['Metal'],[],2,False
+diancie-dusknoir,Lillie's Clefairy ex,0.00024428972761695374,190,['Psychic'],I,1,['Metal'],[],2,False
+flareon-ex,Fezandipiti ex,0.00024428972761695374,210,['Darkness'],H,0,['Fighting'],[],2,False
+iono-bellibolt,Iono's Bellibolt ex,0.00024428972761695374,280,['Lightning'],I,1,['Fighting'],[],2,False
+yanmega-ex,Fezandipiti ex,1.9543178209356298e-05,210,['Darkness'],H,0,['Fighting'],[],2,False
+yanmega-ex,Mega Kangaskhan ex,0.00014657383657017223,300,['Colorless'],I,1,['Fighting'],[],3,False
+yanmega-ex,Raging Bolt ex,7.817271283742519e-05,240,['Dragon'],H,0,[],[],2,True
+reging-bolt-bellibolt,Raging Bolt ex,0.00024428972761695374,240,['Dragon'],H,0,[],[],2,True
+palafin-ex,Fezandipiti ex,1.832172957127153e-05,210,['Darkness'],H,0,['Fighting'],[],2,False
+palafin-ex,Lillie's Clefairy ex,3.053621595211922e-05,190,['Psychic'],I,1,['Metal'],[],2,False
+palafin-ex,Mega Starmie ex,0.00014657383657017226,330,['Water'],J,1,['Lightning'],[],3,False
+palafin-ex,Mew ex,4.885794552339075e-05,160,['Psychic'],J,1,['Darkness'],['Fighting'],2,False
+misty-gyarados,Misty's Gyarados,0.00024428972761695374,180,['Water'],I,1,['Lightning'],[],1,False
+dragapult-froslass,Dragapult ex,0.00023331041401619177,320,['Dragon'],H,0,[],[],2,True
+dragapult-froslass,Munkidori,1.0979313600761966e-05,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+marnie-grimmsnarl-ex,Marnie's Grimmsnarl ex,0.00022658757344181215,320,['Darkness'],I,1,['Grass'],[],2,False
+marnie-grimmsnarl-ex,Munkidori,1.7702154175141574e-05,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+mega-lopunny-ex,Mega Kangaskhan ex,6.210755786871705e-05,300,['Colorless'],I,1,['Fighting'],[],3,False
+mega-lopunny-ex,Mega Lopunny ex,0.00013249612345326306,330,['Colorless'],I,1,['Fighting'],[],3,False
+mega-lopunny-ex,Mew ex,4.4165374484421014e-05,160,['Psychic'],J,1,['Darkness'],['Fighting'],2,False
+mega-lopunny-ex,Munkidori,5.520671810552627e-06,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+meowscarada-ex,Munkidori,0.00024428972761695374,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+archaludon-dudunsparce,Dudunsparce ex,0.00024428972761695374,270,['Colorless'],I,1,['Fighting'],[],2,False
+blaziken-ex-jtg,Fezandipiti ex,3.5749716236627366e-05,210,['Darkness'],H,0,['Fighting'],[],2,False
+blaziken-ex-jtg,Mega Kangaskhan ex,0.00016087372306482317,300,['Colorless'],I,1,['Fighting'],[],3,False
+blaziken-ex-jtg,Munkidori,4.766628831550316e-05,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+azumarill-ssp,Lillie's Clefairy ex,0.00012214486380847687,190,['Psychic'],I,1,['Metal'],[],2,False
+alakazam-slowking,Alakazam,6.897592309184577e-05,140,['Psychic'],I,1,['Darkness'],['Fighting'],1,False
+alakazam-slowking,Fezandipiti ex,2.15549759662018e-06,210,['Darkness'],H,0,['Fighting'],[],2,False
+alakazam-slowking,Kyurem,4.31099519324036e-06,130,['Dragon'],H,0,[],[],1,True
+alakazam-slowking,Lillie's Clefairy ex,3.592495994366966e-06,190,['Psychic'],I,1,['Metal'],[],2,False
+alakazam-slowking,Metagross,8.62199038648072e-06,180,['Metal'],J,1,['Fire'],['Grass'],1,False
+alakazam-slowking,Mew ex,1.1495987181974293e-05,160,['Psychic'],J,1,['Darkness'],['Fighting'],2,False
+alakazam-slowking,Slowking,2.2991974363948585e-05,120,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+greninja-froslass,Fezandipiti ex,3.701359509347783e-06,210,['Darkness'],H,0,['Fighting'],[],2,False
+greninja-froslass,Greninja ex,7.89623361994194e-05,310,['Fighting'],H,0,['Psychic'],[],2,False
+greninja-froslass,Mega Froslass ex,1.974058404985485e-05,310,['Water'],I,1,['Metal'],[],3,False
+greninja-froslass,Mega Starmie ex,1.974058404985485e-05,330,['Water'],J,1,['Lightning'],[],3,False
+ethan-magcargo,Fezandipiti ex,1.2214486380847685e-05,210,['Darkness'],H,0,['Fighting'],[],2,False
+ethan-magcargo,Mega Kangaskhan ex,0.00010993037742762918,300,['Colorless'],I,1,['Fighting'],[],3,False
+bronzong-tef,Dudunsparce ex,3.619107075806722e-05,270,['Colorless'],I,1,['Fighting'],[],2,False
+bronzong-tef,Mega Froslass ex,3.619107075806722e-05,310,['Water'],I,1,['Metal'],[],3,False
+bronzong-tef,Mew ex,3.619107075806722e-05,160,['Psychic'],J,1,['Darkness'],['Fighting'],2,False
+bronzong-tef,Munkidori,1.3571651534275207e-05,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+decidueye-ex,Dudunsparce ex,8.88326282243468e-05,270,['Colorless'],I,1,['Fighting'],[],2,False
+decidueye-ex,Fezandipiti ex,3.3312235584130046e-05,210,['Darkness'],H,0,['Fighting'],[],2,False
+luxray-ex,Fezandipiti ex,8.521734684312338e-06,210,['Darkness'],H,0,['Fighting'],[],2,False
+luxray-ex,Mega Kangaskhan ex,0.00010226081621174808,300,['Colorless'],I,1,['Fighting'],[],3,False
+luxray-ex,Munkidori,1.1362312912416453e-05,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+greninja-blaziken,Fezandipiti ex,3.489853251670767e-06,210,['Darkness'],H,0,['Fighting'],[],2,False
+greninja-blaziken,Greninja ex,7.445020270230971e-05,310,['Fighting'],H,0,['Psychic'],[],2,False
+greninja-blaziken,Munkidori,2.3265688344471785e-06,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+greninja-blaziken,N's Reshiram,4.653137668894357e-06,130,['Dragon'],I,1,[],[],1,True
+greninja-blaziken,N's Zoroark ex,3.7225101351154855e-05,280,['Darkness'],I,1,['Grass'],[],2,False
+hop-zacian,Fezandipiti ex,4.21189185546472e-06,210,['Darkness'],H,0,['Fighting'],[],2,False
+hop-zacian,Hop's Zacian ex,0.00011793297195301213,230,['Metal'],I,1,['Fire'],['Grass'],2,False
+hydrapple-ogerpon,Dipplin,3.9614550424370874e-05,80,['Grass'],H,0,['Fire'],[],1,False
+hydrapple-ogerpon,Hydrapple ex,5.9421825636556294e-05,330,['Grass'],H,0,['Fire'],[],2,False
+hydrapple-ogerpon,Teal Mask Ogerpon ex,2.3108487747549675e-05,210,['Grass'],H,0,['Fire'],[],2,False
+mega-darkrai-ex,Fezandipiti ex,3.131919584832739e-06,210,['Darkness'],H,0,['Fighting'],[],2,False
+mega-darkrai-ex,Mega Darkrai ex,0.00010022142671464768,280,['Darkness'],J,1,['Grass'],[],3,False
+mega-darkrai-ex,Mega Kangaskhan ex,1.879151750899643e-05,300,['Colorless'],I,1,['Fighting'],[],3,False
+mega-feraligatr-ex,Munkidori,0.00012214486380847687,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+mega-sharpedo-ex,Fezandipiti ex,4.8857945523390745e-06,210,['Darkness'],H,0,['Fighting'],[],2,False
+mega-sharpedo-ex,Mega Sharpedo ex,0.00010423028378323359,330,['Darkness'],I,1,['Grass'],[],3,False
+mega-sharpedo-ex,Munkidori,3.2571963682260497e-06,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+mega-sharpedo-ex,Yveltal,9.771589104678149e-06,110,['Darkness'],I,1,['Lightning'],['Fighting'],1,False
+mega-gengar-ex,Gengar ex,5.3542953998236436e-05,280,['Darkness'],J,1,['Fighting'],[],2,False
+mega-gengar-ex,Mega Gengar ex,5.3542953998236436e-05,350,['Darkness'],I,1,['Fighting'],[],3,False
+mega-gengar-ex,Munkidori,1.6732173124448886e-06,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+mega-gengar-ex,Toxtricity,3.3464346248897773e-06,140,['Darkness'],I,1,['Fighting'],[],1,False
+mega-gengar-ex,Yveltal,1.0039303874669329e-05,110,['Darkness'],I,1,['Lightning'],['Fighting'],1,False
+milotic-ex,Dudunsparce ex,1.3571651534275207e-05,270,['Colorless'],I,1,['Fighting'],[],2,False
+milotic-ex,Mega Froslass ex,5.428660613710083e-05,310,['Water'],I,1,['Metal'],[],3,False
+milotic-ex,Mega Lopunny ex,5.428660613710083e-05,330,['Colorless'],I,1,['Fighting'],[],3,False
+mega-zygarde-ex,Mega Zygarde ex,0.00012214486380847687,310,['Fighting'],J,1,['Grass'],[],3,False
+ogerpon-ex,Lillie's Clefairy ex,1.4039639518215731e-05,190,['Psychic'],I,1,['Metal'],[],2,False
+ogerpon-ex,Mega Kangaskhan ex,3.790702669918248e-05,300,['Colorless'],I,1,['Fighting'],[],3,False
+ogerpon-ex,Teal Mask Ogerpon ex,5.8966485976506064e-05,210,['Grass'],H,0,['Fire'],[],2,False
+ogerpon-ex,Wellspring Mask Ogerpon ex,1.1231711614572586e-05,210,['Water'],H,0,['Lightning'],[],2,False
+miraidon-ex,Fezandipiti ex,9.395758754498219e-06,210,['Darkness'],H,0,['Fighting'],[],2,False
+miraidon-ex,Mega Kangaskhan ex,0.00011274910505397865,300,['Colorless'],I,1,['Fighting'],[],3,False
+raging-bolt-ex,Fezandipiti ex,6.66244711682601e-06,210,['Darkness'],H,0,['Fighting'],[],2,False
+raging-bolt-ex,N's Zekrom,8.883262822434681e-06,130,['Dragon'],I,1,[],[],1,True
+raging-bolt-ex,Raging Bolt ex,0.00010659915386921616,240,['Dragon'],H,0,[],[],2,True
+sinistcha-ogerpon,Fezandipiti ex,1.1820470691142924e-05,210,['Darkness'],H,0,['Fighting'],[],2,False
+sinistcha-ogerpon,Teal Mask Ogerpon ex,0.00011032439311733394,210,['Grass'],H,0,['Fire'],[],2,False
+toxtricity-brute-bonnet,Fezandipiti ex,8.937429059156842e-06,210,['Darkness'],H,0,['Fighting'],[],2,False
+toxtricity-brute-bonnet,Munkidori,1.7874858118313686e-05,110,['Psychic'],H,0,['Darkness'],['Fighting'],1,False
+toxtricity-brute-bonnet,Toxtricity,9.533257663100632e-05,140,['Darkness'],I,1,['Fighting'],[],1,False
+wailord-ex-pbl,Wailord ex,0.00012214486380847687,380,['Water'],J,1,['Lightning'],[],2,False

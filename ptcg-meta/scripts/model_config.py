@@ -3,7 +3,8 @@ Units: CE = 'card equivalent' (the value of drawing one random card from your de
 """
 # Probability the game is still running at the start of your own turn t (t = 1..10).
 P_ALIVE = [1.0, 1.0, 1.0, 1.0, 0.92, 0.78, 0.60, 0.40, 0.22, 0.10]
-PRIZE_TO_CE = 10.0         # 1 Prize ~ 10 CE: picked by cross-validating Deck Power against archetype results (power_eval.py)
+PRIZE_TO_CE = 15.0         # 1 Prize ~ 15 CE: picked by cross-validating Deck Power against archetype results (power_eval.py)
+FIT_PRIOR_CE = 4.0         # how far (1 SD, in CE) the fitted weights may move from the hand-set ones: picked by leave-one-card-out (ce_cv.py)
 HP_PER_PRIZE = 140.0       # meta-weighted HP you must chew through per Prize (recomputed from data when possible)
 REALIZATION = 0.6          # share of raw damage progress that turns into Prizes (heals, retreats, games ending); measured in power.py
 # Price list: CE per unit of each resource. Every Ability, attack effect and Trainer is priced from these and nothing else.
@@ -15,12 +16,12 @@ CE = {
     "accel": 1.0,          # one Energy attachment beyond your one per turn (tempo)
     "energy_card": 1.0,    # an Energy that went into play without coming from your hand (the card itself)
     "retreat_energy": 2.0, # each Energy you didn't discard to retreat (= the card + re-attaching it)
-    "gust": 2.0,           # pick the opponent's Active (the regression prices a gust at ~1.4 searches)
+    "gust": 2.0,           # pick the opponent's Active (set when the fit priced a gust at ~1.4 searches; the current figure is in ce_weights_fitted.csv)
     "opp_card": 0.7,       # each card removed from / reset in the opponent's hand
     "energy_denial": 2.0,  # each opposing Energy removed (their card + their attachment)
     "item_lock": 1.8,      # each turn the opponent can't play Items
     "evo_tempo": 2.5,      # an evolution turn skipped
-    "dmg": PRIZE_TO_CE * REALIZATION / HP_PER_PRIZE,    # per HP of damage (100 HP ~ 4.3 CE)
+    "dmg": PRIZE_TO_CE * REALIZATION / HP_PER_PRIZE,    # per HP of damage (100 HP ~ 6.4 CE)
     "heal": PRIZE_TO_CE * REALIZATION / HP_PER_PRIZE,   # per HP healed or added
     "prize": PRIZE_TO_CE,  # an extra Prize taken (Briar)
     "turn_end": -PRIZE_TO_CE,   # per expected Prize lost when an effect ends your turn
@@ -152,6 +153,14 @@ ENGINES = {
     "Yveltal":              {"kind": "attack", "cap": 1, "trigger": 0.5, "value": {"gust": 0.6, "dmg": 20}, "surv": 0.85},
 }
 
+# Several cards share a name with a different card. An ENGINES entry only applies to prints that have this Ability or attack.
+ENGINE_NEEDS = {
+    "Abra": ("Teleportation Attack", "Teleporter"), "Alakazam": ("Psychic Draw",), "Annihilape": ("Durable Body",),
+    "Bouffalant": ("Curly Wall",), "Chien-Pao": ("Snow Sink",), "Crustle": ("Mysterious Rock Inn",), "Dipplin": ("Festival Lead",),
+    "Dunsparce": ("Trading Places",), "Genesect": ("ACE Nullifier",), "Metang": ("Metal Maker",), "Patrat": ("Watchful Eye",),
+    "Pecharunt": ("Toxic Subjugation",), "Rabsca": ("Spherical Shield",), "Shaymin": ("Flower Curtain",), "Yveltal": ("Clutch",),
+}
+
 # ---------------- attackers: typical damage per attack ----------------
 # dmg: expected damage to the Active in a typical game state; spread: extra bench damage/counters per attack;
 # ignore_wr: placing counters / text that ignores Weakness; first: typical own turn of first attack (avg of going 1st/2nd);
@@ -183,7 +192,7 @@ ATTACKERS = {
     "Arboliva ex":             dict(type="Grass", dmg=120, ignore_wr=True, first=3.0, cadence=0.5, note="Oil Salvo 6 x 20 anywhere"),
     "Mega Venusaur ex":        dict(type="Grass", dmg=240, first=3.0, cadence=0.8, note="Jungle Dump 240 + heal 30"),
     "Mega Chandelure ex":      dict(type="Psychic", dmg=230, first=3.0, cadence=0.8, note="130 + 50 per retreat cost (+1 from Binding Flame)"),
-    "Greninja ex":             dict(type="Water", dmg=170, spread=60, first=3.0, cadence=0.8, note="Shinobi Blade 170 / Mirage Barrage 2x120"),
+    "Greninja ex":             dict(type="Fighting", dmg=170, spread=60, first=3.0, cadence=0.8, note="Shinobi Blade 170 / Mirage Barrage 2x120"),
     "Mega Starmie ex":         dict(type="Water", dmg=180, spread=25, first=2.5, cadence=0.8, note="Nebula Beam 210 / Jetting Blow 120+50"),
     "Mew ex":                  dict(type="Psychic", dmg=160, first=2.5, cadence=0.4, note="Memory Helix copying a Benched attacker"),
     "Hop's Trevenant":         dict(type="Psychic", dmg=130, first=2.5, cadence=0.8, note="Horrifying Revenge 30 + 100"),
@@ -209,7 +218,7 @@ ATTACKERS = {
     "Mega Gengar ex":          dict(type="Darkness", dmg=230, first=3.0, cadence=0.8, note="Void Gale 230"),
     "Mega Froslass ex":        dict(type="Water", dmg=250, first=2.5, cadence=0.8, note="50 x ~5 cards in opponent's hand"),
     "Mega Darkrai ex":         dict(type="Darkness", dmg=220, first=2.5, cadence=0.8, note="Dusk Raid 110 + 110"),
-    "Hydreigon ex":            dict(type="Darkness", dmg=200, first=3.0, cadence=0.8, note="Dark Bite 200"),
+    "Hydreigon ex":            dict(type="Darkness", dmg=200, first=3.0, cadence=0.8, note="Crashing Headbutt 200"),
     "Mega Charizard X ex":     dict(type="Fire", dmg=270, first=3.0, cadence=0.8, note="90 x ~3 Fire discarded"),
     "Mega Camerupt ex":        dict(type="Fire", dmg=280, first=3.0, cadence=0.7, note="Volcanic Meteor 280"),
     "Team Rocket's Spidops":   dict(type="Grass", dmg=120, first=2.5, cadence=0.3, note="30 x ~4 TR Pokémon"),
@@ -511,8 +520,9 @@ SNIPE = {"Kyurem": (110, 2), "Wellspring Mask Ogerpon ex": (120, 1), "Fezandipit
 # window's mean offense is scaled to this figure (the same factor applies to liability).
 PRIZES_TAKEN_PER_GAME = 4.5
 # Exchange rate between Prizes and card-equivalents in the Power model. Chosen by leave-one-archetype-out
-# cross-validation of Deck Power against archetype win rate (grid 3/6/10/15/20; 10 was best). Damage and healing
-# effects use the same rate, so 100 HP of damage = 100 / HP_PER_PRIZE Prizes = 7.1 CE.
+# cross-validation of Deck Power against archetype win rate (grid 3/6/10/15/20; 10 was best in October, 15 on
+# the data through December: see power_validation.csv). Damage and healing
+# effects use the same rate after REALIZATION, so 100 HP of damage = 0.6 x 100 / HP_PER_PRIZE Prizes = 6.4 CE.
 POWER_CE_PER_PRIZE = PRIZE_TO_CE
 # Engine damage that the ATTACKERS entry already counts (Festival Lead's second attack, Mortal Shuriken): skipped in Power.
 POWER_SKIP_ENGINE_DMG = {"Dipplin", "Mega Greninja ex"}

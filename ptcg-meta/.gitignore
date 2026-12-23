@@ -1,0 +1,15 @@
+# raw downloads and unpacked tables: the scripts rebuild them, only the gzipped tables are kept in the repository
+/data/labs/
+/data/jp/
+/data/logs/*.txt
+!/data/logs/README.txt
+/data/processed/*.csv
+/data/cards/*.json
+!/data/cards/en_codes.json
+!/data/cards/jp_print_marks.json
+!/data/cards/sets_en.json
+/data/cards/*.log
+/data/out/*.log
+/data/out/power_cards_all.csv.gz
+__pycache__/
+*.tmp

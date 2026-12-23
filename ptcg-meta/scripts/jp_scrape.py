@@ -1,9 +1,17 @@
 """Scrape JP major events (bulk decklist pages) and City League lists from limitlesstcg.com.
-Usage: python3 -I jp_scrape.py OUTDIR SINCE(YYYY-MM-DD) MAJOR_IDS(comma)
+Usage: python3 -I jp_scrape.py OUTDIR SINCE(YYYY-MM-DD) MAJOR_IDS(comma, or "none") [HAVE_JP_LISTS_CSV] [MAX_EVENTS]
+Resumable, and safe to run again later: the event index is re-read every time, so new City Leagues are picked up, and
+events already in OUTDIR or in HAVE_JP_LISTS_CSV (a processed jp_lists.csv or .csv.gz) are skipped. Newest events first.
+An event is saved only once every list on its page came back with cards; the others are tried again on the next run.
 """
-import json, os, re, sys, time, html, urllib.request, datetime
-OUT, SINCE, MAJORS = sys.argv[1], sys.argv[2], sys.argv[3].split(",")
+import csv, datetime, gzip, html, io, json, os, re, sys, threading, time, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+OUT, SINCE = sys.argv[1], sys.argv[2]
+MAJORS = [] if sys.argv[3] == "none" else sys.argv[3].split(",")
+HAVE = sys.argv[4] if len(sys.argv) > 4 else None
+MAX_EVENTS = int(sys.argv[5]) if len(sys.argv) > 5 else None
 BASE = "https://limitlesstcg.com"
+WORKERS, PAUSE = 3, 0.4          # polite: at most 3 pages at a time, with a pause after each one
 def get(path):
     for i in range(5):
         try:
@@ -31,9 +39,14 @@ def parse_list_block(block):
                           "number": _attr(attrs, "data-number"), "lang": _attr(attrs, "data-lang"), "cat": cat})
     m = re.search(r'<div class="decklist-title">\s*(.*?)\s*<', block, re.S)
     return (text(m.group(1)) if m else None), cards
+def load(p, default):
+    if not os.path.exists(p): return default
+    with open(p, encoding="utf-8") as f: return json.load(f)
 def save(p, o):
-    json.dump(o, open(p + ".tmp", "w"), ensure_ascii=False); os.replace(p + ".tmp", p)
+    with open(p + ".tmp", "w", encoding="utf-8") as f: json.dump(o, f, ensure_ascii=False)
+    os.replace(p + ".tmp", p)
 
+os.makedirs(OUT, exist_ok=True)
 # majors
 for tid in MAJORS:
     p = os.path.join(OUT, f"major_{tid}.json")
@@ -52,60 +65,71 @@ for tid in MAJORS:
     print("major", tid, title, len(lists), flush=True)
     time.sleep(1)
 
-# city leagues
+# city leagues: refresh the index back to SINCE and merge it with the saved one
 idx_p = os.path.join(OUT, "cityleague_index.json")
-events = json.load(open(idx_p)) if os.path.exists(idx_p) else []
-if not events:
-    page = 1
-    while True:
-        s = get(f"/tournaments/jp?show=100&page={page}")
-        rows = re.findall(r"<tr[^>]*>(.*?)</tr>", s, re.S)[1:]
-        stop = False
-        for r in rows:
-            link = re.search(r'href="(?:https://limitlesstcg.com)?/tournaments/jp/(\d+)"', r)
-            cells = [text(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", r, re.S)]
-            if not link or not cells:
-                continue
-            d = datetime.datetime.strptime(cells[0], "%d %b %y").date().isoformat()
-            if d < SINCE:
-                stop = True; continue
-            events.append({"id": link.group(1), "date": d, "pref": cells[1] if len(cells) > 1 else None, "shop": cells[2] if len(cells) > 2 else None})
-        print("index page", page, len(events), flush=True)
-        if stop or not rows:
-            break
-        page += 1; time.sleep(1)
-    save(idx_p, events)
-cl_p = os.path.join(OUT, "cityleague_lists.json")
-done = json.load(open(cl_p)) if os.path.exists(cl_p) else {}
-for n, ev in enumerate(events):
-    if ev["id"] in done:
-        continue
-    s = get(f"/tournaments/jp/{ev['id']}")
-    title = text(re.search(r"<title>(.*?)</title>", s, re.S).group(1)).replace(" – Limitless", "")
-    pm = re.search(r"\n\s*•\s*([\d,]+)\s*Players", s)
-    rows = re.findall(r"<tr[^>]*>(.*?)</tr>", s, re.S)[1:]
-    entries = []
+events = {e["id"]: e for e in load(idx_p, [])}
+page = 1
+while True:
+    rows = re.findall(r"<tr[^>]*>(.*?)</tr>", get(f"/tournaments/jp?show=100&page={page}"), re.S)[1:]
+    stop = False
     for r in rows:
+        link = re.search(r'href="(?:https://limitlesstcg.com)?/tournaments/jp/(\d+)"', r)
+        cells = [text(c) for c in re.findall(r"<td[^>]*>(.*?)</td>", r, re.S)]
+        if not link or not cells:
+            continue
+        d = datetime.datetime.strptime(cells[0], "%d %b %y").date().isoformat()
+        if d < SINCE:
+            stop = True; continue
+        events[link.group(1)] = {"id": link.group(1), "date": d, "pref": cells[1] if len(cells) > 1 else None, "shop": cells[2] if len(cells) > 2 else None}
+    print("index page", page, len(events), flush=True)
+    if stop or not rows:
+        break
+    page += 1; time.sleep(1)
+events = sorted(events.values(), key=lambda e: (e["date"], int(e["id"])), reverse=True)
+save(idx_p, events)
+
+have = set()
+if HAVE:
+    f = gzip.open(HAVE) if HAVE.endswith(".gz") else open(HAVE, "rb")
+    with io.TextIOWrapper(f, encoding="utf-8", newline="") as t:
+        have = {r["uid"].split("-")[0][2:] for r in csv.DictReader(t) if r["kind"] == "cityleague"}
+cl_p = os.path.join(OUT, "cityleague_lists.json")
+done = load(cl_p, {})
+todo = [e for e in events if e["date"] >= SINCE and e["id"] not in done and e["id"] not in have][:MAX_EVENTS]
+print(len(events), "events since", SINCE, "|", len(done), "already downloaded,", len(have), "in", HAVE, "|", len(todo), "to fetch", flush=True)
+
+def fetch_event(ev):
+    """One event page. Returns its record, with the cards of each list still to be filled in, or None if it did not load."""
+    s = get(f"/tournaments/jp/{ev['id']}")
+    time.sleep(PAUSE)
+    m = re.search(r"<title>(.*?)</title>", s, re.S)
+    if not m: return None
+    entries = []
+    for r in re.findall(r"<tr[^>]*>(.*?)</tr>", s, re.S)[1:]:
         cells = re.findall(r"<td[^>]*>(.*?)</td>", r, re.S)
-        lm = re.search(r'/decks/list/jp/(\d+)', r)
-        dm = re.search(r'/decks/(\d+)[^"]*"', r)
-        icons = re.findall(r'<img class="pokemon"[^>]*alt="([^"]+)"', r)
         if not cells:
             continue
+        lm = re.search(r'/decks/list/jp/(\d+)', r)
+        dm = re.search(r'/decks/(\d+)[^"]*"', r)
         place = text(cells[0])
         entries.append({"placing": int(place) if place.isdigit() else None, "player": text(cells[1]) if len(cells) > 1 else None,
-                        "deck_id": dm.group(1) if dm else None, "icons": icons, "deck": None,
+                        "deck_id": dm.group(1) if dm else None, "icons": re.findall(r'<img class="pokemon"[^>]*alt="([^"]+)"', r), "deck": None,
                         "list_id": lm.group(1) if lm else None})
-    for e in entries:
-        if e["list_id"]:
-            ls = get(f"/decks/list/jp/{e['list_id']}")
-            deck, cards = parse_list_block(ls)
-            e["cards"] = cards
-            e["deck"] = e["deck"] or deck
-            time.sleep(0.6)
-    done[ev["id"]] = {**ev, "title": title, "entries": entries}
-    if n % 5 == 0:
+    return {**ev, "title": text(m.group(1)).replace(" – Limitless", ""), "entries": entries}
+def fetch_list(e):
+    e["deck"], e["cards"] = parse_list_block(get(f"/decks/list/jp/{e['list_id']}"))
+    time.sleep(PAUSE)
+
+failed, t0, n_lists = [], time.time(), 0
+with ThreadPoolExecutor(WORKERS) as ex:
+    for i in range(0, len(todo), 6):
+        batch = todo[i:i + 6]
+        recs = list(ex.map(fetch_event, batch))
+        want = [e for r in recs if r for e in r["entries"] if e["list_id"]]
+        list(ex.map(fetch_list, want)); n_lists += len(want)
+        for ev, r in zip(batch, recs):
+            if r and all(e.get("cards") for e in r["entries"] if e["list_id"]): done[ev["id"]] = r
+            else: failed.append(ev["id"])
         save(cl_p, done)
-        print("cityleague", n + 1, "/", len(events), flush=True)
-save(cl_p, done)
-print("done", len(done), flush=True)
+        print(f"cityleague {min(i + 6, len(todo))}/{len(todo)} events ({batch[-1]['date']}), {n_lists} lists, {time.time() - t0:.0f}s, incomplete {len(failed)}", flush=True)
+print("done", len(done), "events;", "incomplete, run again to retry: " + ", ".join(failed) if failed else "nothing incomplete", flush=True)

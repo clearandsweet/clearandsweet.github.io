@@ -34,27 +34,28 @@
  "focus_top64_if_rest_conversion": 23.323173710002933,
  "matchups": {
   "actual_focus": 0.5023956194387406,
-  "expected_focus_from_rest": 0.4918444264483785,
+  "expected_focus_from_rest": 0.49178585845743283,
   "actual_rest": 0.5014612516376096,
   "games_focus": 2922,
   "games_rest": 39692
  },
+ "day1_rounds": 8,
  "by_day": {
   "focus_day1": {
-   "wr": 0.5028462998102466,
-   "games": 2635
+   "wr": 0.5030539311241066,
+   "games": 2565
   },
   "focus_day2": {
-   "wr": 0.5046296296296297,
-   "games": 288
+   "wr": 0.5014164305949008,
+   "games": 353
   },
   "rest_day1": {
-   "wr": 0.5038671627237701,
-   "games": 35211
+   "wr": 0.5043379527192268,
+   "games": 34348
   },
   "rest_day2": {
-   "wr": 0.48257839721254353,
-   "games": 4592
+   "wr": 0.4827290017792502,
+   "games": 5433
   }
  },
  "top64_ratio_p": 0.9134650102589221

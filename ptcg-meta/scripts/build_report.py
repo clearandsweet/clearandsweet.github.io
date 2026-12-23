@@ -1,7 +1,7 @@
 """Assemble out/*.csv|json into a single JSON payload and inject it into the report template.
 Usage: python3 -I build_report.py DATADIR TEMPLATE OUTPUT_HTML
 """
-import json, os, sys, math
+import datetime, json, os, sys, math
 import numpy as np, pandas as pd
 D, TPL, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
 O = os.path.join(D, "out")
@@ -20,7 +20,7 @@ def recs(df, cols=None, n=None, rnd=4):
 summary = json.load(open(os.path.join(O, "summary.json")))
 ev = rd("events_windows.csv", dtype={"tid": str})
 P = {}
-P["generated"] = "2026-10-22"
+P["generated"] = datetime.date.today().isoformat()
 P["windows"] = summary["windows"]
 P["events"] = recs(ev, ["tid", "type", "city", "date", "players", "n_lists", "window"])
 arch = rd("archetypes_CUR.csv")
@@ -46,7 +46,7 @@ P["tiers"] = recs(tiers)
 P["projection"] = recs(rd("post_rotation_naive_projection_CUR.csv"), ["deck_id", "name", "share", "day2_lift", "tier", "avg_rotating_cards", "proj_share_naive"], n=25)
 for tag in ("CUR", "CUR_day2"):
     p = os.path.join(O, f"budew_itemlock_{tag}.json")
-    if os.path.exists(p): P[f"budew_{tag}"] = json.load(open(p))
+    if os.path.exists(p): P[f"budew_{tag}"] = json.load(open(p, encoding="utf-8"))
 P["support"] = recs(rd("support_playdown_CUR.csv"))
 P["support_day2"] = recs(rd("support_playdown_CUR_day2.csv"))
 sba = rd("support_playdown_by_archetype_CUR.csv")
@@ -135,14 +135,19 @@ if ec:
             x = load_event(os.path.join(ed, t))
             if x: P["event_cmp_all"][t] = x
 jp = os.path.join(O, "jp_summary.json")
-P["jp"] = json.load(open(jp)) if os.path.exists(jp) else {}
+P["jp"] = json.load(open(jp, encoding="utf-8")) if os.path.exists(jp) else {}
 P["jp_new_cards"] = recs(rd("jp_cityleague_new_cards.csv"), n=25)
+P["jp_trend"], P["jp_trend_cards"] = recs(rd("jp_trend_archetypes.csv")), recs(rd("jp_trend_cards.csv"))
+_cards = pd.read_csv(os.path.join(D, "processed", "cards.csv"), usecols=["name", "subtypes"], keep_default_na=False)
+P["n_cards_all"] = int(len(_cards))
+P["ace_names"] = sorted(_cards.loc[_cards["subtypes"].str.contains("ACE SPEC"), "name"].unique())
 P["share_by_event"] = recs(rd("archetype_share_by_event.csv").rename(columns={"Unnamed: 0": "deck_id", "deck_id": "deck_id"}), n=400)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import model_config as C
 P["knobs"] = {"P_ALIVE": C.P_ALIVE, "PRIZE_TO_CE": C.PRIZE_TO_CE, "REALIZATION": C.REALIZATION, "CE": C.CE, "BUDEW_LOCK_TURNS": C.BUDEW_LOCK_TURNS,
               "SUPPORT": C.SUPPORT, "dig": __import__("access_sim").PARAMS["dig"]}
-tpl = open(TPL).read()
+tpl = open(TPL, encoding="utf-8").read()
+assert tpl.count("/*__DATA__*/null") == 1, "the template has no single place for the data"
 html = tpl.replace("/*__DATA__*/null", json.dumps(P, ensure_ascii=False, default=float))
-open(OUT, "w").write(html)
+open(OUT, "w", encoding="utf-8", newline="\n").write(html)
 print("wrote", OUT, round(len(html) / 1024), "KB")

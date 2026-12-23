@@ -54,7 +54,7 @@ for tid in TIDS:
         save(pp, rounds)
     lp = os.path.join(d, "decklists.json")
     lists = json.load(open(lp)) if os.path.exists(lp) else {}
-    todo = [p for p in standings if p.get("decklist") and str(p["tp_id"]) not in lists]
+    todo = [p for p in standings if p.get("decklist") and not lists.get(str(p["tp_id"]))]     # also the ones that failed last time
     print(f"{tid}: {len(standings)} players, {len(todo)} lists to fetch", flush=True)
     def work(p):
         m = get(f"decklist?tournamentId={tid}&playerId={p['tp_id']}")

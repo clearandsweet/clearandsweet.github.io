@@ -1,8 +1,8 @@
 {
  "CRI": {
   "attacks_per_game": 4.891447664949713,
-  "p_gust": 0.33538321113740455,
-  "kappa": 0.5825583572626367,
+  "p_gust": 0.33537557059171175,
+  "kappa": 0.5811439402071887,
   "attack_pool": {
    "Dragapult ex": 0.2784,
    "Alakazam": 0.0552,
@@ -45,12 +45,12 @@
    "Arboliva ex": 0.0034,
    "Iron Leaves ex": 0.0024
   },
-  "gust_gain_prizes": 0.05220409613339436
+  "gust_gain_prizes": 0.05473369764357246
  },
  "CUR": {
   "attacks_per_game": 4.85760495736212,
-  "p_gust": 0.3126994365434892,
-  "kappa": 0.5738593125058169,
+  "p_gust": 0.31158038454004594,
+  "kappa": 0.5731898954057346,
   "attack_pool": {
    "Dragapult ex": 0.2099,
    "Mega Kangaskhan ex": 0.1235,
@@ -101,12 +101,12 @@
    "N's Reshiram": 0.0022,
    "Hop's Trevenant": 0.0021
   },
-  "gust_gain_prizes": 0.05572386585368345
+  "gust_gain_prizes": 0.05691757511902907
  },
  "POR": {
   "attacks_per_game": 4.916049693937902,
-  "p_gust": 0.3485565519419779,
-  "kappa": 0.5874972673159746,
+  "p_gust": 0.3485025013636255,
+  "kappa": 0.5868722198714487,
   "attack_pool": {
    "Dragapult ex": 0.2371,
    "Teal Mask Ogerpon ex": 0.0545,
@@ -147,12 +147,12 @@
    "Iron Leaves ex": 0.0031,
    "N's Reshiram": 0.0021
   },
-  "gust_gain_prizes": 0.031660329093291806
+  "gust_gain_prizes": 0.032508604366583094
  },
  "S27": {
-  "attacks_per_game": 4.8569459552033205,
-  "p_gust": 0.32693371715117175,
-  "kappa": 0.5954369030390765,
+  "attacks_per_game": 4.85694595520332,
+  "p_gust": 0.32564543651277905,
+  "kappa": 0.596584587004746,
   "attack_pool": {
    "Dragapult ex": 0.2394,
    "Alakazam": 0.0672,
@@ -204,12 +204,12 @@
    "Mega Venusaur ex": 0.0024,
    "Mega Absol ex": 0.002
   },
-  "gust_gain_prizes": 0.06191975825517945
+  "gust_gain_prizes": 0.06235968602955476
  },
  "WORLDS": {
   "attacks_per_game": 4.930003056672921,
-  "p_gust": 0.3437399569306672,
-  "kappa": 0.5602844645733356,
+  "p_gust": 0.3436657838348488,
+  "kappa": 0.5601381812919851,
   "attack_pool": {
    "Dragapult ex": 0.3488,
    "Mega Kangaskhan ex": 0.0839,
@@ -246,6 +246,6 @@
    "Mega Chandelure ex": 0.0024,
    "Toxtricity": 0.002
   },
-  "gust_gain_prizes": 0.07143186612576218
+  "gust_gain_prizes": 0.0719802433384075
  }
 }

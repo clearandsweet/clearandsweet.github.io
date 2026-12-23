@@ -9,6 +9,8 @@ D = sys.argv[1]; WIN = sys.argv[2] if len(sys.argv) > 2 else "CUR"
 O = os.path.join(D, "out")
 adv = pd.read_csv(os.path.join(O, f"advantage_pokemon_{WIN}.csv")).rename(columns={"name": "card"})
 dmg = pd.read_csv(os.path.join(O, f"damage_value_{WIN}.csv")).rename(columns={"attacker": "card"})
+flag = pd.concat([adv.set_index("card")["legal_post_rotation"], dmg.set_index("card")["legal_post_rotation"]])
+flag = flag[~flag.index.duplicated()]        # the engine print's flag, else the attacker print's
 inv = pd.read_csv(os.path.join(O, f"card_inventory_{WIN}.csv"))
 pk = inv[inv["cat"] == "pokemon"].sort_values("lists", ascending=False).drop_duplicates("name")
 inc = pk.set_index("name")[["inclusion", "inclusion_day2", "legal_post"]].rename(columns={"inclusion": "field_inclusion", "inclusion_day2": "day2_inclusion"})
@@ -19,6 +21,7 @@ m = pd.merge(adv[["card", "uses_per_game", "ce_per_use", "advantage_ce_per_game"
              dmg[["card", "exp_damage_vs_meta", "p_OHKO_meta_defender", "prizes_per_attack", "attacks_per_game", "prizes_per_game",
                   "damage_value_ce_per_game", "prize_liability", "prize_efficiency"]], on="card", how="outer")
 m = m.join(inc, on="card")
+m["legal_post"] = m["card"].map(flag).fillna(m["legal_post"])
 cp = os.path.join(O, "engine_copy_curves.csv")
 if os.path.exists(cp):
     cc = pd.read_csv(cp).groupby(["card", "copies"])["uses_per_game"].mean().unstack()

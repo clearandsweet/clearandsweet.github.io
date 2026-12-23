@@ -5,45 +5,54 @@ import model_config as C
 from access_sim import simulate
 
 def sim_list_rows(g, attrs, rng, target_names, n=None):
-    """g: DataFrame of one list (card_key, name, count). Returns list of dicts, one per target card_key."""
+    """g: DataFrame of one list (card_key, name, count). Returns list of dicts, one per target name in the list.
+    All prints of a name count together. `copies` and acc_* cover every print; `engine_copies` and inplay_* only the
+    prints that have the Ability or attack in ENGINES (attrs['engine_ok']).
+    An evolved Pokémon is in play at most as often as the Pokémon it evolves from: its own Basic was accessible a turn
+    earlier (Stage 1, or Stage 2 with Rare Candy in the list); without Rare Candy a Stage 2 also needs its Stage 1 a
+    turn earlier and its Basic two turns earlier. With no such card in the list (Slowking only copies its attack) it is
+    never in play."""
     rows = list(zip(g["card_key"], g["count"]))
-    targets = [k for k in g["card_key"].unique() if attrs.get(k, {}).get("name") in target_names]
-    if not targets:
+    copies = {}
+    for k, c in rows: copies[k] = copies.get(k, 0) + int(c)
+    by_name = {}
+    for k in sorted(copies, key=lambda k: (-copies[k], k)): by_name.setdefault(attrs.get(k, {}).get("name", k), []).append(k)
+    names = [nm for nm in g["name"].unique() if nm in target_names and nm in by_name]
+    if not names:
         return []
-    pre = set()
-    for k in targets:
-        a = attrs[k]
-        if a.get("stage") in (1, 2):
-            pre |= {kk for kk in g["card_key"] if attrs.get(kk, {}).get("is_pokemon") and attrs[kk]["stage"] < a["stage"]}
-    res = simulate(rows, attrs, targets + list(pre), rng, n=n, max_turn=8)
+    candy = "Rare Candy" in by_name
+    groups, below = {}, {}
+    for nm in names:
+        keys = by_name[nm]; a = attrs[keys[0]]
+        groups[nm] = keys
+        ok = [k for k in keys if attrs[k]["engine_ok"]]
+        if ok and len(ok) < len(keys): groups[(nm, "engine")] = ok
+        if a["stage"] in (1, 2):
+            # (name it needs, how many turns earlier)
+            below[nm] = [(a["basic"], 1)] if a["stage"] == 1 or candy else [(a["evolves_from"], 1), (a["basic"], 2)]
+            for b, _ in below[nm]:
+                if b in by_name: groups.setdefault(b, by_name[b])
+    res = simulate(rows, attrs, groups, rng, n=n, max_turn=8)
     grass = int(g.loc[g["name"] == "Grass Energy", "count"].sum())
     metal = int(g.loc[g["name"] == "Metal Energy", "count"].sum())
-    candy = int(g.loc[g["name"] == "Rare Candy", "count"].sum())
     out = []
-    for k in targets:
-        r = res.get(k)
-        if not r: continue
-        a = attrs[k]
-        lag_cnt = {}
+    for nm in names:
+        r = res[nm]
+        ok = [k for k in groups[nm] if attrs[k]["engine_ok"]]
+        inplay = {}
         for side in ("first", "second"):
-            cnt = np.array(r[f"count_{side}"])
-            if a.get("stage") in (1, 2):
-                basics = [kk for kk in res if attrs[kk]["stage"] == 0 and kk not in targets]
-                need = 1 if (a["stage"] == 1 or candy) else 2
-                if basics:
-                    bc = np.array(res[basics[0]][f"count_{side}"]) if len(basics) == 1 else np.max([res[b][f"count_{side}"] for b in basics], axis=0)
-                    prev = np.concatenate([np.zeros(need), bc[:-need]])
-                    cnt = np.minimum(cnt, prev)
-                else:
-                    cnt = np.concatenate([np.zeros(need), cnt[:-need]])
-            lag_cnt[side] = cnt.round(3).tolist()
-        out.append({"card_key": k, "name": a["name"], "copies": r["copies"], "prized_all": r["prized_all"],
+            cnt = np.array(res[(nm, "engine") if (nm, "engine") in res else nm][f"count_{side}"]) if ok else np.zeros(8)
+            for b, need in below.get(nm, []):
+                bc = np.array(res[b][f"count_{side}"]) if b in res else np.zeros(8)
+                cnt = np.minimum(cnt, np.concatenate([np.zeros(need), bc[:-need]]))
+            inplay[side] = cnt.round(3).tolist()
+        out.append({"card_key": groups[nm][0], "name": nm, "copies": r["copies"], "engine_copies": sum(copies[k] for k in ok), "prized_all": r["prized_all"],
                     **{f"acc_first_{t+1}": v for t, v in enumerate(r["acc_first"])},
                     **{f"acc_second_{t+1}": v for t, v in enumerate(r["acc_second"])},
                     **{f"accnp_first_{t+1}": v for t, v in enumerate(r["acc_np_first"])},
                     **{f"accnp_second_{t+1}": v for t, v in enumerate(r["acc_np_second"])},
-                    **{f"inplay_first_{t+1}": v for t, v in enumerate(lag_cnt["first"])},
-                    **{f"inplay_second_{t+1}": v for t, v in enumerate(lag_cnt["second"])},
+                    **{f"inplay_first_{t+1}": v for t, v in enumerate(inplay["first"])},
+                    **{f"inplay_second_{t+1}": v for t, v in enumerate(inplay["second"])},
                     "grass": grass, "metal": metal})
     return out
 

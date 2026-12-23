@@ -33,14 +33,14 @@
   }
  },
  "model": {
-  "p_budew_ready_first_attack_when_going_second(T1)": 0.7607938468897905,
-  "p_budew_ready_first_attack_when_going_first(T2)": 0.8353373688689268,
-  "p_budew_prized_all_copies": 0.06419537565600954,
+  "p_budew_ready_first_attack_when_going_second(T1)": 0.7555287964696223,
+  "p_budew_ready_first_attack_when_going_first(T2)": 0.833420014087704,
+  "p_budew_prized_all_copies": 0.06625842259892463,
   "desire_vs_field": 0.808859447004608,
-  "p_you_are_item_locked_on_your_T2_if_you_go_first": 0.24854875635628385,
-  "p_you_are_item_locked_on_your_T2_if_you_go_second": 0.27290187088011303,
-  "p_item_locked_T2_any_order": 0.26072531361819845,
-  "expected_item_locked_turns_per_game": 0.4407977216985544,
+  "p_you_are_item_locked_on_your_T2_if_you_go_first": 0.24682868233171631,
+  "p_you_are_item_locked_on_your_T2_if_you_go_second": 0.27227547760903853,
+  "p_item_locked_T2_any_order": 0.25955207997037744,
+  "expected_item_locked_turns_per_game": 0.43869385642190933,
   "field_avg_items_per_list": 15.328629032258064,
   "share_of_field_running_budew_by_archetype": {
    "dragapult-ex": 0.2163978494623656,

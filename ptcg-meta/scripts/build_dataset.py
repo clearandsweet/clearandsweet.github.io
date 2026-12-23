@@ -2,22 +2,24 @@
 Usage: python3 -I build_dataset.py DATADIR [BASE_PROCESSED_DIR]
 With BASE_PROCESSED_DIR (an earlier processed/ folder), events and Japanese lists that are not in DATADIR's raw
 downloads are carried over from it, and every card in them is re-keyed and re-checked for legality against the
-current card data, so new reprints change old rows too.
-Outputs DATADIR/processed/{events,players,list_cards,matches,jp_lists,jp_list_cards,cards}.csv
+current card data, so new reprints change old rows too. If DATADIR/labs/<tid> holds fresh standings.json and decks.json
+for such an event (no decklists.json), its archetypes and player ids are updated from them: Limitless renames decks and
+merges duplicate player profiles after the fact.
+Outputs DATADIR/processed/{events,players,list_cards,matches,jp_lists,jp_list_cards,cards,decks}.csv
 """
-import csv, json, os, sys, glob, re
+import csv, gzip, io, json, os, sys, glob, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from carddb import CardDB, BASIC_ENERGY
+from carddb import CardDB
 D = sys.argv[1]
 P = os.path.join(D, "processed")
 os.makedirs(P, exist_ok=True)
 db = CardDB(D)
 
 # set -> first legal date isn't published per event; we infer windows from card presence later.
-def card_key(cat, name, setc, num, lang="en"):
+def card_key(cat, name, setc, num):
     if cat != "pokemon":
         return name
-    l = db.lim(setc, num, lang)
+    l = db.lim(setc, num, name)
     prints = []
     if l:
         for p in l["prints"]["int"]:
@@ -28,19 +30,23 @@ def card_key(cat, name, setc, num, lang="en"):
     return f"{name} [{s} {n}]"
 
 card_meta = {}
-def note_card(cat, name, setc, num, lang="en"):
-    key = card_key(cat, name, setc, num, lang)
+seen = {}
+def note_card(cat, name, setc, num):
+    if (cat, name, setc, num) in seen: return seen[(cat, name, setc, num)]
+    key = seen[(cat, name, setc, num)] = card_key(cat, name, setc, num)
     if key not in card_meta:
-        st = db.status(setc, num, name, lang)
-        c = db.get(setc, num, lang)
-        card_meta[key] = {"card_key": key, "name": name, "cat": cat, "set": setc, "number": num, "lang": lang,
+        st = db.status(setc, num, name)
+        c = db.facts(setc, num, name)
+        card_meta[key] = {"card_key": key, "name": name, "cat": cat, "set": setc, "number": num, "lang": db.lang_of(setc, num, name),
                           "marks": "/".join(st["marks"]), "legal_post": int(st["legal_post"]),
                           "unknown_prints": ";".join(st["unknown"]),
-                          "subtypes": ",".join((c or {}).get("subtypes") or []),
-                          "supertype": (c or {}).get("supertype", ""),
-                          "hp": (c or {}).get("hp", ""), "types": ",".join((c or {}).get("types") or []),
-                          "retreat": (c or {}).get("convertedRetreatCost", ""),
-                          "jp_prints": ";".join(sorted(set(db.jp_print_sets(setc, num, lang))))}
+                          "subtypes": ",".join(c.get("subtypes") or []), "supertype": c.get("supertype", ""),
+                          "hp": c.get("hp", ""), "types": ",".join(c.get("types") or []), "retreat": c.get("retreat", ""),
+                          "weak": ",".join(c.get("weak") or []), "resist": ",".join(c.get("resist") or []),
+                          "evolves_from": c.get("evolves_from", ""), "basic": db.basic_of(name) if c.get("evolves_from") else "",
+                          "effects": ";".join(c.get("effects") or []),
+                          "in_english": int(db.lang_of(setc, num, name) == "en" or bool((db.lim(setc, num, name) or {"prints": {"int": []}})["prints"]["int"])),
+                          "jp_prints": ";".join(sorted(set(db.jp_print_sets(setc, num, name))))}
     return key
 
 events, players, lcards, matches = [], [], [], []
@@ -84,18 +90,35 @@ for tdir in sorted(glob.glob(os.path.join(D, "labs", "0*"))):
 BASE = sys.argv[2] if len(sys.argv) > 2 else None
 def _base(name):
     p = os.path.join(BASE, name)
+    if not os.path.exists(p): p += ".gz"
     if not os.path.exists(p): return []
-    with open(p, newline="") as f:
-        return list(csv.DictReader(f))
+    with (gzip.open(p) if p.endswith(".gz") else open(p, "rb")) as f:
+        return list(csv.DictReader(io.TextIOWrapper(f, encoding="utf-8", newline="")))
 if BASE:
     have = {e["tid"] for e in events}
     old_ev = [e for e in _base("events.csv") if e["tid"].zfill(4) not in have]
     keep = {e["tid"].zfill(4) for e in old_ev}
     for e in old_ev: e["tid"] = e["tid"].zfill(4)
     events = sorted(events + old_ev, key=lambda e: e["tid"])
+    fresh, changed = {}, 0                 # (tid, tp_id) -> Limitless's current player id and archetype
+    for tid in sorted(keep):
+        sp, dp = (os.path.join(D, "labs", tid, x) for x in ("standings.json", "decks.json"))
+        if not (os.path.exists(sp) and os.path.exists(dp)): continue
+        decks = {d["identifier"]: d for d in json.load(open(dp))}
+        for q in json.load(open(sp)):
+            dk = decks.get(q.get("deck_id") or "", {})
+            new = {"player_id": q.get("player_id"), "deck_id": q.get("deck_id"), "deck_name": q.get("deck_name"),
+                   "sup_id": dk.get("sup_identifier", q.get("deck_id")), "sup_name": dk.get("sup_name", q.get("deck_name"))}
+            fresh[(tid, str(q["tp_id"]))] = {k: "" if v is None else str(v) for k, v in new.items()}
     for r in _base("players.csv"):
         r["tid"] = r["tid"].zfill(4)
-        if r["tid"] in keep: players.append(r)
+        if r["tid"] not in keep: continue
+        new = fresh.get((r["tid"], r["tp_id"]))
+        if new:
+            if r["player_id"].split(".")[0] == new["player_id"]: new["player_id"] = r["player_id"]     # same id, written as 12.0
+            changed += any(r[k] != v for k, v in new.items()); r.update(new)
+        players.append(r)
+    if fresh: print("updated the archetype or player id of", changed, "carried-over players", flush=True)
     for r in _base("list_cards.csv"):
         r["tid"] = r["tid"].zfill(4)
         if r["tid"] in keep:
@@ -103,14 +126,19 @@ if BASE:
             lcards.append(r)
     for r in _base("matches.csv"):
         r["tid"] = r["tid"].zfill(4)
-        if r["tid"] in keep: matches.append(r)
+        if r["tid"] not in keep: continue
+        for s in ("p1", "p2"):
+            if (r["tid"], r[s]) in fresh: r[s + "_deck"] = fresh[(r["tid"], r[s])]["deck_id"]
+        matches.append(r)
     print("carried over", len(keep), "events from", BASE, flush=True)
 
 def wcsv(name, rows):
     if not rows: return
-    with open(os.path.join(P, name), "w", newline="") as f:
+    p = os.path.join(P, name)                 # written next to the old table and swapped in, so BASE can be this same folder
+    with open(p + ".tmp", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
         w.writeheader(); w.writerows(rows)
+    os.replace(p + ".tmp", p)
 wcsv("events.csv", events); wcsv("players.csv", players); wcsv("list_cards.csv", lcards); wcsv("matches.csv", matches)
 
 # JP
@@ -122,9 +150,9 @@ for f in sorted(glob.glob(os.path.join(D, "jp", "major_*.json"))):
         jl.append({"uid": uid, "event": d["title"].replace(" - Decklists – Limitless", ""), "kind": "major", "date": "",
                    "placing": l["placing"], "player": l["player"], "deck": l["deck"]})
         for c in l["cards"]:
-            key = note_card(c["cat"], c["name"], c["set"], c["number"], c["lang"])
+            key = note_card(c["cat"], c["name"], c["set"], c["number"])
             jc.append({"uid": uid, "cat": c["cat"], "card_key": key, "name": c["name"], "set": c["set"], "number": c["number"],
-                       "lang": c["lang"], "count": c["count"]})
+                       "count": c["count"]})
 cl = {}
 for f in ("cityleague_lists.json", "cityleague_lists_rev.json"):
     p = os.path.join(D, "jp", f)
@@ -138,9 +166,9 @@ for eid, ev in cl.items():
         jl.append({"uid": uid, "event": ev["title"], "kind": "cityleague", "date": ev["date"], "placing": e["placing"],
                    "player": e["player"], "deck": " ".join(e.get("icons") or []) or e.get("deck")})
         for c in e["cards"]:
-            key = note_card(c["cat"], c["name"], c["set"], c["number"], c["lang"])
+            key = note_card(c["cat"], c["name"], c["set"], c["number"])
             jc.append({"uid": uid, "cat": c["cat"], "card_key": key, "name": c["name"], "set": c["set"], "number": c["number"],
-                       "lang": c["lang"], "count": c["count"]})
+                       "count": c["count"]})
 if BASE:
     have = {r["uid"] for r in jl}
     old_l = [r for r in _base("jp_lists.csv") if r["uid"] not in have]
@@ -148,10 +176,19 @@ if BASE:
     jl += old_l
     for r in _base("jp_list_cards.csv"):
         if r["uid"] in keep:
-            r["card_key"] = note_card(r["cat"], r["name"], r["set"], r["number"], r["lang"])
+            r["card_key"] = note_card(r["cat"], r["name"], r["set"], r["number"])
             jc.append(r)
     print("carried over", len(keep), "Japanese lists", flush=True)
+for r in jc: r["lang"] = db.lang_of(r["set"], r["number"], r["name"])      # Limitless tags every card in these lists "en"
 wcsv("jp_lists.csv", jl); wcsv("jp_list_cards.csv", jc)
 wcsv("cards.csv", sorted(card_meta.values(), key=lambda r: r["card_key"]))
+# archetypes with the Pokémon icons Limitless shows for them (who a deck is named after); the newest event's wording wins
+dk = {}
+if BASE: dk = {r["deck_id"]: r for r in _base("decks.csv")}
+for p in sorted(glob.glob(os.path.join(D, "labs", "0*", "decks.json"))):
+    for d in json.load(open(p)):
+        dk[d["identifier"]] = {"deck_id": d["identifier"], "deck_name": d.get("name"), "sup_id": d.get("sup_identifier", d["identifier"]),
+                               "sup_name": d.get("sup_name", d.get("name")), "icons": d.get("icons") or ""}
+wcsv("decks.csv", sorted(dk.values(), key=lambda r: r["deck_id"]))
 print("events", len(events), "players", len(players), "list cards", len(lcards), "matches", len(matches),
       "jp lists", len(jl), "cards", len(card_meta))

@@ -1,8 +1,8 @@
 {
- "wr_per_power_ce": 0.001103889755087764,
- "day2_per_power_ce": 0.0015976634624277246,
+ "wr_per_power_ce": 0.0008856287939223305,
+ "day2_per_power_ce": 0.001256179134003914,
  "n_units": 138,
  "n_archetypes": 51,
- "ce_per_prize": 10.0,
+ "ce_per_prize": 15.0,
  "prizes_taken_per_game": 4.5
 }
