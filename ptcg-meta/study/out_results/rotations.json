@@ -1,0 +1,1491 @@
+{
+ "2025": {
+  "name": "April 2025 (F mark left)",
+  "lists": 32,
+  "tiers": [
+   {
+    "tier": "Dies",
+    "decks": 4,
+    "before": 0.12284417549167928,
+    "after": 0.0,
+    "gone": 19.18727665496798,
+    "kept": 0.0
+   },
+   {
+    "tier": "Gutted (15+)",
+    "decks": 4,
+    "before": 0.1161875945537065,
+    "after": 0.0021691973969631237,
+    "gone": 19.287248672466205,
+    "kept": 0.0186697848879248
+   },
+   {
+    "tier": "Intact (under 8)",
+    "decks": 8,
+    "before": 0.12586989409984872,
+    "after": 0.11264332197087078,
+    "gone": 5.574240051455482,
+    "kept": 0.8949186997926152
+   },
+   {
+    "tier": "Loses a partner",
+    "decks": 3,
+    "before": 0.024508320726172466,
+    "after": 0.0,
+    "gone": 11.80063492063492,
+    "kept": 0.0
+   },
+   {
+    "tier": "Wounded (8-15)",
+    "decks": 13,
+    "before": 0.5540090771558245,
+    "after": 0.5227765726681128,
+    "gone": 10.574908502291386,
+    "kept": 0.9436245618067247
+   }
+  ],
+  "decks": [
+   {
+    "deck": "dragapult-dusknoir",
+    "name": "Dragapult Dusknoir",
+    "before": 0.10922844175491679,
+    "after": 0.12364425162689804,
+    "gone": 10.174515235457063,
+    "tier": "Wounded (8-15)",
+    "namesake": "Dragapult ex, Dusknoir",
+    "lost": "",
+    "lift": 0.7168608669240352,
+    "naive": 0.09308304368879187,
+    "same": 0.13311209439528024
+   },
+   {
+    "deck": "gardevoir-ex-sv",
+    "name": "Gardevoir",
+    "before": 0.10559757942511347,
+    "after": 0.08676789587852494,
+    "gone": 11.137535816618911,
+    "tier": "Wounded (8-15)",
+    "namesake": "Gardevoir ex",
+    "lost": "",
+    "lift": 1.354933491977711,
+    "naive": 0.17008730725837884,
+    "same": 0.12868731563421829
+   },
+   {
+    "deck": "gholdengo-ex",
+    "name": "Gholdengo",
+    "before": 0.08290468986384267,
+    "after": 0.0455531453362256,
+    "gone": 8.0,
+    "tier": "Wounded (8-15)",
+    "namesake": "Gholdengo ex",
+    "lost": "",
+    "lift": 1.258832321768276,
+    "naive": 0.12406433408448006,
+    "same": 0.10103244837758113
+   },
+   {
+    "deck": "lugia-archeops",
+    "name": "Lugia Archeops",
+    "before": 0.07534039334341906,
+    "after": 0.0,
+    "gone": 29.136546184738958,
+    "tier": "Dies",
+    "namesake": "Archeops, Lugia V",
+    "lost": "Archeops, Lugia V",
+    "lift": 1.3512421421476997,
+    "naive": 0.0,
+    "same": 0.0
+   },
+   {
+    "deck": "miraidon-ex",
+    "name": "Miraidon",
+    "before": 0.06505295007564296,
+    "after": 0.0013944840409048653,
+    "gone": 11.883720930232558,
+    "tier": "Wounded (8-15)",
+    "namesake": "Miraidon ex",
+    "lost": "",
+    "lift": 1.0976149495942955,
+    "naive": 0.08488226780176648,
+    "same": 0.07927728613569321
+   },
+   {
+    "deck": "poison-terapagos",
+    "name": "Poison Terapagos",
+    "before": 0.06021180030257186,
+    "after": 0.0001549426712116517,
+    "gone": 18.623115577889447,
+    "tier": "Gutted (15+)",
+    "namesake": "Terapagos ex",
+    "lost": "",
+    "lift": 1.3481875098647866,
+    "naive": 0.09650101391891833,
+    "same": 0.07337758112094395
+   },
+   {
+    "deck": "archaludon-ex",
+    "name": "Archaludon",
+    "before": 0.05779122541603631,
+    "after": 0.016114037806011776,
+    "gone": 6.87958115183246,
+    "tier": "Intact (under 8)",
+    "namesake": "Archaludon ex",
+    "lost": "",
+    "lift": 0.7534988045264446,
+    "naive": 0.05176597944230853,
+    "same": 0.07042772861356933
+   },
+   {
+    "deck": "dragapult-ex",
+    "name": "Dragapult",
+    "before": 0.05446293494704992,
+    "after": 0.05949798574527425,
+    "gone": 10.194444444444445,
+    "tier": "Wounded (8-15)",
+    "namesake": "Dragapult ex",
+    "lost": "",
+    "lift": 1.4972543234161135,
+    "naive": 0.09693856390364282,
+    "same": 0.0663716814159292
+   },
+   {
+    "deck": "raging-bolt-ogerpon",
+    "name": "Raging Bolt Ogerpon",
+    "before": 0.04236006051437216,
+    "after": 0.1109389525875426,
+    "gone": 8.57857142857143,
+    "tier": "Wounded (8-15)",
+    "namesake": "Raging Bolt ex, Teal Mask Ogerpon ex",
+    "lost": "",
+    "lift": 0.5110863622557457,
+    "naive": 0.025736579617088765,
+    "same": 0.05162241887905604
+   },
+   {
+    "deck": "lost-zone-box",
+    "name": "Lost Zone Box",
+    "before": 0.036611195158850224,
+    "after": 0.0,
+    "gone": 24.776859504132233,
+    "tier": "Gutted (15+)",
+    "namesake": "",
+    "lost": "",
+    "lift": 1.2534907843293706,
+    "naive": 0.054555057311966935,
+    "same": 0.044616519174041296
+   },
+   {
+    "deck": "charizard-pidgeot",
+    "name": "Charizard Pidgeot",
+    "before": 0.03600605143721634,
+    "after": 0.010691044313603966,
+    "gone": 7.907563025210084,
+    "tier": "Intact (under 8)",
+    "namesake": "Charizard ex, Pidgeot ex",
+    "lost": "",
+    "lift": 0.5831186683454816,
+    "naive": 0.024959300366908237,
+    "same": 0.043879056047197634
+   },
+   {
+    "deck": "ceruledge-ex",
+    "name": "Ceruledge",
+    "before": 0.02844175491679274,
+    "after": 0.009296560272699102,
+    "gone": 8.24468085106383,
+    "tier": "Wounded (8-15)",
+    "namesake": "Ceruledge ex",
+    "lost": "",
+    "lift": 0.975931375270668,
+    "naive": 0.032997089493606344,
+    "same": 0.03466076696165191
+   },
+   {
+    "deck": "roaring-moon-ex",
+    "name": "Roaring Moon",
+    "before": 0.024205748865355523,
+    "after": 0.011775643012085528,
+    "gone": 13.85,
+    "tier": "Wounded (8-15)",
+    "namesake": "Roaring Moon ex, Roaring Moon",
+    "lost": "",
+    "lift": 1.0484274761383194,
+    "naive": 0.03016871981510647,
+    "same": 0.029498525073746312
+   },
+   {
+    "deck": "dragapult-charizard",
+    "name": "Dragapult Charizard",
+    "before": 0.02390317700453858,
+    "after": 0.014254725751471955,
+    "gone": 9.835443037974683,
+    "tier": "Wounded (8-15)",
+    "namesake": "Dragapult ex, Charizard ex",
+    "lost": "",
+    "lift": 0.4839804828751441,
+    "naive": 0.013752556583265192,
+    "same": 0.029129793510324485
+   },
+   {
+    "deck": "snorlax-stall",
+    "name": "Snorlax Stall",
+    "before": 0.022087745839636914,
+    "after": 0.0,
+    "gone": 17.21917808219178,
+    "tier": "Dies",
+    "namesake": "Snorlax",
+    "lost": "Snorlax",
+    "lift": 1.2301355212806846,
+    "naive": 0.0,
+    "same": 0.0
+   },
+   {
+    "deck": "regidrago-vstar",
+    "name": "Regidrago",
+    "before": 0.020574886535552193,
+    "after": 0.0,
+    "gone": 12.455882352941176,
+    "tier": "Dies",
+    "namesake": "Regidrago V, Regidrago VSTAR",
+    "lost": "Regidrago V, Regidrago VSTAR",
+    "lift": 1.0026695704099196,
+    "naive": 0.0,
+    "same": 0.0
+   },
+   {
+    "deck": "archaludon-dialga",
+    "name": "Archaludon Dialga",
+    "before": 0.015128593040847202,
+    "after": 0.0,
+    "gone": 9.84,
+    "tier": "Loses a partner",
+    "namesake": "Archaludon ex, Origin Forme Dialga V",
+    "lost": "Origin Forme Dialga V",
+    "lift": 0.6594234079173839,
+    "naive": 0.011859404015632166,
+    "same": 0.018436578171091445
+   },
+   {
+    "deck": "ancient-box",
+    "name": "Ancient Box",
+    "before": 0.010287443267776097,
+    "after": 0.0013944840409048653,
+    "gone": 6.5588235294117645,
+    "tier": "Intact (under 8)",
+    "namesake": "",
+    "lost": "",
+    "lift": 0.9131615748709122,
+    "naive": 0.011167476471392223,
+    "same": 0.012536873156342183
+   },
+   {
+    "deck": "gouging-fire-ex",
+    "name": "Gouging Fire",
+    "before": 0.010287443267776097,
+    "after": 0.0009296560272699101,
+    "gone": 16.88235294117647,
+    "tier": "Gutted (15+)",
+    "namesake": "Gouging Fire ex",
+    "lost": "",
+    "lift": 1.0909262048192772,
+    "naive": 0.01334144258760199,
+    "same": 0.012536873156342183
+   },
+   {
+    "deck": "pidgeot-control",
+    "name": "Pidgeot Control",
+    "before": 0.009077155824508321,
+    "after": 0.0010845986984815619,
+    "gone": 16.866666666666667,
+    "tier": "Gutted (15+)",
+    "namesake": "Pidgeot ex",
+    "lost": "",
+    "lift": 1.2584624211130235,
+    "naive": 0.013579694725371174,
+    "same": 0.011061946902654867
+   },
+   {
+    "deck": "palkia-noctowl",
+    "name": "Palkia Noctowl",
+    "before": 0.006354009077155824,
+    "after": 0.0,
+    "gone": 11.761904761904763,
+    "tier": "Loses a partner",
+    "namesake": "Noctowl, Origin Forme Palkia V",
+    "lost": "Origin Forme Palkia V",
+    "lift": 0.8113124767979482,
+    "naive": 0.006128242610883656,
+    "same": 0.007743362831858406
+   },
+   {
+    "deck": "chien-pao-baxcalibur",
+    "name": "Chien-Pao Baxcalibur",
+    "before": 0.005748865355521936,
+    "after": 0.0009296560272699101,
+    "gone": 12.947368421052632,
+    "tier": "Wounded (8-15)",
+    "namesake": "Chien-Pao ex, Baxcalibur",
+    "lost": "",
+    "lift": 0.6122448979591837,
+    "naive": 0.004184150297680225,
+    "same": 0.007005899705014749
+   },
+   {
+    "deck": "hydreigon-ex",
+    "name": "Hydreigon",
+    "before": 0.005748865355521936,
+    "after": 0.005422993492407809,
+    "gone": 6.7894736842105265,
+    "tier": "Intact (under 8)",
+    "namesake": "Hydreigon ex",
+    "lost": "",
+    "lift": 0.7283360848642383,
+    "naive": 0.004977530488950057,
+    "same": 0.007005899705014749
+   },
+   {
+    "deck": "iron-thorns-ex",
+    "name": "Iron Thorns",
+    "before": 0.005748865355521936,
+    "after": 0.0012395413696932136,
+    "gone": 12.473684210526315,
+    "tier": "Wounded (8-15)",
+    "namesake": "Iron Thorns ex",
+    "lost": "",
+    "lift": 1.0766096455794023,
+    "naive": 0.007357671062759548,
+    "same": 0.007005899705014749
+   },
+   {
+    "deck": "arceus-armarouge",
+    "name": "Arceus Armarouge",
+    "before": 0.004841149773071104,
+    "after": 0.0,
+    "gone": 17.9375,
+    "tier": "Dies",
+    "namesake": "Arceus V, Arceus VSTAR",
+    "lost": "Arceus V, Arceus VSTAR",
+    "lift": 1.0231609668487616,
+    "naive": 0.0,
+    "same": 0.0
+   },
+   {
+    "deck": "dragapult-iron-thorns",
+    "name": "Dragapult Iron Thorns",
+    "before": 0.004841149773071104,
+    "after": 0.002479082739386427,
+    "gone": 5.4375,
+    "tier": "Intact (under 8)",
+    "namesake": "Iron Thorns ex, Dragapult ex",
+    "lost": "",
+    "lift": 0.8994986155803338,
+    "naive": 0.005176652143355139,
+    "same": 0.005899705014749262
+   },
+   {
+    "deck": "terapagos-noctowl",
+    "name": "Terapagos Noctowl",
+    "before": 0.003933434190620273,
+    "after": 0.057483731019522775,
+    "gone": 8.153846153846153,
+    "tier": "Wounded (8-15)",
+    "namesake": "Noctowl, Terapagos ex",
+    "lost": "",
+    "lift": 0.9622543329464035,
+    "naive": 0.0044994738106487984,
+    "same": 0.004793510324483776
+   },
+   {
+    "deck": "gholdengo-dragapult",
+    "name": "Gholdengo Dragapult",
+    "before": 0.003933434190620273,
+    "after": 0.036101642392314844,
+    "gone": 4.0,
+    "tier": "Intact (under 8)",
+    "namesake": "Gholdengo ex, Dragapult ex",
+    "lost": "",
+    "lift": 1.226834247288156,
+    "naive": 0.005736641942445327,
+    "same": 0.004793510324483776
+   },
+   {
+    "deck": "flareon-noctowl",
+    "name": "Flareon Noctowl",
+    "before": 0.003933434190620273,
+    "after": 0.03021382088627208,
+    "gone": 3.3846153846153846,
+    "tier": "Intact (under 8)",
+    "namesake": "Noctowl, Flareon ex",
+    "lost": "",
+    "lift": 0.6976744186046512,
+    "naive": 0.003262305678852269,
+    "same": 0.004793510324483776
+   },
+   {
+    "deck": "charizard-noctowl",
+    "name": "Charizard Noctowl",
+    "before": 0.0033282904689863843,
+    "after": 0.010226216299969011,
+    "gone": 3.6363636363636362,
+    "tier": "Intact (under 8)",
+    "namesake": "Noctowl, Charizard ex",
+    "lost": "",
+    "lift": 0.7317073170731707,
+    "naive": 0.0028950667656606442,
+    "same": 0.004056047197640118
+   },
+   {
+    "deck": "palkia-dusknoir",
+    "name": "Palkia Dusknoir",
+    "before": 0.0030257186081694403,
+    "after": 0.0,
+    "gone": 13.8,
+    "tier": "Loses a partner",
+    "namesake": "Origin Forme Palkia V, Dusknoir",
+    "lost": "Origin Forme Palkia V",
+    "lift": 0.892211703958692,
+    "naive": 0.003209197288928326,
+    "same": 0.003687315634218289
+   },
+   {
+    "deck": "okidogi-garchomp",
+    "name": "Okidogi Garchomp",
+    "before": 0.002420574886535552,
+    "after": 0.0,
+    "gone": 12.0,
+    "tier": "Wounded (8-15)",
+    "namesake": "Okidogi, Garchomp ex",
+    "lost": "",
+    "lift": 1.0888667451761935,
+    "naive": 0.0031332368236096893,
+    "same": 0.002949852507374631
+   }
+  ],
+  "tests": {
+   "project (share x Day 2 lift)": [
+    0.45504829595649643,
+    0.5343516608443454
+   ],
+   "same share as before": [
+    0.4108028939379277,
+    0.5424071238197669
+   ],
+   "tested rule": [
+    0.3553989874123038,
+    0.853395242170939
+   ],
+   "tested rule x Day 2 lift": [
+    0.40924477551050553,
+    0.8443125433629114
+   ]
+  },
+  "new_share": 0.3374651378989773,
+  "new": [
+   [
+    "Tera Box",
+    0.0782460489618841
+   ],
+   [
+    "Gholdengo Dudunsparce",
+    0.05376510691044314
+   ],
+   [
+    "Joltik Box",
+    0.039975209172606135
+   ],
+   [
+    "Poison Archaludon",
+    0.030988534242330338
+   ],
+   [
+    "N's Zoroark",
+    0.024945770065075923
+   ],
+   [
+    "Hop's Zacian",
+    0.01642392314843508
+   ],
+   [
+    "Mamoswine",
+    0.010226216299969011
+   ],
+   [
+    "Milotic Farigiraf",
+    0.009451502943910752
+   ]
+  ],
+  "top_after": [
+   [
+    "Dragapult Dusknoir",
+    0.10922844175491679,
+    0.12364425162689804
+   ],
+   [
+    "Raging Bolt Ogerpon",
+    0.04236006051437216,
+    0.1109389525875426
+   ],
+   [
+    "Gardevoir",
+    0.10559757942511347,
+    0.08676789587852494
+   ],
+   [
+    "Tera Box",
+    0.001815431164901664,
+    0.0782460489618841
+   ],
+   [
+    "Dragapult",
+    0.05446293494704992,
+    0.05949798574527425
+   ],
+   [
+    "Terapagos Noctowl",
+    0.003933434190620273,
+    0.057483731019522775
+   ],
+   [
+    "Gholdengo Dudunsparce",
+    0.0,
+    0.05376510691044314
+   ],
+   [
+    "Gholdengo",
+    0.08290468986384267,
+    0.0455531453362256
+   ],
+   [
+    "Joltik Box",
+    0.0,
+    0.039975209172606135
+   ],
+   [
+    "Gholdengo Dragapult",
+    0.003933434190620273,
+    0.036101642392314844
+   ],
+   [
+    "Poison Archaludon",
+    0.000907715582450832,
+    0.030988534242330338
+   ],
+   [
+    "Flareon Noctowl",
+    0.003933434190620273,
+    0.03021382088627208
+   ]
+  ]
+ },
+ "2026": {
+  "name": "April 2026 (G mark left)",
+  "lists": 52,
+  "tiers": [
+   {
+    "tier": "Dies",
+    "decks": 6,
+    "before": 0.10544426692884355,
+    "after": 0.0,
+    "gone": 21.376253174141,
+    "kept": 0.0
+   },
+   {
+    "tier": "Gutted (15+)",
+    "decks": 5,
+    "before": 0.10913112940887305,
+    "after": 0.007348784624081402,
+    "gone": 17.033367102652896,
+    "kept": 0.06733903207899816
+   },
+   {
+    "tier": "Intact (under 8)",
+    "decks": 14,
+    "before": 0.11761091311294089,
+    "after": 0.356840022611645,
+    "gone": 5.77359225392789,
+    "kept": 3.0340723761660975
+   },
+   {
+    "tier": "Loses a partner",
+    "decks": 7,
+    "before": 0.1598869362172791,
+    "after": 0.0,
+    "gone": 19.232037043905507,
+    "kept": 0.0
+   },
+   {
+    "tier": "Wounded (8-15)",
+    "decks": 20,
+    "before": 0.4753594690918029,
+    "after": 0.36023176936122103,
+    "gone": 11.133689445590715,
+    "kept": 0.7578091797549782
+   }
+  ],
+  "decks": [
+   {
+    "deck": "dragapult-dusknoir",
+    "name": "Dragapult Dusknoir",
+    "before": 0.15804350497726435,
+    "after": 0.07278123233465235,
+    "gone": 8.41135303265941,
+    "tier": "Wounded (8-15)",
+    "namesake": "Dragapult ex, Dusknoir",
+    "lost": "",
+    "lift": 0.9812885855218181,
+    "naive": 0.17373347997042174,
+    "same": 0.18334759053321928
+   },
+   {
+    "deck": "n-zoroark",
+    "name": "N's Zoroark",
+    "before": 0.09290893449674327,
+    "after": 0.05440927077444884,
+    "gone": 9.092592592592593,
+    "tier": "Wounded (8-15)",
+    "namesake": "N's Zorua, N's Zoroark ex",
+    "lost": "",
+    "lift": 1.0698275178953482,
+    "naive": 0.11134772885968518,
+    "same": 0.10778443113772455
+   },
+   {
+    "deck": "gholdengo-lunatone",
+    "name": "Gholdengo Lunatone",
+    "before": 0.08676416369669411,
+    "after": 0.0,
+    "gone": 23.490084985835693,
+    "tier": "Loses a partner",
+    "namesake": "Gholdengo ex, Lunatone",
+    "lost": "Gholdengo ex",
+    "lift": 1.1348550097788475,
+    "naive": 0.11030390391398602,
+    "same": 0.10065583119475335
+   },
+   {
+    "deck": "gardevoir-ex-sv",
+    "name": "Gardevoir",
+    "before": 0.07435172668059481,
+    "after": 0.0,
+    "gone": 24.264462809917354,
+    "tier": "Dies",
+    "namesake": "Gardevoir ex",
+    "lost": "Gardevoir ex",
+    "lift": 1.2621518676947385,
+    "naive": 0.0,
+    "same": 0.0
+   },
+   {
+    "deck": "grimmsnarl-froslass",
+    "name": "Grimmsnarl Froslass",
+    "before": 0.06722379255253778,
+    "after": 0.014697569248162803,
+    "gone": 12.928702010968921,
+    "tier": "Wounded (8-15)",
+    "namesake": "Froslass, Marnie's Grimmsnarl ex",
+    "lost": "",
+    "lift": 1.6720442810624094,
+    "naive": 0.12591599575826418,
+    "same": 0.07798688337610493
+   },
+   {
+    "deck": "mega-absol-box",
+    "name": "Mega Absol Box",
+    "before": 0.04842079390438737,
+    "after": 0.003674392312040701,
+    "gone": 18.065989847715738,
+    "tier": "Gutted (15+)",
+    "namesake": "Mega Absol ex",
+    "lost": "",
+    "lift": 1.1066723248677939,
+    "naive": 0.06002899527235256,
+    "same": 0.056173367550613064
+   },
+   {
+    "deck": "raging-bolt-ogerpon",
+    "name": "Raging Bolt Ogerpon",
+    "before": 0.04350497726434804,
+    "after": 0.06189937817976258,
+    "gone": 14.796610169491526,
+    "tier": "Wounded (8-15)",
+    "namesake": "Teal Mask Ogerpon ex, Raging Bolt ex",
+    "lost": "",
+    "lift": 0.9726553489042676,
+    "naive": 0.04740324196957349,
+    "same": 0.0504704875962361
+   },
+   {
+    "deck": "charizard-noctowl",
+    "name": "Charizard Noctowl",
+    "before": 0.03330465773626644,
+    "after": 0.0,
+    "gone": 15.044280442804428,
+    "tier": "Loses a partner",
+    "namesake": "Noctowl, Charizard ex",
+    "lost": "Charizard ex",
+    "lift": 0.9602409500051732,
+    "naive": 0.03582575213210547,
+    "same": 0.03863701169090391
+   },
+   {
+    "deck": "joltik-box",
+    "name": "Joltik Box",
+    "before": 0.029986481504239892,
+    "after": 0.0005652911249293386,
+    "gone": 16.53688524590164,
+    "tier": "Gutted (15+)",
+    "namesake": "Joltik",
+    "lost": "",
+    "lift": 1.1781729093526634,
+    "naive": 0.039577163219557905,
+    "same": 0.034787567721699456
+   },
+   {
+    "deck": "froslass-munkidori",
+    "name": "Froslass Munkidori",
+    "before": 0.028634631928229078,
+    "after": 0.0005652911249293386,
+    "gone": 17.716738197424892,
+    "tier": "Gutted (15+)",
+    "namesake": "Munkidori, Froslass",
+    "lost": "",
+    "lift": 1.6770850053284567,
+    "naive": 0.053796844213292457,
+    "same": 0.033219275734245796
+   },
+   {
+    "deck": "ceruledge-ex",
+    "name": "Ceruledge",
+    "before": 0.02765146860022121,
+    "after": 0.0035330695308083662,
+    "gone": 11.537777777777778,
+    "tier": "Wounded (8-15)",
+    "namesake": "Ceruledge ex",
+    "lost": "",
+    "lift": 0.470973607436054,
+    "naive": 0.014588978759383335,
+    "same": 0.0320786997433704
+   },
+   {
+    "deck": "alakazam-dudunsparce",
+    "name": "Alakazam Dudunsparce",
+    "before": 0.02359591987218877,
+    "after": 0.04918032786885246,
+    "gone": 4.421875,
+    "tier": "Intact (under 8)",
+    "namesake": "Alakazam, Dudunsparce",
+    "lost": "",
+    "lift": 0.6678107172916861,
+    "naive": 0.017652264099335395,
+    "same": 0.027373823781009412
+   },
+   {
+    "deck": "charizard-pidgeot",
+    "name": "Charizard Pidgeot",
+    "before": 0.021998279464175985,
+    "after": 0.0,
+    "gone": 23.625698324022345,
+    "tier": "Dies",
+    "namesake": "Charizard ex, Pidgeot ex",
+    "lost": "Charizard ex, Pidgeot ex",
+    "lift": 0.9518385457194416,
+    "naive": 0.0,
+    "same": 0.0
+   },
+   {
+    "deck": "crustle-dri",
+    "name": "Crustle",
+    "before": 0.02052353447216419,
+    "after": 0.015404183154324477,
+    "gone": 12.305389221556887,
+    "tier": "Wounded (8-15)",
+    "namesake": "Crustle",
+    "lost": "",
+    "lift": 1.6958459944144872,
+    "naive": 0.038989591431495677,
+    "same": 0.02380952380952381
+   },
+   {
+    "deck": "dragapult-charizard",
+    "name": "Dragapult Charizard",
+    "before": 0.01904878948015239,
+    "after": 0.0,
+    "gone": 14.806451612903226,
+    "tier": "Loses a partner",
+    "namesake": "Dragapult ex, Charizard ex",
+    "lost": "Charizard ex",
+    "lift": 0.6796184419713831,
+    "naive": 0.014502492736734545,
+    "same": 0.02209865982321072
+   },
+   {
+    "deck": "lucario-hariyama",
+    "name": "Lucario Hariyama",
+    "before": 0.015239031584121912,
+    "after": 0.040983606557377046,
+    "gone": 7.596774193548387,
+    "tier": "Intact (under 8)",
+    "namesake": "Mega Lucario ex, Hariyama",
+    "lost": "",
+    "lift": 0.41420033253943284,
+    "naive": 0.007070952691373957,
+    "same": 0.017678927858568578
+   },
+   {
+    "deck": "tera-box",
+    "name": "Tera Box",
+    "before": 0.014993240752119946,
+    "after": 0.00395703787450537,
+    "gone": 10.01639344262295,
+    "tier": "Wounded (8-15)",
+    "namesake": "",
+    "lost": "",
+    "lift": 1.0494490985248588,
+    "naive": 0.017626537638586872,
+    "same": 0.017393783860849728
+   },
+   {
+    "deck": "festival-lead",
+    "name": "Festival Lead",
+    "before": 0.013395600344107165,
+    "after": 0.04225551158846806,
+    "gone": 4.81651376146789,
+    "tier": "Intact (under 8)",
+    "namesake": "",
+    "lost": "",
+    "lift": 1.0665753902068655,
+    "naive": 0.016005301509132114,
+    "same": 0.015540347875677218
+   },
+   {
+    "deck": "gardevoir-jellicent",
+    "name": "Gardevoir Jellicent",
+    "before": 0.013272704928106182,
+    "after": 0.0,
+    "gone": 21.64814814814815,
+    "tier": "Loses a partner",
+    "namesake": "Gardevoir ex, Jellicent ex",
+    "lost": "Gardevoir ex",
+    "lift": 0.8294719422295771,
+    "naive": 0.012333071770270453,
+    "same": 0.015397775876817793
+   },
+   {
+    "deck": "mega-venusaur-ex",
+    "name": "Mega Venusaur",
+    "before": 0.013026914096104215,
+    "after": 0.008338044092707745,
+    "gone": 7.415094339622642,
+    "tier": "Intact (under 8)",
+    "namesake": "Mega Venusaur ex",
+    "lost": "",
+    "lift": 0.46902096478729893,
+    "naive": 0.006844534614207097,
+    "same": 0.015112631879098946
+   },
+   {
+    "deck": "flareon-noctowl",
+    "name": "Flareon Noctowl",
+    "before": 0.012289541600098316,
+    "after": 0.0072074618428490675,
+    "gone": 7.82,
+    "tier": "Intact (under 8)",
+    "namesake": "Noctowl, Flareon ex",
+    "lost": "",
+    "lift": 0.7938834176204418,
+    "naive": 0.010929556357513732,
+    "same": 0.014257199885942401
+   },
+   {
+    "deck": "kangaskhan-bouffalant",
+    "name": "Kangaskhan Bouffalant",
+    "before": 0.010691901192085535,
+    "after": 0.0014132278123233466,
+    "gone": 14.528735632183908,
+    "tier": "Wounded (8-15)",
+    "namesake": "Bouffalant, Mega Kangaskhan ex",
+    "lost": "",
+    "lift": 1.1227397746428887,
+    "naive": 0.013447580855573725,
+    "same": 0.01240376390076989
+   },
+   {
+    "deck": "cynthia-garchomp-ex",
+    "name": "Cynthia's Garchomp",
+    "before": 0.009462947032075704,
+    "after": 0.047767100056529115,
+    "gone": 8.675324675324676,
+    "tier": "Wounded (8-15)",
+    "namesake": "Cynthia's Gible, Cynthia's Gabite",
+    "lost": "",
+    "lift": 0.333001325873945,
+    "naive": 0.003530063283428782,
+    "same": 0.010978043912175649
+   },
+   {
+    "deck": "ogerpon-meganium",
+    "name": "Ogerpon Meganium",
+    "before": 0.007619515792060956,
+    "after": 0.005511588468061051,
+    "gone": 6.080645161290323,
+    "tier": "Intact (under 8)",
+    "namesake": "Teal Mask Ogerpon ex, Meganium",
+    "lost": "",
+    "lift": 0.6321272754626147,
+    "naive": 0.005395628284892471,
+    "same": 0.008839463929284289
+   },
+   {
+    "deck": "rockets-honchkrow",
+    "name": "Rocket's Honchkrow",
+    "before": 0.007496620376059973,
+    "after": 0.0211984171848502,
+    "gone": 0.04918032786885246,
+    "tier": "Intact (under 8)",
+    "namesake": "Team Rocket's Honchkrow",
+    "lost": "",
+    "lift": 0.7628350887866459,
+    "naive": 0.006406285651887701,
+    "same": 0.008696891930424864
+   },
+   {
+    "deck": "rocket-mewtwo-ex",
+    "name": "Rocket's Mewtwo",
+    "before": 0.007496620376059973,
+    "after": 0.05836630864895421,
+    "gone": 2.2131147540983607,
+    "tier": "Intact (under 8)",
+    "namesake": "Team Rocket's Mewtwo ex",
+    "lost": "",
+    "lift": 0.5771930491653674,
+    "naive": 0.004847264636343426,
+    "same": 0.008696891930424864
+   },
+   {
+    "deck": "slowking-scr",
+    "name": "Slowking",
+    "before": 0.0068821432960550575,
+    "after": 0.00791407574901074,
+    "gone": 7.75,
+    "tier": "Intact (under 8)",
+    "namesake": "Slowking",
+    "lost": "",
+    "lift": 1.003621147501408,
+    "naive": 0.007737552950292289,
+    "same": 0.007984031936127746
+   },
+   {
+    "deck": "greninja-ex",
+    "name": "Greninja",
+    "before": 0.0068821432960550575,
+    "after": 0.009185980780101752,
+    "gone": 14.875,
+    "tier": "Wounded (8-15)",
+    "namesake": "Greninja ex",
+    "lost": "",
+    "lift": 0.5452723907620504,
+    "naive": 0.0042038512304743095,
+    "same": 0.007984031936127746
+   },
+   {
+    "deck": "iron-hands-magneton",
+    "name": "Iron Hands Magneton",
+    "before": 0.0041784441440334275,
+    "after": 0.0,
+    "gone": 22.058823529411764,
+    "tier": "Loses a partner",
+    "namesake": "Iron Hands ex, Magneton",
+    "lost": "Iron Hands ex",
+    "lift": 0.8206963667820069,
+    "naive": 0.0038415565534955327,
+    "same": 0.004847447961220416
+   },
+   {
+    "deck": "lopunny-dusknoir",
+    "name": "Lopunny Dusknoir",
+    "before": 0.0041784441440334275,
+    "after": 0.0002826455624646693,
+    "gone": 9.441176470588236,
+    "tier": "Wounded (8-15)",
+    "namesake": "Dusknoir, Mega Lopunny ex",
+    "lost": "",
+    "lift": 0.5567365916955017,
+    "naive": 0.0026060004515247375,
+    "same": 0.004847447961220416
+   },
+   {
+    "deck": "sharpedo-toxtricity",
+    "name": "Sharpedo Toxtricity",
+    "before": 0.003932653312031461,
+    "after": 0.0009892594686263425,
+    "gone": 9.34375,
+    "tier": "Wounded (8-15)",
+    "namesake": "Mega Sharpedo ex, Toxtricity",
+    "lost": "",
+    "lift": 0.8471704431298136,
+    "naive": 0.0037322143366028708,
+    "same": 0.004562303963501568
+   },
+   {
+    "deck": "gholdengo-ex",
+    "name": "Gholdengo",
+    "before": 0.003809757896030478,
+    "after": 0.0,
+    "gone": 22.193548387096776,
+    "tier": "Dies",
+    "namesake": "Gholdengo ex",
+    "lost": "Gholdengo ex",
+    "lift": 0.6764308809348233,
+    "naive": 0.0,
+    "same": 0.0
+   },
+   {
+    "deck": "ethan-typhlosion",
+    "name": "Ethan's Typhlosion",
+    "before": 0.0035639670640285116,
+    "after": 0.005511588468061051,
+    "gone": 9.344827586206897,
+    "tier": "Wounded (8-15)",
+    "namesake": "Ethan's Cyndaquil, Ethan's Quilava",
+    "lost": "",
+    "lift": 0.8902469063398041,
+    "naive": 0.0035543015769131155,
+    "same": 0.004134587966923296
+   },
+   {
+    "deck": "hydrapple-ogerpon",
+    "name": "Hydrapple Ogerpon",
+    "before": 0.003072385400024579,
+    "after": 0.0,
+    "gone": 6.4,
+    "tier": "Intact (under 8)",
+    "namesake": "Teal Mask Ogerpon ex, Hydrapple ex",
+    "lost": "",
+    "lift": 0.5454545454545454,
+    "naive": 0.0018773462396016875,
+    "same": 0.0035642999714856002
+   },
+   {
+    "deck": "ho-oh-armarouge",
+    "name": "Ho-Oh Armarouge",
+    "before": 0.0025808037360206463,
+    "after": 0.0,
+    "gone": 17.523809523809526,
+    "tier": "Dies",
+    "namesake": "Armarouge",
+    "lost": "Armarouge",
+    "lift": 1.1403080263247165,
+    "naive": 0.0,
+    "same": 0.0
+   },
+   {
+    "deck": "dragonite-eelektrik",
+    "name": "Dragonite Eelektrik",
+    "before": 0.002457908320019663,
+    "after": 0.00014132278123233464,
+    "gone": 11.75,
+    "tier": "Wounded (8-15)",
+    "namesake": "Eelektrik, Mega Dragonite ex",
+    "lost": "",
+    "lift": 0.6,
+    "naive": 0.0016520646908494848,
+    "same": 0.00285143997718848
+   },
+   {
+    "deck": "ursaluna-lunatone",
+    "name": "Ursaluna Lunatone",
+    "before": 0.0023350129040186803,
+    "after": 0.0026851328434143585,
+    "gone": 14.947368421052632,
+    "tier": "Wounded (8-15)",
+    "namesake": "Bloodmoon Ursaluna, Lunatone",
+    "lost": "",
+    "lift": 1.646536261563449,
+    "naive": 0.004306958664892786,
+    "same": 0.0027088679783290564
+   },
+   {
+    "deck": "mega-lucario-ex",
+    "name": "Mega Lucario",
+    "before": 0.002212117488017697,
+    "after": 0.008620689655172414,
+    "gone": 7.777777777777778,
+    "tier": "Intact (under 8)",
+    "namesake": "Mega Lucario ex",
+    "lost": "",
+    "lift": 0.7423154555940022,
+    "naive": 0.00183952973048805,
+    "same": 0.0025662959794696323
+   },
+   {
+    "deck": "dragapult-ex",
+    "name": "Dragapult",
+    "before": 0.002212117488017697,
+    "after": 0.10429621254946297,
+    "gone": 7.944444444444445,
+    "tier": "Intact (under 8)",
+    "namesake": "Dragapult ex",
+    "lost": "",
+    "lift": 0.625,
+    "naive": 0.0015488106476713923,
+    "same": 0.0025662959794696323
+   },
+   {
+    "deck": "gholdengo-joltik-box",
+    "name": "Gholdengo Joltik Box",
+    "before": 0.0020892220720167137,
+    "after": 0.0,
+    "gone": 22.176470588235293,
+    "tier": "Loses a partner",
+    "namesake": "Gholdengo ex, Joltik",
+    "lost": "Gholdengo ex",
+    "lift": 0.7581094014577044,
+    "naive": 0.0017742981797615233,
+    "same": 0.002423723980610208
+   }
+  ],
+  "tests": {
+   "project (share x Day 2 lift)": [
+    0.6072457506969133,
+    0.44635583720899663
+   ],
+   "same share as before": [
+    0.5577244151683258,
+    0.4543326515149143
+   ],
+   "tested rule": [
+    0.45660532330474696,
+    0.7912683579643457
+   ],
+   "tested rule x Day 2 lift": [
+    0.5163373922310628,
+    0.7841614875488895
+   ]
+  },
+  "new_share": 0.337337478801583,
+  "new": [
+   [
+    "Dragapult Blaziken",
+    0.0640192198982476
+   ],
+   [
+    "Dragapult Dudunsparce",
+    0.05624646693046919
+   ],
+   [
+    "Lopunny Dudunsparce",
+    0.04041831543244771
+   ],
+   [
+    "Starmie Froslass",
+    0.02826455624646693
+   ],
+   [
+    "Ogerpon Meganium Arboliva",
+    0.026710005652911248
+   ],
+   [
+    "Starmie Dusknoir",
+    0.017382702091577162
+   ],
+   [
+    "Ogerpon Meganium Hydrapple",
+    0.015969474279253815
+   ],
+   [
+    "Basic Box",
+    0.015686828716789145
+   ]
+  ],
+  "top_after": [
+   [
+    "Dragapult",
+    0.002212117488017697,
+    0.10429621254946297
+   ],
+   [
+    "Dragapult Dusknoir",
+    0.15804350497726435,
+    0.07278123233465235
+   ],
+   [
+    "Dragapult Blaziken",
+    0.001474744992011798,
+    0.0640192198982476
+   ],
+   [
+    "Raging Bolt Ogerpon",
+    0.04350497726434804,
+    0.06189937817976258
+   ],
+   [
+    "Rocket's Mewtwo",
+    0.007496620376059973,
+    0.05836630864895421
+   ],
+   [
+    "Dragapult Dudunsparce",
+    0.0,
+    0.05624646693046919
+   ],
+   [
+    "N's Zoroark",
+    0.09290893449674327,
+    0.05440927077444884
+   ],
+   [
+    "Alakazam Dudunsparce",
+    0.02359591987218877,
+    0.04918032786885246
+   ],
+   [
+    "Cynthia's Garchomp",
+    0.009462947032075704,
+    0.047767100056529115
+   ],
+   [
+    "Festival Lead",
+    0.013395600344107165,
+    0.04225551158846806
+   ],
+   [
+    "Lucario Hariyama",
+    0.015239031584121912,
+    0.040983606557377046
+   ],
+   [
+    "Lopunny Dudunsparce",
+    0.0,
+    0.04041831543244771
+   ]
+  ]
+ },
+ "by_cards_lost": [
+  {
+   "gone": "Under 5",
+   "decks": 8,
+   "before": 0.0646546648106546,
+   "after": 0.2503687004943276,
+   "kept": 3.8723996362450976,
+   "kept_2025": 6.837033811003441,
+   "kept_2026": 3.251564296992261
+  },
+  {
+   "gone": "5 to 7",
+   "decks": 14,
+   "before": 0.17882614240213499,
+   "after": 0.2191146440881882,
+   "kept": 1.2252942502973336,
+   "kept_2025": 0.3148177522601598,
+   "kept_2026": 2.8528291088109605
+  },
+  {
+   "gone": "8 or 9",
+   "decks": 15,
+   "before": 0.4728177092852228,
+   "after": 0.484135368217886,
+   "kept": 1.0239366223185093,
+   "kept_2025": 1.2077340230268647,
+   "kept_2026": 0.893035761770672
+  },
+  {
+   "gone": "10 or 11",
+   "decks": 9,
+   "before": 0.3872732779442516,
+   "after": 0.27893604747814815,
+   "kept": 0.7202563754432375,
+   "kept_2025": 0.7963248313932015,
+   "kept_2026": 0.16384418846418305
+  },
+  {
+   "gone": "12 to 14",
+   "decks": 14,
+   "before": 0.23340955576003006,
+   "after": 0.11993692633329964,
+   "kept": 0.5138475412575122,
+   "kept_2025": 0.22592008603875388,
+   "kept_2026": 0.6173640681214247
+  },
+  {
+   "gone": "15 or more",
+   "decks": 24,
+   "before": 0.5738704265846769,
+   "after": 0.009517982021044525,
+   "kept": 0.01658559420406047,
+   "kept_2025": 0.009929636283882444,
+   "kept_2026": 0.02067671524417371
+  }
+ ],
+ "next": {
+  "tiers": [
+   {
+    "tier": "Dies",
+    "decks": 30,
+    "share": 0.4190997566909976
+   },
+   {
+    "tier": "Gutted (15+)",
+    "decks": 17,
+    "share": 0.1940389294403893
+   },
+   {
+    "tier": "Intact (under 8)",
+    "decks": 16,
+    "share": 0.06800486618004867
+   },
+   {
+    "tier": "Loses a partner",
+    "decks": 25,
+    "share": 0.12031630170316301
+   },
+   {
+    "tier": "Wounded (8-15)",
+    "decks": 25,
+    "share": 0.18418491484184915
+   }
+  ],
+  "decks": [
+   {
+    "deck_id": "lucario-hariyama",
+    "name": "Lucario Hariyama",
+    "share": 0.02055961070559611,
+    "avg_rotating_cards": 4.3076923076923075,
+    "forecast": 0.1427363364861849
+   },
+   {
+    "deck_id": "dhelmise-pbl",
+    "name": "Dhelmise",
+    "share": 0.03418491484184915,
+    "avg_rotating_cards": 10.08185053380783,
+    "forecast": 0.1332249775099292
+   },
+   {
+    "deck_id": "mega-rayquaza-ex",
+    "name": "Mega Rayquaza",
+    "share": 0.04184914841849149,
+    "avg_rotating_cards": 12.218023255813954,
+    "forecast": 0.13172401985291599
+   },
+   {
+    "deck_id": "mega-excadrill-ex",
+    "name": "Mega Excadrill",
+    "share": 0.04476885644768856,
+    "avg_rotating_cards": 13.60054347826087,
+    "forecast": 0.1227191282175293
+   },
+   {
+    "deck_id": "crustle-dri",
+    "name": "Crustle",
+    "share": 0.031143552311435525,
+    "avg_rotating_cards": 11.48046875,
+    "forecast": 0.10553052134204388
+   },
+   {
+    "deck_id": "rockets-honchkrow",
+    "name": "Rocket's Honchkrow",
+    "share": 0.01970802919708029,
+    "avg_rotating_cards": 7.703703703703703,
+    "forecast": 0.09742624286395432
+   },
+   {
+    "deck_id": "mega-lucario-ex",
+    "name": "Mega Lucario",
+    "share": 0.012530413625304136,
+    "avg_rotating_cards": 9.815533980582524,
+    "forecast": 0.05015133998480947
+   },
+   {
+    "deck_id": "cynthia-garchomp-ex",
+    "name": "Cynthia's Garchomp",
+    "share": 0.008880778588807786,
+    "avg_rotating_cards": 6.712328767123288,
+    "forecast": 0.048477327181831065
+   },
+   {
+    "deck_id": "rocket-mewtwo-ex",
+    "name": "Rocket's Mewtwo",
+    "share": 0.007664233576642336,
+    "avg_rotating_cards": 5.507936507936508,
+    "forecast": 0.047191354998983595
+   },
+   {
+    "deck_id": "manectric-eelektrik",
+    "name": "Manectric Eelektrik",
+    "share": 0.0030413625304136255,
+    "avg_rotating_cards": 7.12,
+    "forecast": 0.01593862595030343
+   },
+   {
+    "deck_id": "mega-charizard-y-ex",
+    "name": "Mega Charizard Y",
+    "share": 0.0030413625304136255,
+    "avg_rotating_cards": 7.76,
+    "forecast": 0.014950510827034844
+   },
+   {
+    "deck_id": "mega-venusaur-ex",
+    "name": "Mega Venusaur",
+    "share": 0.004501216545012165,
+    "avg_rotating_cards": 14.54054054054054,
+    "forecast": 0.011231625472103164
+   },
+   {
+    "deck_id": "mega-starmie-ex",
+    "name": "Mega Starmie",
+    "share": 0.0036496350364963502,
+    "avg_rotating_cards": 12.533333333333333,
+    "forecast": 0.011130996474088349
+   },
+   {
+    "deck_id": "hops-trevenant",
+    "name": "Hop's Trevenant",
+    "share": 0.0025547445255474453,
+    "avg_rotating_cards": 10.380952380952381,
+    "forecast": 0.009662929306023006
+   },
+   {
+    "deck_id": "stevens-metagross",
+    "name": "Steven's Metagross",
+    "share": 0.0018248175182481751,
+    "avg_rotating_cards": 7.266666666666667,
+    "forecast": 0.009423939224287423
+   },
+   {
+    "deck_id": "mega-charizard-x-ex",
+    "name": "Mega Charizard X",
+    "share": 0.0012165450121654502,
+    "avg_rotating_cards": 6.9,
+    "forecast": 0.0065172645242787645
+   },
+   {
+    "deck_id": "cinccino-ex",
+    "name": "Cinccino",
+    "share": 0.0012165450121654502,
+    "avg_rotating_cards": 9.3,
+    "forecast": 0.005126661852738334
+   },
+   {
+    "deck_id": "mega-golisopod-ex",
+    "name": "Mega Golisopod",
+    "share": 0.0019464720194647203,
+    "avg_rotating_cards": 14.0625,
+    "forecast": 0.0050947386280190505
+   },
+   {
+    "deck_id": "mega-abomasnow-ex",
+    "name": "Mega Abomasnow",
+    "share": 0.00048661800486618007,
+    "avg_rotating_cards": 2.75,
+    "forecast": 0.003947821881967218
+   },
+   {
+    "deck_id": "rocket-spidops",
+    "name": "Rocket's Spidops",
+    "share": 0.0006082725060827251,
+    "avg_rotating_cards": 5.4,
+    "forecast": 0.003785990546612662
+   }
+  ]
+ }
+}

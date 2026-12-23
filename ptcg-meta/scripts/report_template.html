@@ -203,8 +203,8 @@ footer { color: var(--ink-3); font-size: var(--step--1); border-top: 1px solid v
       <div class="tbar"><input id="survQ" type="search" placeholder="Filter archetypes" aria-label="Filter survivability table"><span class="count" id="survCount"></span></div>
       <div class="tscroll" id="survTable"></div>
       <div class="cols">
-        <div class="callout"><h3>A naive survivor projection</h3><p class="small muted">Survivors only, re-weighted by current share × shrunk Day 2 lift. This is a starting prior to argue with. It knows nothing about new K cards or decks that don't exist yet.</p><div class="tscroll" id="projTable" style="max-height:420px"></div></div>
-        <div class="callout"><h3>Reading this</h3><ul class="tight small"><li>The top deck by a wide margin, Dragapult ex, is H-only, along with Dreepy, Drakloak and every Dusknoir variant partner.</li><li>The universal engine package (Fezandipiti ex, Budew, Munkidori, Buddy-Buddy Poffin, Night Stretcher, Crispin, Unfair Stamp) rotates together, so even "Intact" archetypes lose consistency cards.</li><li>Teal Mask Ogerpon ex rotates, which takes the Basic Box and Ogerpon Grass engines with it.</li><li>Decks built on I/J Megas (Kangaskhan, Excadrill, Lucario, Lopunny, Greninja, Starmie) and N's Zoroark keep their attackers.</li><li><b>Every ACE SPEC in Standard is <span class="mk h">H</span>.</b> After rotation the ACE SPEC slot is empty unless K adds new ones. <span id="aceTop"></span> How much an ACE SPEC is worth compared with any other card is poorly measured, because almost every list plays exactly one.</li></ul></div>
+        <div class="callout"><h3>Who is still here afterwards</h3><p class="small muted">Tested on the rotations of April 2025 and April 2026. Decks that lost a named Pokémon or 15+ cards went from 26% and 37% of the field to under 1%, so they are left out. The rest keep their share, minus about 10% for each card they lose. Day 2 results are ignored, because they made the forecast worse both times. The forecast is a share among today’s decks only. Expect at least a third of the field to be decks that hardly exist now: it was 34% after each rotation.</p><div class="tscroll" id="projTable" style="max-height:420px"></div></div>
+        <div class="callout"><h3>Reading this</h3><ul class="tight small"><li>The top deck by a wide margin, Dragapult ex, is H-only, along with Dreepy, Drakloak and every Dusknoir variant partner.</li><li>The universal engine package (Fezandipiti ex, Budew, Munkidori, Buddy-Buddy Poffin, Night Stretcher, Crispin, Unfair Stamp) rotates together, so even "Intact" archetypes lose consistency cards.</li><li>Teal Mask Ogerpon ex rotates, which takes the Basic Box and Ogerpon Grass engines with it.</li><li>Decks built on I/J Megas (Kangaskhan, Excadrill, Lucario, Lopunny, Greninja, Starmie) and N's Zoroark keep their attackers.</li><li>Keeping the attacker isn't enough, though. N's Zoroark loses about 18 cards, and decks that lost 15 or more kept only 1 to 2% of their players in the last two rotations.</li><li><b>Every ACE SPEC in Standard is <span class="mk h">H</span>.</b> After rotation the ACE SPEC slot is empty unless K adds new ones. <span id="aceTop"></span> How much an ACE SPEC is worth compared with any other card is poorly measured, because almost every list plays exactly one.</li></ul></div>
       </div>
     </section>
 
@@ -586,9 +586,9 @@ document.addEventListener("scroll", () => { tip.hidden = true; }, { passive: tru
   ], { sort: "share", filter: r => !survQ || String(r.name).toLowerCase().includes(survQ), onCount: n => $("#survCount").textContent = `${n} rows` });
   $("#survQ").addEventListener("input", e => { survQ = e.target.value.toLowerCase(); survT.render(); });
   table($("#projTable"), D.projection, [
-    { k: "#", l: "#", n: 1 }, { k: "name", l: "Archetype", nm: 1 }, { k: "share", l: "Now", n: 1, f: v => pct(v) },
-    { k: "proj_share_naive", l: "Projected among survivors", bar: 1, f: (v, r, m) => barCell(v, m) }, { k: "tier", l: "Tier", f: v => tierPill(v) },
-  ], { sort: "proj_share_naive" });
+    { k: "name", l: "Archetype", nm: 1 }, { k: "share", l: "Now", n: 1, f: v => pct(v) },
+    { k: "avg_rotating_cards", l: "Cards lost", n: 1, f: v => fx(v, 1) }, { k: "proj_share", l: "Forecast", bar: 1, f: (v, r, m) => barCell(v, m) },
+  ], { sort: "proj_share" });
 
   // ---- replacements
   table($("#replTable"), D.replacements, [

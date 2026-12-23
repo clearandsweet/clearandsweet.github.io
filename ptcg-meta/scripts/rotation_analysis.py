@@ -108,11 +108,11 @@ for _, a in arch.iterrows():
                  "avg_rotating_cards": rc, "tier": tier, "core_rotating_cards": core})
 S = pd.DataFrame(surv)
 S.to_csv(os.path.join(O, f"archetype_survivability_{WIN}.csv"), index=False)
-# naive projected share among survivors (current share x performance), JP signal added separately
-alive = S[~S["tier"].str.startswith("Dies")].copy()
-alive["perf"] = alive["day2_lift_shrunk"].fillna(1).clip(0.3, 2.5)       # shrunk: a deck with 3 players and 2 in Day 2 is not a 4x deck
-alive["proj_share_naive"] = alive["share"] * alive["perf"] / (alive["share"] * alive["perf"]).sum()
-alive.sort_values("proj_share_naive", ascending=False).to_csv(os.path.join(O, f"post_rotation_naive_projection_{WIN}.csv"), index=False)
+# Projected share among today's decks.  Rule tested on the rotations of April 2025 and April 2026 (study/history/rotation.py): decks that lose a named
+# Pokémon or 15+ cards kept 1-2% of their players; the rest keep their share, a little less for every card lost.  Day 2 results are left out: they made it worse both times.
+alive = S[S["tier"].str.startswith(("Wounded", "Intact")) & (S["deck_id"] != "other")].copy()
+alive["proj_share"] = alive["share"] * np.exp(-0.1 * alive["avg_rotating_cards"]); alive["proj_share"] /= alive["proj_share"].sum()
+alive.sort_values("proj_share", ascending=False).to_csv(os.path.join(O, f"post_rotation_projection_{WIN}.csv"), index=False)
 summ = S.groupby(S["tier"].str.split(" ").str[0]).agg(archetypes=("deck_id", "size"), share=("share", "sum"))
 print(summ.to_string())
 print(R.head(30).to_string())

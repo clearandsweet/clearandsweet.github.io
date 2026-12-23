@@ -43,7 +43,7 @@ P["n_cards_seen"] = int(len(inv))
 P["replacements"] = recs(rd("rotation_replacements_CUR.csv"), n=60)
 tiers = surv.groupby(surv["tier"].str.split(" ").str[0]).agg(archetypes=("deck_id", "size"), share=("share", "sum")).reset_index() if not surv.empty else pd.DataFrame()
 P["tiers"] = recs(tiers)
-P["projection"] = recs(rd("post_rotation_naive_projection_CUR.csv"), ["deck_id", "name", "share", "day2_lift", "tier", "avg_rotating_cards", "proj_share_naive"], n=25)
+P["projection"] = recs(rd("post_rotation_projection_CUR.csv"), ["deck_id", "name", "share", "day2_lift", "tier", "avg_rotating_cards", "proj_share"], n=25)
 for tag in ("CUR", "CUR_day2"):
     p = os.path.join(O, f"budew_itemlock_{tag}.json")
     if os.path.exists(p): P[f"budew_{tag}"] = json.load(open(p, encoding="utf-8"))
